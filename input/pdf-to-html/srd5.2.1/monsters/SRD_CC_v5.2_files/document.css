@@ -1,0 +1,25 @@
+﻿@charset "UTF-8"; * {margin:0; padding:0; text-indent:0; }
+ h1 { color: #8C2220; font-family:"Gill Sans SemiBold", sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 26pt; }
+ h2 { color: #8C2220; font-family:"Gill Sans SemiBold", sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 18pt; }
+ .s1 { color: #8C2220; font-family:"Gill Sans SemiBold", sans-serif; font-style: normal; font-weight: bold; text-decoration: underline; font-size: 15pt; }
+ .s2 { color: #636466; font-family:Optima, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 9pt; }
+ .s3 { color: #530000; font-family:Optima, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 9pt; }
+ .s4 { color: #530000; font-family:Optima, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 9pt; }
+ .s5 { color: #8E9093; font-family:"Gill Sans", sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 6pt; }
+ .s6 { color: #530000; font-family:Arial, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 9.5pt; }
+ .s7 { color: #530000; font-family:Arial, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 6.5pt; }
+ .s8 { color: #530000; font-family:"Gill Sans", sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 9.5pt; }
+ .s9 { color: #8C2220; font-family:"Gill Sans", sans-serif; font-style: normal; font-weight: normal; text-decoration: underline; font-size: 12pt; }
+ h4 { color: #231F20; font-family:Optima, sans-serif; font-style: italic; font-weight: bold; text-decoration: none; font-size: 9.5pt; }
+ .p, p { color: #231F20; font-family:Optima, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 9.5pt; margin:0pt; }
+ .s10 { color: #231F20; font-family:Optima, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 9.5pt; }
+ .s11 { color: #8C2220; font-family:"Gill Sans", sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
+ .s12 { color: #231F20; font-family:Optima, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 9.5pt; }
+ h3 { color: #8C2220; font-family:"Gill Sans SemiBold", sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 15pt; }
+ .s14 { color: #530000; font-family:"Gill Sans", sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 9.5pt; }
+ .s15 { color: #530000; font-family:Optima, sans-serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 9pt; }
+ .s16 { color: #530000; font-family:Optima, sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 9pt; }
+ .s18 { color: #636466; font-family:Optima, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; font-size: 9pt; }
+ .s19 { color: #8E9093; font-family:"Gill Sans", sans-serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 6pt; }
+ .s20 { color: #530000; font-family:Optima, sans-serif; font-style: italic; font-weight: bold; text-decoration: none; font-size: 9pt; }
+ table, tbody {vertical-align: top; overflow: visible; }
