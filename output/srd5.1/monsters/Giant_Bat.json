@@ -1,0 +1,48 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Bat",
+    "size": "Large",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 22,
+      "formula": "4d10"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 60
+    },
+    "senses": [
+      "blindsight 60 ft.",
+      "passive Perception 11"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsBite",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

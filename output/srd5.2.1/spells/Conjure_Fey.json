@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Conjure Fey",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 10 minutesYou conjure a Medium spirit from the Feywild in an unoccupied space you can see within range. The spirit lasts for the duration, and it looks like a Fey creature of your choice. When the spirit ap-pears, you can make one melee spell attack against a creature within 5 feet of it. On a hit, the target takes Psychic damage equal to 3d12 plus your spellcasting ability modifier, and the target has the Frightened condition until the start of your next turn, with both you and the spirit as the source of the fear.As a Bonus Action on your later turns, you can teleport the spirit to an unoccupied space you can see within 30 feet of the space it left and make the attack against a creature within 5 feet of it.Using a Higher-Level Spell Slot. The damage in-creases by 1d12 for each spell slot level above 6. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou conjure a Medium spirit from the Feywild in an unoccupied space you can see within range. The spirit lasts for the duration, and it looks like a Fey creature of your choice. When the spirit ap-\n\npears, you can make one melee spell attack against a creature within 5 feet of it. On a hit, the target takes Psychic damage equal to 3d12 plus your spellcasting ability modifier, and the target has the Frightened condition until the start of your next turn, with both you and the spirit as the source of the fear.\n\nAs a Bonus Action on your later turns, you can teleport the spirit to an unoccupied space you can see within 30 feet of the space it left and make the attack against a creature within 5 feet of it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

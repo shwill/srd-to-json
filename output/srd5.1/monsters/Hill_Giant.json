@@ -1,0 +1,52 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Hill Giant",
+    "size": "Huge",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 105,
+      "formula": "10d12 + 40"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The giant makes two greatclub attacks.Greatclub. Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 18 (3d8 + 5) bludgeoning damage.Rock. Ranged Weapon Attack: +8 to hit, range 60/240 ft., one target. Hit: 21 (3d10 + 5) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Sorcerous Burst",
+    "level": 0,
+    "school": "evocation",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet Component: V, S Duration: InstantaneousYou cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.If you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell\u2019s damage equals your spellcast-ing ability modifier.Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). < Previous | Contents | Next >",
+    "duration": "InstantaneousYou cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.If you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell\u2019s damage equals your spellcast-ing ability modifier.Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.\n\nIf you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell\u2019s damage equals your spellcast-ing ability modifier.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

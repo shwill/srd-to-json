@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Fireball",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "150 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a ball of bat guano and sulfur"
+    },
+    "duration": "InstantaneousA bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a suc-cessful one.Flammable objects in the area that aren\u2019t being worn or carried start burning.Using a Higher-Level Spell Slot. The damage in-creases by 1d6 for each spell slot level above 3. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nA bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a\n\n20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a suc-cessful one.\n\nFlammable objects in the area that aren\u2019t being worn or carried start burning.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

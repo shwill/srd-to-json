@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Tongues",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": "a miniature ziggurat"
+    },
+    "duration": "1 hourThis spell grants the creature you touch the ability to understand any spoken or signed language that it hears or sees. Moreover, when the target commu-nicates by speaking or signing, any creature thatknows at least one language can understand it if that creature can hear the speech or see the signing. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nThis spell grants the creature you touch the ability to understand any spoken or signed language that it hears or sees. Moreover, when the target commu-nicates by speaking or signing, any creature that\n\nknows at least one language can understand it if that creature can hear the speech or see the signing.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

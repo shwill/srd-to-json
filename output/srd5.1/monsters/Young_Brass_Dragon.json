@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Young Brass Dragon",
+    "size": "Large",
+    "type": "Dragon",
+    "subType": null,
+    "alignment": "chaotic good",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 110,
+      "formula": "13d10 + 39"
+    },
+    "speed": {
+      "walk": 40,
+      "burrow": 20,
+      "fly": 80
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "senses": [
+      "blindsight 30 ft.",
+      "darkvision 120 ft.",
+      "passive Perception 16"
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 6.0,
+      "xp": 2300
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The dragon makes three attacks: one with its bite and two with its claws.Bite. Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage.Claw. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.Breath Weapons (Recharge 5-6). The dragon uses one of the following breath weapons.Fire Breath. The dragon exhales fire in a 40---foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 42 (12d6) fire damage on a failed save, or half as much damage on a successful one.Sleep Breath. The dragon exhales sleep gas in a 30---foot cone. Each creature in that area must succeed on a DC 14 Constitution saving throw or fall unconscious for 5 minutes. This effect ends for a creature if the creature takes damage or someone uses an action to wake it. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

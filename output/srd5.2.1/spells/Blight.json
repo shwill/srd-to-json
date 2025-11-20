@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Blight",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousA creature that you can see within range makes a Constitution saving throw, taking 8d8 Necrotic damage on a failed save or half as much damageon a successful one. A Plant creature automatically fails the save.Alternatively, target a nonmagical plant that isn\u2019t a creature, such as a tree or shrub. It doesn\u2019t make a save; it simply withers and dies.Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 4. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nA creature that you can see within range makes a Constitution saving throw, taking 8d8 Necrotic damage on a failed save or half as much damage\n\non a successful one. A Plant creature automatically fails the save.\n\nAlternatively, target a nonmagical plant that isn\u2019t a creature, such as a tree or shrub. It doesn\u2019t make a save; it simply withers and dies.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

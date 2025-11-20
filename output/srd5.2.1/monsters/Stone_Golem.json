@@ -1,0 +1,42 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Stone Golem",
+    "size": "Large",
+    "type": "Construct",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 220,
+      "formula": "21d10 + 105"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "Understands Common plus two otherlanguages but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 10.0,
+      "xp": 5900
+    },
+    "proficiencyBonus": 4
+  }
+}

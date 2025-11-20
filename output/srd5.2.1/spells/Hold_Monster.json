@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hold Monster",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "90 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a straight piece of iron"
+    },
+    "duration": "Concentration, up to 1 minuteChoose a creature that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 5. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nChoose a creature that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

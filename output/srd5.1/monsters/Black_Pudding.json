@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Black Pudding",
+    "size": "Large",
+    "type": "Ooze",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 7,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 85,
+      "formula": "10d10 + 30"
+    },
+    "speed": {
+      "walk": 20,
+      "climb": 20
+    },
+    "damageImmunities": [
+      "acid",
+      "cold",
+      "lightning",
+      "slashing"
+    ],
+    "conditionImmunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "prone"
+    ],
+    "senses": [
+      "blindsight 60 ft. (blind beyond this radius)",
+      "passive Perception 8 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "actions": [
+      {
+        "name": "Actions Pseudopod",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10."
+      }
+    ],
+    "reactions": [
+      {
+        "name": "Reactions Split",
+        "description": "When a pudding that is Medium or larger is subjected to lightning or slashing damage, it splits into two new puddings if it has at least 10 hit points. Each new pudding has hit points equal to half the original pudding\u2019s, rounded down. New puddings are one size smaller than the original pudding. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

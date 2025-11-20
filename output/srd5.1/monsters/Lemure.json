@@ -1,0 +1,59 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lemure",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": "devil",
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 7,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "3d8"
+    },
+    "speed": {
+      "walk": 15
+    },
+    "damageResistances": [
+      "cold < Previous | Contents | Next >"
+    ],
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "frightened",
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "understands Infernal but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 0.0,
+      "xp": 10
+    },
+    "actions": [
+      {
+        "name": "ActionsFist",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

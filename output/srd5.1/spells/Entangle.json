@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Entangle",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "90 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteGrasping weeds and vines sprout from the ground in a 20----foot square starting from a point within range. For the duration, these plants turn the ground in the area into difficult terrain.A creature in the area when you cast the spell must succeed on a Strength saving throw or berestrained by the entangling plants until the spell ends. A creature restrained by the plants can use its action to make a Strength check against your spell save DC. On a success, it frees itself.When the spell ends, the conjured plants wilt away. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

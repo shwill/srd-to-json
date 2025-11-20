@@ -1,0 +1,55 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Gelatinous Cube",
+    "size": "Large",
+    "type": "Ooze",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 6,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 84,
+      "formula": "8d10 + 40"
+    },
+    "speed": {
+      "walk": 15
+    },
+    "conditionImmunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "prone"
+    ],
+    "senses": [
+      "blindsight 60 ft. (blind beyond this radius)",
+      "passive Perception 8 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsPseudopod",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 10 (3d6) acid damage.Engulf. The cube moves up to its speed. While doing so, it can enter Large or smaller creatures\u2019 spaces.Whenever the cube enters a creature\u2019s space, the creature must make a DC 12 Dexterity saving throw.On a successful save, the creature can choose to be pushed 5 feet back or to the side of the cube. A creature that chooses not to be pushed suffers the consequences of a failed saving throw.On a failed save, the cube enters the creature\u2019s space, and the creature takes 10 (3d6) acid damage and is engulfed. The engulfed creature can\u2019t breathe, is restrained, and takes 21 (6d6) acid damage at the start of each of the cube\u2019s turns. When the cube moves, the engulfed creature moves with it.An engulfed creature can try to escape by taking an action to make a DC 12 Strength check. On a success, the creature escapes and enters a space of its choice within 5 feet of the cube. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

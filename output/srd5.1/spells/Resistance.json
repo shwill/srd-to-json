@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Resistance",
+    "level": 0,
+    "school": "abjuration",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a miniature cloak"
+    },
+    "duration": "Concentration, up to 1 minuteYou touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one saving throw of its choice. It can roll the die before or after making the saving throw. The spell then ends. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Heroes\u2019 Feast",
+    "castingTime": {
+      "value": "10 minutes"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a gem----encrusted bowl worth at least 1,000 gp, which the spell consumes"
+    },
+    "duration": "InstantaneousYou bring forth a great feast, including magnificent food and drink. The feast takes 1 hour to consume and disappears at the end of that time, and the beneficial effects don\u2019t set in until this hour is over. Up to twelve other creatures can partake of the feast.A creature that partakes of the feast gains several benefits. The creature is cured of all diseases and poison, becomes immune to poison and being frightened, and makes all Wisdom saving throws with advantage. Its hit point maximum also increases by 2d10, and it gains the same number of hit points. These benefits last for 24 hours. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

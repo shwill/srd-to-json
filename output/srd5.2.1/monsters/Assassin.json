@@ -1,0 +1,70 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Assassin",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Humanoid, Neutral",
+    "armor": {
+      "ac": 16,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 10,
+    "hitPoints": {
+      "hp": 97,
+      "formula": "15d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 11,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 18,
+        "modifier": 4
+      },
+      "constitution": {
+        "score": 14,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 16,
+        "modifier": 3
+      },
+      "wisdom": {
+        "score": 11,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 10,
+        "modifier": 0
+      }
+    },
+    "skills": null,
+    "senses": [
+      "Passive Perception 16"
+    ],
+    "languages": [
+      "Common",
+      "Thieves\u2019 Cant"
+    ],
+    "challengeRating": {
+      "rating": 8.0,
+      "xp": 3900
+    },
+    "proficiencyBonus": 3
+  }
+}

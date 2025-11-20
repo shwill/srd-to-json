@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Purify Food and Drink",
+    "castingTime": {
+      "value": "Action or Ritual"
+    },
+    "range": "10 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousYou remove poison and rot from nonmagical food and drink in a 5-foot-radius Sphere centered on a point within range. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou remove poison and rot from nonmagical food and drink in a 5-foot-radius Sphere centered on a point within range.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

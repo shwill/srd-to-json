@@ -1,0 +1,62 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Iron Golem",
+    "size": "Large",
+    "type": "Construct",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 20,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 210,
+      "formula": "20d10 + 100"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "damageImmunities": [
+      "fire",
+      "poison",
+      "psychic; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks that aren\u2019t adamantine"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "understands the languages of its creator but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 16.0,
+      "xp": 15000
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The golem makes two melee attacks.Slam. Melee Weapon Attack: +13 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) bludgeoning damage.Sword. Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 23 (3d10 + 7) slashing damage.Poison Breath (Recharge 6). The golem exhales poisonous gas in a 15---foot cone. Each creature in that area must make a DC 19 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Spy",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 27,
+      "formula": "6d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "investigation": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "sleight of hand": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 16"
+    ],
+    "languages": [
+      "any two languages"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The spy makes two melee attacks.Shortsword. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Hand Crossbow. Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Rulers, nobles, merchants, guildmasters, and other wealthy individuals use spies to gain the upper hand in a world of cutthroat politics. A spy is trained to secretly gather information. Loyal spies would rather die than divulge information that could compromise them or their employers. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

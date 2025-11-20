@@ -1,0 +1,52 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Death Dog",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 39,
+      "formula": "6d8 + 12"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "proficiencyBonus": 2
+  }
+}

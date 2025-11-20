@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Remove Curse",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousAt your touch, all curses affecting one creature or object end. If the object is a cursed magic item,its curse remains, but the spell breaks its owner\u2019s Attunement to the object so it can be removed or discarded. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nAt your touch, all curses affecting one creature or object end. If the object is a cursed magic item,\n\nits curse remains, but the spell breaks its owner\u2019s Attunement to the object so it can be removed or discarded.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

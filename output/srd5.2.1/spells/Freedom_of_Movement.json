@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Freedom of Movement",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a leather strap"
+    },
+    "duration": "1 hourYou touch a willing creature. For the duration, the target\u2019s movement is unaffected by Difficult Terrain, and spells and other magical effects canneither reduce the target\u2019s Speed nor cause the tar-get to have the Paralyzed or Restrained conditions. The target also has a Swim Speed equal to its Speed. In addition, the target can spend 5 feet of move-ment to automatically escape from nonmagical restraints, such as manacles or a creature imposing the Grappled condition on it.Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 4. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nYou touch a willing creature. For the duration, the target\u2019s movement is unaffected by Difficult Terrain, and spells and other magical effects can\n\nneither reduce the target\u2019s Speed nor cause the tar-get to have the Paralyzed or Restrained conditions. The target also has a Swim Speed equal to its Speed. In addition, the target can spend 5 feet of move-\n\nment to automatically escape from nonmagical restraints, such as manacles or a creature imposing the Grappled condition on it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

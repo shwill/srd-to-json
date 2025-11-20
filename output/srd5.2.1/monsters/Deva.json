@@ -1,0 +1,79 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Deva",
+    "size": "Medium",
+    "type": "Celestial",
+    "subType": "Angel",
+    "alignment": "Lawful Good",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 4,
+    "hitPoints": {
+      "hp": 229,
+      "formula": "27d8 + 108"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 90
+    },
+    "abilities": {
+      "strength": {
+        "score": 18,
+        "modifier": 4
+      },
+      "dexterity": {
+        "score": 18,
+        "modifier": 4
+      },
+      "constitution": {
+        "score": 18,
+        "modifier": 4
+      },
+      "intelligence": {
+        "score": 17,
+        "modifier": 3
+      },
+      "wisdom": {
+        "score": 20,
+        "modifier": 5
+      },
+      "charisma": {
+        "score": 20,
+        "modifier": 5
+      }
+    },
+    "skills": {
+      "insight": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 19"
+    ],
+    "languages": [
+      "All; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 10.0,
+      "xp": 5900
+    },
+    "proficiencyBonus": 4
+  }
+}

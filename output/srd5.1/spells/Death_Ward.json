@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Death Ward",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "8 hoursYou touch a creature and grant it a measure of protection from death.The first time the target would drop to 0 hit points as a result of taking damage, the target instead drops to 1 hit point, and the spell ends.If the spell is still in effect when the target is subjected to an effect that would kill it instantaneously without dealing damage, that effect is instead negated against the target, and the spell ends. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

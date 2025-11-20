@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Goodberry",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a sprig of mistletoe"
+    },
+    "duration": "24 hoursTen berries appear in your hand and are infused with magic for the duration. A creature can take a Bonus Action to eat one berry. Eating a berry re-stores 1 Hit Point, and the berry provides enough nourishment to sustain a creature for one day.Uneaten berries disappear when the spell ends. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nTen berries appear in your hand and are infused with magic for the duration. A creature can take a Bonus Action to eat one berry. Eating a berry re-stores 1 Hit Point, and the berry provides enough nourishment to sustain a creature for one day.\n\nUneaten berries disappear when the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Gentle Repose",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a pinch of salt and one copper piece placed on each of the corpse\u2019s eyes, which must remain there for the duration"
+    },
+    "duration": "10 daysYou touch a corpse or other remains. For the duration, the target is protected from decay and can\u2019t become undead.The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don\u2019t count against the time limit of spells such as raise dead. < Previous | Contents | Next >",
+    "concentration": false,
+    "ritual": true
+  }
+}

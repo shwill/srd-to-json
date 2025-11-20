@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Fabricate",
+    "castingTime": {
+      "value": "10 minutes"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousYou convert raw materials into products of the same material. For example, you can fabricate a wooden bridge from a clump of trees, a rope from a patch of hemp, or clothes from flax or wool.Choose raw materials that you can see within range. You can fabricate a Large or smaller object (contained within a 10-foot Cube or eight connected 5-foot Cubes) given a sufficient quantity of mate-rial. If you\u2019re working with metal, stone, or another mineral substance, however, the fabricated object can be no larger than Medium (contained within a5-foot Cube). The quality of any fabricated objects is based on the quality of the raw materials.Creatures and magic items can\u2019t be created by this spell. You also can\u2019t use it to create items that require a high degree of skill-such as weapons and armor-unless you have proficiency with the type of Artisan\u2019s Tools used to craft such objects. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou convert raw materials into products of the same material. For example, you can fabricate a wooden bridge from a clump of trees, a rope from a patch of hemp, or clothes from flax or wool.\n\nChoose raw materials that you can see within range. You can fabricate a Large or smaller object (contained within a 10-foot Cube or eight connected 5-foot Cubes) given a sufficient quantity of mate-rial. If you\u2019re working with metal, stone, or another mineral substance, however, the fabricated object can be no larger than Medium (contained within a\n\n5-foot Cube). The quality of any fabricated objects is based on the quality of the raw materials.\n\nCreatures and magic items can\u2019t be created by this spell. You also can\u2019t use it to create items that require a high degree of skill-such as weapons and armor-unless you have proficiency with the type of Artisan\u2019s Tools used to craft such objects.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

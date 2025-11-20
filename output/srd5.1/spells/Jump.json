@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Jump",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a grasshopper\u2019s hind leg"
+    },
+    "duration": "1 minuteYou touch a creature. The creature\u2019s jump distance is tripled until the spell ends. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

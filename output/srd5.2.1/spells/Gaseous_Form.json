@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Gaseous Form",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a bit of gauze"
+    },
+    "duration": "Concentration, up to 1 hourA willing creature you touch shape-shifts, along with everything it\u2019s wearing and carrying, into a misty cloud for the duration. The spell ends on the target if it drops to 0 Hit Points or if it takes a Magic action to end the spell on itself.While in this form, the target\u2019s only method of movement is a Fly Speed of 10 feet, and it canhover. The target can enter and occupy the space of another creature. The target has Resistance to Bludgeoning, Piercing, and Slashing damage; it hasImmunity to the Prone condition; and it has Advan-tage on Strength, Dexterity, and Constitution saving throws. The target can pass through narrow open-ings, but it treats liquids as though they were solid surfaces.The target can\u2019t talk or manipulate objects, and any objects it was carrying or holding can\u2019t be dropped, used, or otherwise interacted with. Fi-nally, the target can\u2019t attack or cast spells.Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 3. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nA willing creature you touch shape-shifts, along with everything it\u2019s wearing and carrying, into a misty cloud for the duration. The spell ends on the target if it drops to 0 Hit Points or if it takes a Magic action to end the spell on itself.\n\nWhile in this form, the target\u2019s only method of movement is a Fly Speed of 10 feet, and it can\n\nhover. The target can enter and occupy the space of another creature. The target has Resistance to Bludgeoning, Piercing, and Slashing damage; it has\n\nImmunity to the Prone condition; and it has Advan-tage on Strength, Dexterity, and Constitution saving throws. The target can pass through narrow open-ings, but it treats liquids as though they were solid surfaces.\n\nThe target can\u2019t talk or manipulate objects, and any objects it was carrying or holding can\u2019t be dropped, used, or otherwise interacted with. Fi-nally, the target can\u2019t attack or cast spells.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

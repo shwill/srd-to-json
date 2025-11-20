@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Daylight",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 hourFor the duration, sunlight spreads from a point within range and fills a 60-foot-radius Sphere. The sunlight\u2019s area is Bright Light and sheds Dim Light for an additional 60 feet.Alternatively, you cast the spell on an object that isn\u2019t being worn or carried, causing the sunlightto fill a 60-foot Emanation originating from thatobject. Covering that object with something opaque, such as a bowl or helm, blocks the sunlight.If any of this spell\u2019s area overlaps with an area of Darkness created by a spell of level 3 or lower, that other spell is dispelled. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nFor the duration, sunlight spreads from a point within range and fills a 60-foot-radius Sphere. The sunlight\u2019s area is Bright Light and sheds Dim Light for an additional 60 feet.\n\nAlternatively, you cast the spell on an object that isn\u2019t being worn or carried, causing the sunlight\n\nto fill a 60-foot Emanation originating from that\n\nobject. Covering that object with something opaque, such as a bowl or helm, blocks the sunlight.\n\nIf any of this spell\u2019s area overlaps with an area of Darkness created by a spell of level 3 or lower, that other spell is dispelled.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

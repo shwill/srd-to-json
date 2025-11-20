@@ -1,0 +1,22 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Monsters (M)",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "damageImmunities": [
+      "fireManticoreSTR DEX CON INT WIS CHAMedusaSTR DEX CON INT WIS CHAMephitsDust MephitArmor Class 12STR DEX CON INT WIS CHAIce MephitArmor Class 11Magma MephitArmor Class 11STR DEX CON INT WIS CHASteam MephitArmor Class 10STR DEX CON INT WIS CHAMerfolkArmor Class 11STR DEX CON INT WIS CHAMerrowSTR DEX CON INT WIS CHAMimicSTR DEX CON INT WIS CHAMinotaurMummiesMummySTR DEX CON INT WIS CHAMummy LordSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Ochre Jelly",
+    "size": "Large",
+    "type": "Ooze",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 8,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 45,
+      "formula": "6d10 + 12"
+    },
+    "speed": {
+      "walk": 10,
+      "climb": 10
+    },
+    "damageResistances": [
+      "acid"
+    ],
+    "damageImmunities": [
+      "lightning",
+      "slashing"
+    ],
+    "conditionImmunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "prone"
+    ],
+    "senses": [
+      "blindsight 60 ft. (blind beyond this radius)",
+      "passive Perception 8 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "Actions Pseudopod",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage plus 3 (1d6) acid damage."
+      }
+    ],
+    "reactions": [
+      {
+        "name": "Reactions Split",
+        "description": "When a jelly that is Medium or larger is subjected to lightning or slashing damage, it splits into two new jellies if it has at least 10 hit points. Each new jelly has hit points equal to half the original jelly\u2019s, rounded down. New jellies are one size smaller than the original jelly. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Quasit",
+    "size": "Tiny",
+    "type": "Fiend",
+    "subType": "Demon",
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 25,
+      "formula": "10d4"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "proficiencyBonus": 2
+  }
+}

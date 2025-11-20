@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Hippogriff",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 19,
+      "formula": "3d10 + 3"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 60
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 15"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "actions": [
+      {
+        "name": "Actions Longsword",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10+ 1) slashing damage if used with two hands.Longbow. Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

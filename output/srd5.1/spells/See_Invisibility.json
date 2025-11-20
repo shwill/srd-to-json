@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "See Invisibility",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a pinch of talc and a small sprinkling of powdered silver"
+    },
+    "duration": "1 hourFor the duration, you see invisible creatures and objects as if they were visible, and you can see intothe Ethereal Plane. Ethereal creatures and objects appear ghostly and translucent. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

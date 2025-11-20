@@ -1,0 +1,86 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lich",
+    "size": "Medium",
+    "type": "Undead",
+    "subType": "Wizard",
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 20,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 17,
+    "hitPoints": {
+      "hp": 315,
+      "formula": "42d8 + 126"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 11,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 16,
+        "modifier": 3
+      },
+      "constitution": {
+        "score": 16,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 21,
+        "modifier": 5
+      },
+      "wisdom": {
+        "score": 14,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 16,
+        "modifier": 3
+      }
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 19,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 12,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 19"
+    ],
+    "languages": [
+      "All"
+    ],
+    "challengeRating": {
+      "rating": 21.0,
+      "xp": 33000
+    },
+    "proficiencyBonus": 7
+  }
+}

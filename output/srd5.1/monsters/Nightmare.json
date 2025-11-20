@@ -1,0 +1,52 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Nightmare",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 68,
+      "formula": "8d10 + 24"
+    },
+    "speed": {
+      "walk": 60,
+      "fly": 90
+    },
+    "damageImmunities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "senses": [
+      "passive Perception 11"
+    ],
+    "languages": [
+      "understands Abyssal",
+      "Common",
+      "and Infernal but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "actions": [
+      {
+        "name": "ActionsHooves",
+        "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage plus 7 (2d6) fire damage.Ethereal Stride. The nightmare and up to three willing creatures within 5 feet of it magically enter the Ethereal Plane from the Material Plane, or vice versa. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

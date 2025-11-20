@@ -1,0 +1,59 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Aboleth",
+    "size": "Large",
+    "type": "Aberration",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 135,
+      "formula": "18d10 + 36"
+    },
+    "speed": {
+      "walk": 10,
+      "swim": 40
+    },
+    "skills": {
+      "history": {
+        "bonus": 12,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 10,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 20"
+    ],
+    "languages": [
+      "Deep Speech",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 10.0,
+      "xp": 5900
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The aboleth makes three tentacle attacks.Tentacle. Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 14 Constitution saving throw or become diseased. The disease has no effect for 1 minute and can be removed by any magic that cures disease. After 1 minute, the diseased creature\u2019s skin becomes translucent and slimy, the creature can\u2019t regain hit points unless it is underwater, and the disease can be removed only by heal or another disease---curing spell of 6th level or higher. When the creature is outside a body of water, it takes 6 (1d12) acid damage every 10 minutes unless moisture is applied to the skin before 10 minutes have passed.Tail. Melee Weapon Attack: +9 to hit, reach 10 ft. one target. Hit: 15 (3d6 + 5) bludgeoning damage.Enslave (3/Day). The aboleth targets one creature it can see within 30 feet of it. The target must succeed on a DC 14 Wisdom saving throw or be magically charmed by the aboleth until the aboleth dies or until it is on a different plane of existence from the target. The charmed target is under the aboleth\u2019s control and can\u2019t take"
+      }
+    ]
+  }
+}

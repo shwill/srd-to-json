@@ -1,0 +1,66 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Oni",
+    "size": "Large",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 16,
+      "type": "chain mail",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 110,
+      "formula": "13d10 + 39"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 30
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "deception": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "acid"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 14"
+    ],
+    "languages": [
+      "Common",
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 7.0,
+      "xp": 2900
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The oni makes two attacks, either with its claws or its glaive.Claw (Oni Form Only). Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage.Glaive. Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form.Change Shape. The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size. < Previous | Contents | Next > Oozes< Previous | Contents | Next >Oozes Black PuddingArmor Class 7Languages -Gelatinous CubeArmor Class 6Languages -Gray OozeArmor Class 8Languages -Ochre JellyArmor Class 8Damage Resistances acidLanguages -OrcSTR DEX CON INT WIS CHAOtyughSTR DEX CON INT WIS CHAOwlbearSTR DEX CON INT WIS CHALanguages - < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

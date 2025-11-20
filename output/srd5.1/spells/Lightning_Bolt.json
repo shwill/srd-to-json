@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Lightning Bolt",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Self (100----foot line)",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a bit of fur and a rod of amber, crystal, or glass"
+    },
+    "duration": "InstantaneousA stroke of lightning forming a line 100 feet long and 5 feet wide blasts out from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 8d6lightning damage on a failed save, or half as much damage on a successful one.The lightning ignites flammable objects in the area that aren\u2019t being worn or carried.At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

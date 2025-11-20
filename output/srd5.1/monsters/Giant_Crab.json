@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Crab",
+    "size": "Medium",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "3d8"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "blindsight 30 ft.",
+      "passive Perception 9"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "actions": [
+      {
+        "name": "ActionsClaw",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage, and the target is grappled (escape DC 11). The crab has two claws, each of which can grapple only one target. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

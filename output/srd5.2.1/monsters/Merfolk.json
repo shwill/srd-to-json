@@ -1,0 +1,70 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Merfolk",
+    "size": "Medium",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 11,
+      "formula": "2d8 + 2"
+    },
+    "speed": {
+      "walk": 10,
+      "swim": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 10,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 13,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 12,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 11,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 14,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 12,
+        "modifier": 1
+      }
+    },
+    "senses": [
+      "Passive Perception 12"
+    ],
+    "languages": [
+      "Common",
+      "Primordial (Aquan)"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "proficiencyBonus": 2
+  }
+}

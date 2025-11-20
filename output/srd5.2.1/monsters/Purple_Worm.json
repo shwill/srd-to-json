@@ -1,0 +1,44 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Purple Worm",
+    "size": "Gargantuan",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 247,
+      "formula": "15d20 + 90"
+    },
+    "speed": {
+      "walk": 50,
+      "burrow": 50
+    },
+    "senses": [
+      "Blindsight 30 ft.",
+      "Tremorsense 60 ft.; Passive Perception 9"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 15.0,
+      "xp": 13000
+    },
+    "proficiencyBonus": 5
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Flesh Golem",
+    "size": "Medium",
+    "type": "Construct",
+    "subType": null,
+    "alignment": "neutral",
+    "armor": {
+      "ac": 9,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 93,
+      "formula": "11d8 + 44"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "damageImmunities": [
+      "lightning",
+      "poison; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks that aren\u2019t adamantine"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "understands the languages of its creator but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The golem makes two slam attacks.Slam. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

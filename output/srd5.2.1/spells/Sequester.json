@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Sequester",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "gem dust worth 5,000+ GP,which the spell consumes"
+    },
+    "duration": "Until dispelledWith a touch, you magically sequester an object or a willing creature. For the duration, the target has the Invisible condition and can\u2019t be targeted by Divina-tion spells, detected by magic, or viewed remotely with magic.If the target is a creature, it enters a state of sus-pended animation; it has the Unconscious condition, doesn\u2019t age, and doesn\u2019t need food, water, or air.You can set a condition for the spell to end early. The condition can be anything you choose, but it must occur or be visible within 1 mile of the target. Examples include \u201cafter 1,000 years\u201d or \u201cwhen the tarrasque awakens.\u201d This spell also ends if the tar-get takes any damage. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "d\n\nWith a touch, you magically sequester an object or a willing creature. For the duration, the target has the Invisible condition and can\u2019t be targeted by Divina-tion spells, detected by magic, or viewed remotely with magic.\n\nIf the target is a creature, it enters a state of sus-pended animation; it has the Unconscious condition, doesn\u2019t age, and doesn\u2019t need food, water, or air.\n\nYou can set a condition for the spell to end early. The condition can be anything you choose, but it must occur or be visible within 1 mile of the target. Examples include \u201cafter 1,000 years\u201d or \u201cwhen the tarrasque awakens.\u201d This spell also ends if the tar-get takes any damage.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

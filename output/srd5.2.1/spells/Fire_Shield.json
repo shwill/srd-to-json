@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Fire Shield",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a bit of phosphorus or a firefly"
+    },
+    "duration": "10 minutesWispy flames wreathe your body for the duration, shedding Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.The flames provide you with a warm shield or a chill shield, as you choose. The warm shield grants you Resistance to Cold damage, and the chill shield grants you Resistance to Fire damage.In addition, whenever a creature within 5 feet of you hits you with a melee attack roll, the shielderupts with flame. The attacker takes 2d8 Fire dam-age from a warm shield or 2d8 Cold damage from a chill shield. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nWispy flames wreathe your body for the duration, shedding Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.\n\nThe flames provide you with a warm shield or a chill shield, as you choose. The warm shield grants you Resistance to Cold damage, and the chill shield grants you Resistance to Fire damage.\n\nIn addition, whenever a creature within 5 feet of you hits you with a melee attack roll, the shield\n\nerupts with flame. The attacker takes 2d8 Fire dam-age from a warm shield or 2d8 Cold damage from a chill shield.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Ochre Jelly",
+    "size": "Large",
+    "type": "Ooze",
+    "subType": null,
+    "alignment": "Unaligned",
+    "hitPoints": {
+      "hp": 52,
+      "formula": "7d10 + 14"
+    },
+    "speed": {
+      "walk": 20,
+      "climb": 20
+    },
+    "senses": [
+      "Blindsight 60 ft.; Passive Perception 8"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

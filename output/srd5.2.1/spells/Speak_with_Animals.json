@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Speak with Animals",
+    "castingTime": {
+      "value": "Action or Ritual"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "10 minutesFor the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action\u2019s skill options with them.Most Beasts have little to say about topics that don\u2019t pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived within the past day. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nFor the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action\u2019s skill options with them.\n\nMost Beasts have little to say about topics that don\u2019t pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived within the past day.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

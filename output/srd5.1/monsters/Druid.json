@@ -1,0 +1,60 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Druid",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 11,
+      "type": "16 with barkskin",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 27,
+      "formula": "5d8 + 5"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "medicine": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "nature": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 14"
+    ],
+    "languages": [
+      "Druidic plus any two languages"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsQuarterstaff",
+        "description": "Melee Weapon Attack: +2 to hit (+4 to hit with shillelagh), reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, 4 (1d8) bludgeoning damage if wielded with two hands, or 6 (1d8 + 2) bludgeoning damage with shillelagh.Druids dwell in forests and other secluded wilderness locations, where they protect the natural world from monsters and the encroachment of civilization. Some are tribal shamans who heal the sick, pray to animal spirits, and provide spiritual guidance. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

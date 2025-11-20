@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hellish Rebuke",
+    "castingTime": {
+      "value": "Reaction, which you take in response to taking damage from a creature that you can see within 60 feet of yourself",
+      "trigger": "in response to taking damage from a creature that you can see within 60 feet of yourself"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousThe creature that damaged you is momentarily sur-rounded by green flames. It makes a Dexterity sav-ing throw, taking 2d10 Fire damage on a failed save or half as much damage on a successful one.Using a Higher-Level Spell Slot. The damage in-creases by 1d10 for each spell slot level above 1. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nThe creature that damaged you is momentarily sur-rounded by green flames. It makes a Dexterity sav-ing throw, taking 2d10 Fire damage on a failed save or half as much damage on a successful one.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

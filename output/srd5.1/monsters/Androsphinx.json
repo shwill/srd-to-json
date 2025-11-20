@@ -1,0 +1,73 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Androsphinx",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "lawful neutral",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 199,
+      "formula": "19d10 + 95"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 60
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 10,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 15,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "psychic; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "frightened"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 20"
+    ],
+    "languages": [
+      "Common",
+      "Sphinx"
+    ],
+    "challengeRating": {
+      "rating": 17.0,
+      "xp": 18000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The sphinx makes two claw attacks.Claw. Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage.Roar (3/Day). The sphinx emits a magical roar. Each time it roars before finishing a long rest, the roar is louder and the effect is different, as detailed below. Each creature within 500 feet of the sphinx and able to hear the roar must make a saving throw.First Roar. Each creature that fails a DC 18 Wisdom saving throw is frightened for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.Second Roar. Each creature that fails a DC 18 Wisdom saving throw is deafened and frightened for 1 minute. A frightened creature is paralyzed and can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.Third Roar. Each creature makes a DC 18 Constitution saving throw. On a failed save, a creature takes 44 (8d10) thunder damage and is knocked prone. On a successful save, the creature takes half as much damage and isn\u2019t knocked prone. Legendary Actions The sphinx can take 3"
+      }
+    ],
+    "legendaryActionsIntro": "The sphinx can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature\u2019s turn. The sphinx regains spent legendary actions at the start of its turn."
+  }
+}

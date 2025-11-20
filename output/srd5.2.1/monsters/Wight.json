@@ -1,0 +1,78 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Wight",
+    "size": "Medium",
+    "type": "Undead",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 4,
+    "hitPoints": {
+      "hp": 82,
+      "formula": "11d8 + 33"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 15,
+        "modifier": 2
+      },
+      "dexterity": {
+        "score": 14,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 16,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 13,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 15,
+        "modifier": 2
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 13"
+    ],
+    "languages": [
+      "Common plus one other language"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "proficiencyBonus": 2
+  }
+}

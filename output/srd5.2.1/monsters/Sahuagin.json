@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Sahuagin",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 0,
+    "hitPoints": {
+      "hp": 22,
+      "formula": "4d8 + 4"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 13,
+        "modifier": 1
+      },
+      "dexterity": {
+        "score": 11,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 12,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 12,
+        "modifier": 1
+      },
+      "wisdom": {
+        "score": 13,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 9,
+        "modifier": -1
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "Sahuagin"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "proficiencyBonus": 2
+  }
+}

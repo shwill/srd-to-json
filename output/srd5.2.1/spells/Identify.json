@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Identify",
+    "castingTime": {
+      "value": "1 minute or Ritual"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a pearl worth 100+ GP"
+    },
+    "duration": "InstantaneousYou touch an object throughout the spell\u2019s casting. If the object is a magic item or some other magi-cal object, you learn its properties and how to use them, whether it requires Attunement, and how many charges it has, if any. You learn whether any ongoing spells are affecting the item and what theyare. If the item was created by a spell, you learn that spell\u2019s name.If you instead touch a creature throughout the casting, you learn which ongoing spells, if any, are currently affecting it. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch an object throughout the spell\u2019s casting. If the object is a magic item or some other magi-cal object, you learn its properties and how to use them, whether it requires Attunement, and how many charges it has, if any. You learn whether any ongoing spells are affecting the item and what they\n\nare. If the item was created by a spell, you learn that spell\u2019s name.\n\nIf you instead touch a creature throughout the casting, you learn which ongoing spells, if any, are currently affecting it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

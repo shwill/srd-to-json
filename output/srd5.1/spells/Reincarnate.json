@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Reincarnate",
+    "castingTime": {
+      "value": "1 hour"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "rare oils and unguents worth at least 1,000 gp, which the spell consumes"
+    },
+    "duration": "InstantaneousYou touch a dead humanoid or a piece of a dead humanoid. Provided that the creature has been dead no longer than 10 days, the spell forms a new adult body for it and then calls the soul to enter that body. If the target\u2019s soul isn\u2019t free or willing to do so, the spell fails.The magic fashions a new body for the creature to inhabit, which likely causes the creature\u2019s race to change. The GM rolls a d100 and consults the following table to determine what form the creature takes when restored to life, or the GM chooses a form.d100 Race01-04 Dragonborn05-13 Dwarf, hill14-21 Dwarf, mountain22-25 Elf, dark26-34 Elf, high35-42 Elf, wood43-46 Gnome, forest47-52 Gnome, rock53-56 Half---elf57-60 Half---orc61-68 Halfling, lightfoot69-76 Halfling, stout77-96 Human97-00 TieflingThe reincarnated creature recalls its former life and experiences. It retains the capabilities it had in its original form, except it exchanges its original race for the new one and changes its racial traits accordingly. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

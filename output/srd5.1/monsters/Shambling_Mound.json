@@ -1,0 +1,72 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Shambling Mound",
+    "size": "Large",
+    "type": "Plant",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 136,
+      "formula": "16d10 + 48"
+    },
+    "speed": {
+      "walk": 20,
+      "swim": 20
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold",
+      "fire"
+    ],
+    "damageImmunities": [
+      "lightning"
+    ],
+    "conditionImmunities": [
+      "blinded",
+      "deafened",
+      "exhaustion"
+    ],
+    "senses": [
+      "blindsight 60 ft. (blind beyond this radius)",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The shambling mound makes two slam attacks. If both attacks hit a Medium or smaller target, the target is grappled (escape DC 14), and the shambling mound uses its Engulf on it.Slam. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.Engulf. The shambling mound engulfs a Medium or smaller creature grappled by it. The engulfed target is blinded, restrained, and unable to breathe, and it must18 (+4) 8 (-1) 18 (+4) 7 (-2) 10 (+0) 3 (-4)Senses blindsight 10 ft., darkvision 60 ft., passive Perception 10Damage Immunities poisonCondition Immunities charmed, exhaustion, frightened, paralyzed, poisonedLanguages understands commands given in any language but can\u2019t speakChallenge 7 (2,900 XP)Bound. The shield guardian is magically bound to an amulet. As long as the guardian and its amulet are on the same plane of existence, the amulet\u2019s wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet. If the guardian is within 60 feet of the amulet\u2019s wearer, half of any damage the wearer takes (rounded up) is transferred to the guardian.Regeneration. The shield guardian regains 10 hit points at the start of its turn if it has at least 1 hit point.Spell Storing. A spellcaster who wears the shield guardian\u2019s amulet can cause the guardian to store one spell of 4th level or lower. To do so, the wearer must cast the spell on the guardian. The spell has no effect but is stored within the guardian. When commanded to do so by the wearer or when a situation arises that was predefined by the spellcaster, the guardian casts the stored spell with any parameters set by the original caster, requiring no components. When the spell is cast or a new spell is stored, any previously stored spell is lost.ActionsMultiattack. The guardian makes two fist attacks.Fist. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+      }
+    ],
+    "reactions": [
+      {
+        "name": "Reactions Shield",
+        "description": "When a creature makes an attack against the wearer of the guardian\u2019s amulet, the guardian grants a+2 bonus to the wearer\u2019s AC if the guardian is within 5 feet of the wearer. < Previous | Contents | Next > Skeletons< Previous | Contents | Next >Skeletons SkeletonMinotaur SkeletonWarhorse SkeletonSTR DEX CON INT WIS CHASpecterArmor Class 12STR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

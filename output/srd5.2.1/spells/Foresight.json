@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Foresight",
+    "castingTime": {
+      "value": "1 minute"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a hummingbird feather"
+    },
+    "duration": "8 hoursYou touch a willing creature and bestow a limited ability to see into the immediate future. For the du-ration, the target has Advantage on D20 Tests, and other creatures have Disadvantage on attack rolls against it. The spell ends early if you cast it again. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a willing creature and bestow a limited ability to see into the immediate future. For the du-ration, the target has Advantage on D20 Tests, and other creatures have Disadvantage on attack rolls against it. The spell ends early if you cast it again.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Grimlock",
+    "size": "Medium",
+    "type": "Aberration",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 11,
+      "formula": "2d8 + 2"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 30 ft.; Passive Perception 13"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "proficiencyBonus": 2
+  }
+}

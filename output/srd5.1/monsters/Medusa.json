@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Medusa",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 127,
+      "formula": "17d8 + 51"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "acid"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 14"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 6.0,
+      "xp": 2300
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The medusa makes either three melee attacks-one with its snake hair and two with its shortsword-or two ranged attacks with its longbow.Snake Hair. Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage plus 14 (4d6) poison damage.Shortsword. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Longbow. Ranged Weapon Attack: +5 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage plus 7 (2d6) poison damage. < Previous | Contents | Next > Mephits< Previous | Contents | Next >Mephits Dust MephitArmor Class 12STR DEX CON INT WIS CHAIce MephitArmor Class 11Magma MephitArmor Class 11STR DEX CON INT WIS CHASteam MephitArmor Class 10STR DEX CON INT WIS CHAMerfolkArmor Class 11STR DEX CON INT WIS CHAMerrowSTR DEX CON INT WIS CHAMimicSTR DEX CON INT WIS CHADamage Immunities acidLanguages -Minotaur < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

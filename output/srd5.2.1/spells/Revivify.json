@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Revivify",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a diamond worth 300+ GP, which the spell consumes"
+    },
+    "duration": "InstantaneousYou touch a creature that has died within the last minute. That creature revives with 1 Hit Point. This spell can\u2019t revive a creature that has died of old age, nor does it restore any missing body parts. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a creature that has died within the last minute. That creature revives with 1 Hit Point. This spell can\u2019t revive a creature that has died of old age, nor does it restore any missing body parts.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

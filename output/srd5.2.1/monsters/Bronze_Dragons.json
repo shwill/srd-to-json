@@ -1,0 +1,81 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Bronze Dragons",
+    "size": "Medium",
+    "type": "Dragon",
+    "subType": "Metallic",
+    "alignment": "Lawful Good",
+    "armor": {
+      "ac": 15,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 39,
+      "formula": "6d8 + 12"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 17,
+        "modifier": 3
+      },
+      "dexterity": {
+        "score": 10,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 15,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 12,
+        "modifier": 1
+      },
+      "wisdom": {
+        "score": 11,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 15,
+        "modifier": 2
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 10 ft.",
+      "Darkvision 60 ft.; Passive Perception 14"
+    ],
+    "languages": [
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

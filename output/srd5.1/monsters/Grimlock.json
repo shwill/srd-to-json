@@ -1,0 +1,64 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Grimlock",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "grimlock",
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 11,
+      "formula": "2d8 + 2"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "conditionImmunities": [
+      "blinded"
+    ],
+    "senses": [
+      "blindsight 30 ft. or 10 ft. while deafened (blind beyond this radius)",
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Undercommon"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsSpiked Bone Club",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

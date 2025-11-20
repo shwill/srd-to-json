@@ -1,0 +1,58 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Elf, Drow",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "elf",
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 15,
+      "type": "chain shirt",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "3d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Elvish",
+      "Undercommon"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsShortsword",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Hand Crossbow. Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercingdamage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour. If the saving throw fails by 5 or more, the target is also unconscious while poisoned in this way. The target wakes up if it takes damage or if another creature takes an action to shake it awake. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

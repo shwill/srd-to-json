@@ -1,0 +1,78 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Cultists",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Humanoid, Neutral",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 9,
+      "formula": "2d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 11,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 12,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 10,
+        "modifier": 0
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 11,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 10,
+        "modifier": 0
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "proficiencyBonus": 2
+  }
+}

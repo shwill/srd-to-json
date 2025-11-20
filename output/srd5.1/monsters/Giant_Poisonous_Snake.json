@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Poisonous Snake",
+    "size": "Medium",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 11,
+      "formula": "2d8 + 2"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "blindsight 10 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 6 (1d4 + 4) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

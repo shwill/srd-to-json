@@ -1,0 +1,83 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Barbed Devil",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": "Devil",
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 15,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 110,
+      "formula": "13d8 + 52"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 16,
+        "modifier": 3
+      },
+      "dexterity": {
+        "score": 17,
+        "modifier": 3
+      },
+      "constitution": {
+        "score": 18,
+        "modifier": 4
+      },
+      "intelligence": {
+        "score": 12,
+        "modifier": 1
+      },
+      "wisdom": {
+        "score": 14,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 14,
+        "modifier": 2
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 18"
+    ],
+    "languages": [
+      "Infernal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "proficiencyBonus": 3
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Glabrezu",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "Demon",
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 6,
+    "hitPoints": {
+      "hp": 189,
+      "formula": "18d10 + 90"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 20,
+        "modifier": 5
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 21,
+        "modifier": 5
+      },
+      "intelligence": {
+        "score": 19,
+        "modifier": 4
+      },
+      "wisdom": {
+        "score": 17,
+        "modifier": 3
+      },
+      "charisma": {
+        "score": 16,
+        "modifier": 3
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 17"
+    ],
+    "languages": [
+      "Abyssal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 9.0,
+      "xp": 5000
+    },
+    "proficiencyBonus": 4
+  }
+}

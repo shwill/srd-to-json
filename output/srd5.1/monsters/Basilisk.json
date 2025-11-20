@@ -1,0 +1,47 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Basilisk",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 52,
+      "formula": "8d8 + 16"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 9"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage plus 7 (2d6) poison damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

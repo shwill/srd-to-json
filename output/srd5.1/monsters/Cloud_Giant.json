@@ -1,0 +1,57 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Cloud Giant",
+    "size": "Huge",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "neutral good (50%) or neutral evil (50%)",
+    "armor": {
+      "ac": 14,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 200,
+      "formula": "16d12 + 96"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "insight": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 17"
+    ],
+    "languages": [
+      "Common",
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 9.0,
+      "xp": 5000
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The giant makes two morningstar attacks.Morningstar. Melee Weapon Attack: +12 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage.Rock. Ranged Weapon Attack: +12 to hit, range 60/240 ft., one target. Hit: 30 (4d10 + 8) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

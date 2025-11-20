@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Feather Fall",
+    "castingTime": {
+      "value": "1 reaction, which you take when you or a creature within 60 feet of you falls",
+      "trigger": "when you or a creature within 60 feet of you falls"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": "a small feather or piece of down"
+    },
+    "duration": "1 minuteChoose up to five falling creatures within range. A falling creature\u2019s rate of descent slows to 60 feet per round until the spell ends. If the creature lands before the spell ends, it takes no falling damage and can land on its feet, and the spell ends for that creature. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

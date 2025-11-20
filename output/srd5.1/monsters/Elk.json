@@ -1,0 +1,46 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Elk",
+    "size": "Large",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 10,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "2d10 + 2"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "senses": [
+      "passive Perception 10 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsRam",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.Hooves. Melee Weapon Attack: +5 to hit, reach 5 ft., one prone creature. Hit: 8 (2d4 + 3) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Wasp",
+    "size": "Medium",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "3d8"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 50
+    },
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsSting",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and thetarget must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

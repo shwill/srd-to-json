@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Illusory Script",
+    "castingTime": {
+      "value": "1 minute or Ritual"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": false,
+      "somatic": true,
+      "material": "ink worth 10+ GP, which the spell consumes"
+    },
+    "duration": "10 daysYou write on parchment, paper, or another suitable material and imbue it with an illusion that lasts for the duration. To you and any creatures you desig-nate when you cast the spell, the writing appears normal, seems to be written in your hand, and conveys whatever meaning you intended when you wrote the text. To all others, the writing appears as if it were written in an unknown or magical script that is unintelligible. Alternatively, the illusion can alter the meaning, handwriting, and language of the text, though the language must be one you know.If the spell is dispelled, the original script and the illusion both disappear.A creature that has Truesight can read the hidden message. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou write on parchment, paper, or another suitable material and imbue it with an illusion that lasts for the duration. To you and any creatures you desig-nate when you cast the spell, the writing appears normal, seems to be written in your hand, and conveys whatever meaning you intended when you wrote the text. To all others, the writing appears as if it were written in an unknown or magical script that is unintelligible. Alternatively, the illusion can alter the meaning, handwriting, and language of the text, though the language must be one you know.\n\nIf the spell is dispelled, the original script and the illusion both disappear.\n\nA creature that has Truesight can read the hidden message.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Young Gold Dragon",
+    "size": "Large",
+    "type": "Dragon",
+    "subType": null,
+    "alignment": "lawful good",
+    "armor": {
+      "ac": 18,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 178,
+      "formula": "17d10 + 85"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80,
+      "swim": 40
+    },
+    "skills": {
+      "insight": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "senses": [
+      "blindsight 30 ft.",
+      "darkvision 120 ft.",
+      "passive Perception 19"
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 10.0,
+      "xp": 5900
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The dragon makes three attacks: one with its bite and two with its claws.Bite. Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 17 (2d10 + 6) piercing damage.Claw. Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage.Breath Weapons (Recharge 5-6). The dragon uses one of the following breath weapons.Fire Breath. The dragon exhales fire in a 30---foot cone. Each creature in that area must make a DC 17 Dexterity saving throw, taking 55 (10d10) fire damage on a failed save, or half as much damage on a successful one.Weakening Breath. The dragon exhales gas in a 30---foot cone. Each creature in that area must succeed on a DC 17 Strength saving throw or have disadvantage on Strength---based attack rolls, Strength checks, and Strength saving throws for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

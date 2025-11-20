@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Lesser Restoration",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousYou touch a creature and end one condition on it: Blinded, Deafened, Paralyzed, or Poisoned. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a creature and end one condition on it: Blinded, Deafened, Paralyzed, or Poisoned.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Salamander",
+    "size": "Large",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 15,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 90,
+      "formula": "12d10 + 24"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 18,
+        "modifier": 4
+      },
+      "dexterity": {
+        "score": 14,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 15,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 11,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 10,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 12,
+        "modifier": 1
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "Primordial (Ignan)"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "proficiencyBonus": 3
+  }
+}

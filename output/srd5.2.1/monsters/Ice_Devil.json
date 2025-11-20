@@ -1,0 +1,82 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Ice Devil",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "Devil",
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 7,
+    "hitPoints": {
+      "hp": 228,
+      "formula": "24d10 + 96"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 21,
+        "modifier": 5
+      },
+      "dexterity": {
+        "score": 14,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 18,
+        "modifier": 4
+      },
+      "intelligence": {
+        "score": 18,
+        "modifier": 4
+      },
+      "wisdom": {
+        "score": 15,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 18,
+        "modifier": 4
+      }
+    },
+    "skills": {
+      "insight": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 120 ft.; Passive Perception 17"
+    ],
+    "languages": [
+      "Infernal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 14.0,
+      "xp": 11500
+    },
+    "proficiencyBonus": 5
+  }
+}

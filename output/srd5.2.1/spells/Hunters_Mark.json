@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hunter\u2019s Mark",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "90 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 hourYou magically mark one creature you can see within range as your quarry. Until the spell ends, you deal an extra 1d6 Force damage to the target whenever you hit it with an attack roll. You also have Advan-tage on any Wisdom (Perception or Survival) check you make to find it.If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action to move the mark to a new creature you can see within range.Using a Higher-Level Spell Slot. Your Concentra-tion can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours). < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nYou magically mark one creature you can see within range as your quarry. Until the spell ends, you deal an extra 1d6 Force damage to the target whenever you hit it with an attack roll. You also have Advan-tage on any Wisdom (Perception or Survival) check you make to find it.\n\nIf the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action to move the mark to a new creature you can see within range.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

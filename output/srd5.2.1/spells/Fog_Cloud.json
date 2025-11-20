@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Fog Cloud",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 hourYou create a 20-foot-radius Sphere of fog centered on a point within range. The Sphere is Heavily Ob-scured. It lasts for the duration or until a strong wind (such as one created by Gust of Wind) dis-perses it.Using a Higher-Level Spell Slot. The fog\u2019s radius increases by 20 feet for each spell slot level above 1. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nYou create a 20-foot-radius Sphere of fog centered on a point within range. The Sphere is Heavily Ob-scured. It lasts for the duration or until a strong wind (such as one created by Gust of Wind) dis-perses it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

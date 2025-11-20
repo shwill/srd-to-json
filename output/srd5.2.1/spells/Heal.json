@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Heal",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousChoose a creature that you can see within range. Positive energy washes through the target, restor-ing 70 Hit Points. This spell also ends the Blinded, Deafened, and Poisoned conditions on the target.Using a Higher-Level Spell Slot. The healing in-creases by 10 for each spell slot level above 6. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nChoose a creature that you can see within range. Positive energy washes through the target, restor-ing 70 Hit Points. This spell also ends the Blinded, Deafened, and Poisoned conditions on the target.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Tiger",
+    "size": "Large",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 37,
+      "formula": "5d10 + 10"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 13"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.Claw. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

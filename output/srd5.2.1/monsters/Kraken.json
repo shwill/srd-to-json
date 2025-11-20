@@ -1,0 +1,82 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Kraken",
+    "size": "Gargantuan",
+    "type": "Monstrosity",
+    "subType": "Titan",
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 14,
+    "hitPoints": {
+      "hp": 481,
+      "formula": "26d20 + 208"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 120
+    },
+    "abilities": {
+      "strength": {
+        "score": 30,
+        "modifier": 10
+      },
+      "dexterity": {
+        "score": 11,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 26,
+        "modifier": 8
+      },
+      "intelligence": {
+        "score": 22,
+        "modifier": 6
+      },
+      "wisdom": {
+        "score": 18,
+        "modifier": 4
+      },
+      "charisma": {
+        "score": 20,
+        "modifier": 5
+      }
+    },
+    "skills": {
+      "history": {
+        "bonus": 13,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 21"
+    ],
+    "languages": [
+      "Understands Abyssal",
+      "Celestial",
+      "Infernal",
+      "and Primordial but can\u2019t speak; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 23.0,
+      "xp": 50000
+    },
+    "proficiencyBonus": 7
+  }
+}

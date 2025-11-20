@@ -1,0 +1,47 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Rat",
+    "size": "Small",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 7,
+      "formula": "2d6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.Variant: Diseased Giant RatsSome giant rats carry vile diseases that they spread with their bites. A diseased giant rat has a challenge rating of 1/8 (25 XP) and the following action instead of its normal bite attack.Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 10 Constitution saving throw or contract a disease. Until the disease is cured, the target can\u2019t regain hit points except by magical means, and the target\u2019s hit point maximum decreases by 3 (1d6) every 24 hours. If the target\u2019s hit point maximum drops to 0 as a result of this disease, the target dies. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

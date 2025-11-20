@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Efreeti",
+    "size": "Large",
+    "type": "Elemental",
+    "subType": "Genie",
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 212,
+      "formula": "17d10 + 119"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 60
+    },
+    "abilities": {
+      "strength": {
+        "score": 22,
+        "modifier": 6
+      },
+      "dexterity": {
+        "score": 12,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 24,
+        "modifier": 7
+      },
+      "intelligence": {
+        "score": 16,
+        "modifier": 3
+      },
+      "wisdom": {
+        "score": 15,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 19,
+        "modifier": 4
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 12"
+    ],
+    "languages": [
+      "Primordial (Ignan)"
+    ],
+    "challengeRating": {
+      "rating": 11.0,
+      "xp": 7200
+    },
+    "proficiencyBonus": 4
+  }
+}

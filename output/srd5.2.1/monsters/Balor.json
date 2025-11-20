@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Balor",
+    "size": "Huge",
+    "type": "Fiend",
+    "subType": "Demon",
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 19,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 14,
+    "hitPoints": {
+      "hp": 287,
+      "formula": "23d12 + 138"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "abilities": {
+      "strength": {
+        "score": 26,
+        "modifier": 8
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 22,
+        "modifier": 6
+      },
+      "intelligence": {
+        "score": 20,
+        "modifier": 5
+      },
+      "wisdom": {
+        "score": 16,
+        "modifier": 3
+      },
+      "charisma": {
+        "score": 22,
+        "modifier": 6
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 19"
+    ],
+    "languages": [
+      "Abyssal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 19.0,
+      "xp": 22000
+    },
+    "proficiencyBonus": 6
+  }
+}

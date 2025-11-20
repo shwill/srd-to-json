@@ -1,0 +1,80 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Invisible Stalker",
+    "size": "Large",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 7,
+    "hitPoints": {
+      "hp": 97,
+      "formula": "13d10 + 26"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 50
+    },
+    "abilities": {
+      "strength": {
+        "score": 16,
+        "modifier": 3
+      },
+      "dexterity": {
+        "score": 19,
+        "modifier": 4
+      },
+      "constitution": {
+        "score": 14,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 15,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 11,
+        "modifier": 0
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 10,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 18"
+    ],
+    "languages": [
+      "Common",
+      "Primordial (Auran)"
+    ],
+    "challengeRating": {
+      "rating": 6.0,
+      "xp": 2300
+    },
+    "proficiencyBonus": 3
+  }
+}

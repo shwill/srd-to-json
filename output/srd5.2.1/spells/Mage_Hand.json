@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mage Hand",
+    "level": 0,
+    "school": "conjuration",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 minuteA spectral, floating hand appears at a point you choose within range. The hand lasts for the dura-tion. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.When you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial.As a Magic action on your later turns, you can con-trol the hand thus again. As part of that action, you can move the hand up to 30 feet.The hand can\u2019t attack, activate magic items, or carry more than 10 pounds. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nA spectral, floating hand appears at a point you choose within range. The hand lasts for the dura-tion. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.\n\nWhen you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial.\n\nAs a Magic action on your later turns, you can con-trol the hand thus again. As part of that action, you can move the hand up to 30 feet.\n\nThe hand can\u2019t attack, activate magic items, or carry more than 10 pounds.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

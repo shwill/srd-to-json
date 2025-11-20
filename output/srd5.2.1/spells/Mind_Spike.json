@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mind Spike",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": false,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 hourYou drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target\u2019s location until the spell ends, but only while the two of you are on the same planeof existence. While you have this knowledge, the target can\u2019t become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you.Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 2. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nYou drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target\u2019s location until the spell ends, but only while the two of you are on the same plane\n\nof existence. While you have this knowledge, the target can\u2019t become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

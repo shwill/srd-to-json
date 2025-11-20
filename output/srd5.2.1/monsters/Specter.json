@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Specter",
+    "size": "Medium",
+    "type": "Undead",
+    "subType": null,
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 22,
+      "formula": "5d8"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 50
+    },
+    "abilities": {
+      "strength": {
+        "score": 1,
+        "modifier": -5
+      },
+      "dexterity": {
+        "score": 14,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 11,
+        "modifier": 0
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 10,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 11,
+        "modifier": 0
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "Understands Common plus one other language but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "proficiencyBonus": 2
+  }
+}

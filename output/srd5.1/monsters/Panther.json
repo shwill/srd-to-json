@@ -1,0 +1,55 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Panther",
+    "size": "Medium",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "3d8"
+    },
+    "speed": {
+      "walk": 50,
+      "climb": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 14"
+    ],
+    "languages": [],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Claw. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

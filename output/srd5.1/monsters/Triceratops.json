@@ -1,0 +1,46 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Triceratops",
+    "size": "Huge",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 95,
+      "formula": "10d12 + 30"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "Actions Gore",
+        "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 24 (4d8 + 6) piercing damage.Stomp. Melee Weapon Attack: +9 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

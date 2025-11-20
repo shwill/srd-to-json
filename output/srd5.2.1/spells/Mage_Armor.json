@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mage Armor",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a piece of cured leather"
+    },
+    "duration": "8 hoursYou touch a willing creature who isn\u2019t wearing armor. Until the spell ends, the target\u2019s base AC be-comes 13 plus its Dexterity modifier. The spell ends early if the target dons armor. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a willing creature who isn\u2019t wearing armor. Until the spell ends, the target\u2019s base AC be-comes 13 plus its Dexterity modifier. The spell ends early if the target dons armor.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

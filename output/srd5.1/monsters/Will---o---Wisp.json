@@ -1,0 +1,76 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Will---o\u2019---Wisp",
+    "size": "Tiny",
+    "type": "Undead",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 19,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 22,
+      "formula": "9d4"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": 50
+    },
+    "damageResistances": [
+      "acid",
+      "cold",
+      "fire",
+      "necrotic",
+      "thunder; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "lightning",
+      "poisonDamage Resistances acid",
+      "cold",
+      "fire",
+      "necrotic",
+      "thunder; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "conditionImmunities": [
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "poisoned",
+      "prone",
+      "restrained",
+      "unconscious"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "the languages it knew in life"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsShock",
+        "description": "Melee Spell Attack: +4 to hit, reach 5 ft., one creature. Hit: 9 (2d8) lightning damage.Invisibility. The will---o\u2019---wisp and its light magically become invisible until it attacks or uses its Consume Life, or until its concentration ends (as if concentrating on a spell). < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

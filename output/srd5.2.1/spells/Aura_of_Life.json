@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Aura of Life",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "Concentration, up to 10 minutesAn aura radiates from you in a 30-foot Emanation for the duration. While in the aura, you and your allies have Resistance to Necrotic damage, and your Hit Point maximums can\u2019t be reduced. If an ally with 0 Hit Points starts its turn in the aura, that ally re-gains 1 Hit Point. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nAn aura radiates from you in a 30-foot Emanation for the duration. While in the aura, you and your allies have Resistance to Necrotic damage, and your Hit Point maximums can\u2019t be reduced. If an ally with 0 Hit Points starts its turn in the aura, that ally re-gains 1 Hit Point.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

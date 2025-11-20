@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Veteran",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 17,
+      "type": "splint",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 58,
+      "formula": "9d8 + 18"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 12"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The veteran makes two longsword attacks. If it has a shortsword drawn, it can also make a shortsword attack.Longsword. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10+ 3) slashing damage if used with two hands.Shortsword. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.Heavy Crossbow. Ranged Weapon Attack: +3 to hit, range 100/400 ft., one target. Hit: 6 (1d10 + 1) piercing damage.Veterans are professional fighters that take up arms for pay or to protect something they believe in or value. Their ranks include soldiers retired from long service and warriors who never served anyone but themselves. < Previous | Contents"
+      }
+    ]
+  }
+}

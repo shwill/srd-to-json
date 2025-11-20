@@ -1,0 +1,64 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Scout",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 13,
+      "type": "leather armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 16,
+      "formula": "3d8 + 3"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "nature": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "survival": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 15"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The scout makes two melee attacks or two ranged attacks.Shortsword. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Longbow. Ranged Weapon Attack: +4 to hit, ranged 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.Scouts are skilled hunters and trackers who offer their services for a fee. Most hunt wild game, but a few work as bounty hunters, serve as guides, or provide military reconnaissance. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Confusion",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "90 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "three nut shells"
+    },
+    "duration": "Concentration, up to 1 minuteEach creature in a 10-foot-radius Sphere centered on a point you choose within range must succeed on a Wisdom saving throw, or that target can\u2019t take Bo-nus Actions or Reactions and must roll 1d10 at the start of each of its turns to determine its behavior for that turn, consulting the table below.1d10 Behavior for the Turn1 The target doesn\u2019t take an action, and it uses all its movement to move. Roll 1d4 for the direc-tion: 1, north; 2, east; 3, south; or 4, west.2-6 The target doesn\u2019t move or take actions.7-8 The target doesn\u2019t move, and it takes the At-tack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action.9-10 The target chooses its behavior.At the end of each of its turns, an affected target repeats the save, ending the spell on itself on a success.Using a Higher-Level Spell Slot. The Sphere\u2019s radius increases by 5 feet for each spell slot level above 4. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nEach creature in a 10-foot-radius Sphere centered on a point you choose within range must succeed on a Wisdom saving throw, or that target can\u2019t take Bo-nus Actions or Reactions and must roll 1d10 at the start of each of its turns to determine its behavior for that turn, consulting the table below.\n\n1d10 Behavior for the Turn\n\n1 The target doesn\u2019t take an action, and it uses all its movement to move. Roll 1d4 for the direc-tion: 1, north; 2, east; 3, south; or 4, west.\n\n\n\n2-6 The target doesn\u2019t move or take actions.\n\n7-8 The target doesn\u2019t move, and it takes the At-tack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action.\n\n\n\n9-10 The target chooses its behavior.\n\nAt the end of each of its turns, an affected target repeats the save, ending the spell on itself on a success.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

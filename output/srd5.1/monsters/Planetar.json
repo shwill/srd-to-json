@@ -1,0 +1,65 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Planetar",
+    "size": "Large",
+    "type": "Celestial",
+    "subType": null,
+    "alignment": "lawful good",
+    "armor": {
+      "ac": 19,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 200,
+      "formula": "16d10 + 112"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 120
+    },
+    "skills": {
+      "perception": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "radiant; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "exhaustion",
+      "frightened"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 21"
+    ],
+    "languages": [
+      "all",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 16.0,
+      "xp": 15000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The planetar makes two melee attacks.Greatsword. Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 21 (4d6 + 7) slashing damage plus 22 (5d8) radiant damage.Healing Touch (4/Day). The planetar touches another creature. The target magically regains 30 (6d8 + 3) hit points and is freed from any curse, disease, poison, blindness, or deafness. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Misty Step",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "InstantaneousBriefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nBriefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

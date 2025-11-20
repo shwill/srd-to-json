@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Mage",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 12,
+      "type": "15 with mage armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 40,
+      "formula": "9d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 11"
+    ],
+    "languages": [
+      "any four languages"
+    ],
+    "challengeRating": {
+      "rating": 6.0,
+      "xp": 2300
+    },
+    "actions": [
+      {
+        "name": "ActionsDagger",
+        "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.Mages spend their lives in the study and practice of magic. Good----aligned mages offer counsel to nobles and others in power, while evil mages dwell in isolated sites to perform unspeakable experiments without interference. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

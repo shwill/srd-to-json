@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hallow",
+    "castingTime": {
+      "value": "24 hours"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "incense worth 1,000+ GP, which the spell consumes"
+    },
+    "duration": "Until dispelledYou touch a point and infuse an area around it with holy or unholy power. The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of Hallow. The af-fected area has the following effects.Hallowed Ward. Choose any of these creature types: Aberration, Celestial, Elemental, Fey, Fiend, or Undead. Creatures of the chosen types can\u2019t willingly enter the area, and any creature that is possessed by or that has the Charmed or Fright-ened condition from such creatures isn\u2019t possessed, Charmed, or Frightened by them while in the area.Extra Effect. You bind an extra effect to the area from the list below:Courage. Creatures of any types you choose can\u2019t gain the Frightened condition while in the area.Darkness. Darkness fills the area. Normal light, as well as magical light created by spells of a level lower than this spell, can\u2019t illuminate the area.Daylight. Bright light fills the area. Magical Dark-ness created by spells of a level lower than this spell can\u2019t extinguish the light.Peaceful Rest. Dead bodies interred in the area can\u2019t be turned into Undead.Extradimensional Interference. Creatures of any types you choose can\u2019t enter or exit the area using teleportation or interplanar travel.Fear. Creatures of any types you choose have the Frightened condition while in the area.Resistance. Creatures of any types you choose have Resistance to one damage type of your choice while in the area.Silence. No sound can emanate from within the area, and no sound can reach into it.Tongues. Creatures of any types you choose can communicate with any other creature in the area even if they don\u2019t share a common language.Vulnerability. Creatures of any types you choose have Vulnerability to one damage type of your choice while in the area. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "d\n\nYou touch a point and infuse an area around it with holy or unholy power. The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of Hallow. The af-fected area has the following effects.\n\nCourage. Creatures of any types you choose can\u2019t gain the Frightened condition while in the area.\n\nDarkness. Darkness fills the area. Normal light, as well as magical light created by spells of a level lower than this spell, can\u2019t illuminate the area.\n\nDaylight. Bright light fills the area. Magical Dark-ness created by spells of a level lower than this spell can\u2019t extinguish the light.\n\nPeaceful Rest. Dead bodies interred in the area can\u2019t be turned into Undead.\n\nExtradimensional Interference. Creatures of any types you choose can\u2019t enter or exit the area using teleportation or interplanar travel.\n\nFear. Creatures of any types you choose have the Frightened condition while in the area.\n\nResistance. Creatures of any types you choose have Resistance to one damage type of your choice while in the area.\n\nSilence. No sound can emanate from within the area, and no sound can reach into it.\n\nTongues. Creatures of any types you choose can communicate with any other creature in the area even if they don\u2019t share a common language.\n\nVulnerability. Creatures of any types you choose have Vulnerability to one damage type of your choice while in the area.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

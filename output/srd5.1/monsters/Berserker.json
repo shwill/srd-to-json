@@ -1,0 +1,46 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Berserker",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any chaotic alignment",
+    "armor": {
+      "ac": 13,
+      "type": "hide armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 67,
+      "formula": "9d8 + 27"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsGreataxe",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d12 + 3) slashing damage.Hailing from uncivilized lands, unpredictable berserkers come together in war parties and seek conflict wherever they can find it. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

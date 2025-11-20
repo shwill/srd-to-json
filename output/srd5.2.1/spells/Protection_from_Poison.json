@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Protection from Poison",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 hourYou touch a creature and end the Poisoned condi-tion on it. For the duration, the target has Advan-tage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nYou touch a creature and end the Poisoned condi-tion on it. For the duration, the target has Advan-tage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

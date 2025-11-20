@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hallucinatory Terrain",
+    "castingTime": {
+      "value": "10 minutes"
+    },
+    "range": "300 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a mushroom"
+    },
+    "duration": "24 hoursYou make natural terrain in a 150-foot Cube in range look, sound, and smell like another sort of natural terrain. Thus, open fields or a road can be made to resemble a swamp, hill, crevasse, or some other difficult or impassable terrain. A pond can be made to seem like a grassy meadow, a precipice like a gentle slope, or a rock-strewn gully like a wide and smooth road. Manufactured structures, equipment, and creatures within the area aren\u2019t changed.The tactile characteristics of the terrain are un-changed, so creatures entering the area are likely to notice the illusion. If the difference isn\u2019t obvious by touch, a creature examining the illusion can take the Study action to make an Intelligence (Investiga-tion) check against your spell save DC to disbelieve it. If a creature discerns that the terrain is illusory, the creature sees a vague image superimposed on the real terrain. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou make natural terrain in a 150-foot Cube in range look, sound, and smell like another sort of natural terrain. Thus, open fields or a road can be made to resemble a swamp, hill, crevasse, or some other difficult or impassable terrain. A pond can be made to seem like a grassy meadow, a precipice like a gentle slope, or a rock-strewn gully like a wide and smooth road. Manufactured structures, equipment, and creatures within the area aren\u2019t changed.\n\nThe tactile characteristics of the terrain are un-changed, so creatures entering the area are likely to notice the illusion. If the difference isn\u2019t obvious by touch, a creature examining the illusion can take the Study action to make an Intelligence (Investiga-tion) check against your spell save DC to disbelieve it. If a creature discerns that the terrain is illusory, the creature sees a vague image superimposed on the real terrain.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

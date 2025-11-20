@@ -1,0 +1,61 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lizardfolk",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "lizardfolk",
+    "alignment": "neutral",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor, shield",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 22,
+      "formula": "4d8 + 4"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "survival": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The lizardfolk makes two melee attacks, each one with a different weapon.Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Heavy Club. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage.Javelin. Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Spiked Shield. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage. < Previous | Contents | Next > Lycanthropes< Previous | Contents | Next >Lycanthropes WerebearSTR DEX CON INT WIS CHAWereboarSTR DEX CON INT WIS CHAWereratArmor Class 12STR DEX CON INT WIS CHAWeretigerArmor Class 12STR DEX CON INT WIS CHAWerewolfSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

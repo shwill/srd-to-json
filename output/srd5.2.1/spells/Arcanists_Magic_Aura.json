@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Arcanist\u2019s Magic Aura",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a small square of silk"
+    },
+    "duration": "24 hoursWith a touch, you place an illusion on a willing crea-ture or an object that isn\u2019t being worn or carried. A creature gains the Mask effect below, and an object gains the False Aura effect below. The effect lasts for the duration. If you cast the spell on the same target every day for 30 days, the illusion lasts until dispelled.Mask (Creature). Choose a creature type other than the target\u2019s actual type. Spells and other magi-cal effects treat the target as if it were a creature of the chosen type.False Aura (Object). You change the way the tar-get appears to spells and magical effects that detect magical auras, such as Detect Magic. You can make a nonmagical object appear magical, make a magicitem appear nonmagical, or change the object\u2019s aura so that it appears to belong to a school of magic you choose. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nWith a touch, you place an illusion on a willing crea-ture or an object that isn\u2019t being worn or carried. A creature gains the Mask effect below, and an object gains the False Aura effect below. The effect lasts for the duration. If you cast the spell on the same target every day for 30 days, the illusion lasts until dispelled.\n\nFalse Aura (Object). You change the way the tar-get appears to spells and magical effects that detect magical auras, such as Detect Magic. You can make a nonmagical object appear magical, make a magic\n\nitem appear nonmagical, or change the object\u2019s aura so that it appears to belong to a school of magic you choose.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

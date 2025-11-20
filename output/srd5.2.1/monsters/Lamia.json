@@ -1,0 +1,83 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lamia",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 97,
+      "formula": "13d10 + 26"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 16,
+        "modifier": 3
+      },
+      "dexterity": {
+        "score": 13,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 15,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 14,
+        "modifier": 2
+      },
+      "wisdom": {
+        "score": 15,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 16,
+        "modifier": 3
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 12"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "proficiencyBonus": 2
+  }
+}

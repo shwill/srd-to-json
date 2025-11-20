@@ -1,0 +1,66 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Mummy",
+    "size": "Medium",
+    "type": "Undead",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 11,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 58,
+      "formula": "9d8 + 18"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "necrotic",
+      "poison"
+    ],
+    "damageVulnerabilities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "the languages it knew in life"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The mummy can use its Dreadful Glare and makes one attack with its rotting fist.Rotting Fist. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage plus 10 (3d6) necrotic damage. If the target is a creature, it must succeed on a DC 12 Constitution saving throw or be cursed with mummy rot. The cursedtarget can\u2019t regain hit points, and its hit point maximum decreases by 10 (3d6) for every 24 hours that elapse. If the curse reduces the target\u2019s hit point maximum to 0, the target dies, and its body turns to dust. The curse lasts until removed by the remove curse spell or other magic.Dreadful Glare. The mummy targets one creature it can see within 60 feet of it. If the target can see the mummy, it must succeed on a DC 11 Wisdom saving throw against this magic or become frightened until the end of the mummy\u2019s next turn. If the target fails the saving throw by 5 or more, it is also paralyzed for the same duration. A target that succeeds on the saving throw is immune to the Dreadful Glare of allmummies (but not mummy lords) for the next 24 hours. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

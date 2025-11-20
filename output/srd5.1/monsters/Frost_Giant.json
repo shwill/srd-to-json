@@ -1,0 +1,59 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Frost Giant",
+    "size": "Huge",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 15,
+      "type": "patchwork armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 138,
+      "formula": "12d12 + 60"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "cold"
+    ],
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 8.0,
+      "xp": 3900
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The giant makes two greataxe attacks.Greataxe. Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 25 (3d12 + 6) slashing damage.Rock. Ranged Weapon Attack: +9 to hit, range 60/240 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

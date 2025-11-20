@@ -1,0 +1,44 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Ankheg",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 0,
+    "hitPoints": {
+      "hp": 45,
+      "formula": "6d10 + 12"
+    },
+    "speed": {
+      "walk": 30,
+      "burrow": 10
+    },
+    "senses": [
+      "Darkvision 60 ft.",
+      "Tremorsense 60 ft.; Passive Perception 11"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

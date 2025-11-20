@@ -1,0 +1,59 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Fire Giant",
+    "size": "Huge",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 18,
+      "type": "plate",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 162,
+      "formula": "13d12 + 78"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "fire"
+    ],
+    "senses": [
+      "passive Perception 16"
+    ],
+    "languages": [
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 9.0,
+      "xp": 5000
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The giant makes two greatsword attacks.Greatsword. Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 28 (6d6 + 7) slashing damage.Rock. Ranged Weapon Attack: +11 to hit, range 60/240 ft., one target. Hit: 29 (4d10 + 7) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

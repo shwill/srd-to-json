@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Troll",
+    "size": "Large",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 84,
+      "formula": "8d10 + 40"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The troll makes three attacks: one with its bite and two with its claws.Bite. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage.Claw. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

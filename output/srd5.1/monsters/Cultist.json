@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Cultist",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any non---good alignment",
+    "armor": {
+      "ac": 12,
+      "type": "leather armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 9,
+      "formula": "2d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "actions": [
+      {
+        "name": "ActionsScimitar",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) slashing damage.Cultists swear allegiance to dark powers such as elemental princes, demon lords, or archdevils. Most conceal their loyalties to avoid being ostracized, imprisoned, or executed for their beliefs. Unlike evilacolytes, cultists often show signs of insanity in their beliefs and practices. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Counterspell",
+    "castingTime": {
+      "value": "Reaction, which you take when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components",
+      "trigger": "when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": false,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousYou attempt to interrupt a creature in the process of casting a spell. The creature makes a Constitution saving throw. On a failed save, the spell dissipates with no effect, and the action, Bonus Action, or Re-action used to cast it is wasted. If that spell was cast with a spell slot, the slot isn\u2019t expended. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou attempt to interrupt a creature in the process of casting a spell. The creature makes a Constitution saving throw. On a failed save, the spell dissipates with no effect, and the action, Bonus Action, or Re-action used to cast it is wasted. If that spell was cast with a spell slot, the slot isn\u2019t expended.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

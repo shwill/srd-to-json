@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Death Ward",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "8 hoursYou touch a creature and grant it a measure of pro-tection from death. The first time the target would drop to 0 Hit Points before the spell ends, the target instead drops to 1 Hit Point, and the spell ends.If the spell is still in effect when the target is sub-jected to an effect that would kill it instantly with-out dealing damage, that effect is negated against the target, and the spell ends. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a creature and grant it a measure of pro-tection from death. The first time the target would drop to 0 Hit Points before the spell ends, the target instead drops to 1 Hit Point, and the spell ends.\n\nIf the spell is still in effect when the target is sub-jected to an effect that would kill it instantly with-out dealing damage, that effect is negated against the target, and the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

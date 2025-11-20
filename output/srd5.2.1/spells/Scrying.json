@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Scrying",
+    "castingTime": {
+      "value": "10 minutes"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a focus worth 1,000+ GP, such asa crystal ball, mirror, or water-filled font"
+    },
+    "duration": "Concentration, up to 10 minutesYou can see and hear a creature you choose that is on the same plane of existence as you. The target makes a Wisdom saving throw, which is modified (see the tables below) by how well you know the target and the sort of physical connection you have to it. The target doesn\u2019t know what it is making the save against, only that it feels uneasy.Your Knowledge of the Target Is \u2026 Save ModifierSecondhand (heard of the target) +5Firsthand (met the target) +0Extensive (know the target well) -5You Have the Target\u2019s \u2026 Save ModifierPicture or other likeness -2Garment or other possession -4Body part, lock of hair, or bit of nail -10On a successful save, the target isn\u2019t affected, and you can\u2019t use this spell on it again for 24 hours.On a failed save, the spell creates an Invisible, intangible sensor within 10 feet of the target. You can see and hear through the sensor as if you were there. The sensor moves with the target, remaining within 10 feet of it for the duration. If something can see the sensor, it appears as a luminous orb about the size of your fist.Instead of targeting a creature, you can target a location you have seen. When you do so, the sensor appears at that location and doesn\u2019t move. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou can see and hear a creature you choose that is on the same plane of existence as you. The target makes a Wisdom saving throw, which is modified (see the tables below) by how well you know the target and the sort of physical connection you have to it. The target doesn\u2019t know what it is making the save against, only that it feels uneasy.\n\nYour Knowledge of the Target Is \u2026 Save Modifier\n\nSecondhand (heard of the target) +5\n\n\n\nFirsthand (met the target) +0\n\nExtensive (know the target well) -5\n\n\n\nYou Have the Target\u2019s \u2026 Save Modifier\n\nPicture or other likeness -2\n\n\n\nGarment or other possession -4\n\nBody part, lock of hair, or bit of nail -10\n\n\n\nOn a successful save, the target isn\u2019t affected, and you can\u2019t use this spell on it again for 24 hours.\n\nOn a failed save, the spell creates an Invisible, intangible sensor within 10 feet of the target. You can see and hear through the sensor as if you were there. The sensor moves with the target, remaining within 10 feet of it for the duration. If something can see the sensor, it appears as a luminous orb about the size of your fist.\n\nInstead of targeting a creature, you can target a location you have seen. When you do so, the sensor appears at that location and doesn\u2019t move.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

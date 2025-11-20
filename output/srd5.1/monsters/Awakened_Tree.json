@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Awakened Tree",
+    "size": "Huge",
+    "type": "Plant",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 59,
+      "formula": "7d12 + 14"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing"
+    ],
+    "damageVulnerabilities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "one language known by its creator"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsSlam",
+        "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 14 (3d6 + 4) bludgeoning damage.An awakened tree is an ordinary tree given sentience and mobility by the awaken spell or similar magic. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

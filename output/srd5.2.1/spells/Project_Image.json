@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Project Image",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "500 miles",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a statuette of yourself worth5+ GP"
+    },
+    "duration": "Concentration, up to 1 dayYou create an illusory copy of yourself that lasts for the duration. The copy can appear at any location within range that you have seen before, regardless of intervening obstacles. The illusion looks and sounds like you, but it is intangible. If the illusion takes any damage, it disappears, and the spell ends.You can see through the illusion\u2019s eyes and hear through its ears as if you were in its space. As a Magic action, you can move it up to 60 feet and make it gesture, speak, and behave in whatever way you choose. It mimics your mannerisms perfectly.Physical interaction with the image reveals it to be illusory, since things can pass through it. A creature that takes the Study action to examinethe image can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illu-sion for what it is, the creature can see through theimage, and any noise it makes sounds hollow to the creature. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "y\n\nYou create an illusory copy of yourself that lasts for the duration. The copy can appear at any location within range that you have seen before, regardless of intervening obstacles. The illusion looks and sounds like you, but it is intangible. If the illusion takes any damage, it disappears, and the spell ends.\n\nYou can see through the illusion\u2019s eyes and hear through its ears as if you were in its space. As a Magic action, you can move it up to 60 feet and make it gesture, speak, and behave in whatever way you choose. It mimics your mannerisms perfectly.\n\nPhysical interaction with the image reveals it to be illusory, since things can pass through it. A creature that takes the Study action to examine\n\nthe image can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illu-sion for what it is, the creature can see through the\n\nimage, and any noise it makes sounds hollow to the creature.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

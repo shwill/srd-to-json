@@ -1,0 +1,62 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Vrock",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "demon",
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 104,
+      "formula": "11d10 + 44"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 60
+    },
+    "damageResistances": [
+      "cold",
+      "fire",
+      "lightning; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 11"
+    ],
+    "languages": [
+      "Abyssal",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 6.0,
+      "xp": 2300
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The vrock makes two attacks: one with its beak and one with its talons.Beak. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.Talons. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.Spores (Recharge 6). A 15---foot---radius cloud of toxic spores extends out from the vrock. The spores spread around corners. Each creature in that area must succeed on a DC 14 Constitution saving throw or become poisoned. While poisoned in this way, a target takes 5 (1d10) poison damage at the start of each of its turns. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Emptying a vial of holy water on the target also ends the effect on it.Stunning Screech (1/Day). The vrock emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn\u2019t a demon must succeed on a DC 14 Constitution saving throw or be stunned until the end of the vrock\u2019s next turn. < Previous | Contents | Next > Devils< Previous | Contents | Next >Devils Barbed DevilSTR DEX CON INT WIS CHABearded DevilSTR DEX CON INT WIS CHABone DevilSTR DEX CON INT WIS CHAChain DevilSTR DEX CON INT WIS CHAErinyesSTR DEX CON INT WIS CHAHorned DevilSTR DEX CON INT WIS CHAIce DevilSTR DEX CON INT WIS CHAImpArmor Class 13STR DEX CON INT WIS CHALemureArmor Class 7Damage Resistances coldPit FiendSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

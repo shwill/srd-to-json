@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Divination",
+    "castingTime": {
+      "value": "Action or Ritual"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "incense worth 25+ GP, which thespell consumes"
+    },
+    "duration": "InstantaneousThis spell puts you in contact with a god or a god\u2019s servants. You ask one question about a specific goal, event, or activity to occur within 7 days. The GM of-fers a truthful reply, which might be a short phrase or cryptic rhyme. The spell doesn\u2019t account for cir-cumstances that might change the answer, such as the casting of other spells.If you cast the spell more than once before finish-ing a Long Rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nThis spell puts you in contact with a god or a god\u2019s servants. You ask one question about a specific goal, event, or activity to occur within 7 days. The GM of-fers a truthful reply, which might be a short phrase or cryptic rhyme. The spell doesn\u2019t account for cir-cumstances that might change the answer, such as the casting of other spells.\n\nIf you cast the spell more than once before finish-ing a Long Rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

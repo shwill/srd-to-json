@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Planetar",
+    "size": "Large",
+    "type": "Celestial",
+    "subType": "Angel",
+    "alignment": "Lawful Good",
+    "armor": {
+      "ac": 19,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 10,
+    "hitPoints": {
+      "hp": 262,
+      "formula": "21d10 + 147"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 120
+    },
+    "abilities": {
+      "strength": {
+        "score": 24,
+        "modifier": 7
+      },
+      "dexterity": {
+        "score": 20,
+        "modifier": 5
+      },
+      "constitution": {
+        "score": 24,
+        "modifier": 7
+      },
+      "intelligence": {
+        "score": 19,
+        "modifier": 4
+      },
+      "wisdom": {
+        "score": 22,
+        "modifier": 6
+      },
+      "charisma": {
+        "score": 25,
+        "modifier": 7
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 21"
+    ],
+    "languages": [
+      "All; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 16.0,
+      "xp": 15000
+    },
+    "proficiencyBonus": 5
+  }
+}

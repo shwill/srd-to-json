@@ -1,0 +1,42 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Berserker",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Humanoid, Neutral",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 67,
+      "formula": "9d8 + 27"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

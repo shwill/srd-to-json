@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Heat Metal",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a piece of iron and a flame"
+    },
+    "duration": "Concentration, up to 1 minuteChoose a manufactured metal object, such as a metal weapon or a suit of Heavy or Medium metal armor, that you can see within range. You cause the object to glow red-hot. Any creature in physicalcontact with the object takes 2d8 Fire damage when you cast the spell. Until the spell ends, you can take a Bonus Action on each of your later turns to deal this damage again if the object is within range.If a creature is holding or wearing the object and takes the damage from it, the creature must suc-ceed on a Constitution saving throw or drop the object if it can. If it doesn\u2019t drop the object, it has Disadvantage on attack rolls and ability checks un-til the start of your next turn.Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 2. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nChoose a manufactured metal object, such as a metal weapon or a suit of Heavy or Medium metal armor, that you can see within range. You cause the object to glow red-hot. Any creature in physical\n\ncontact with the object takes 2d8 Fire damage when you cast the spell. Until the spell ends, you can take a Bonus Action on each of your later turns to deal this damage again if the object is within range.\n\nIf a creature is holding or wearing the object and takes the damage from it, the creature must suc-ceed on a Constitution saving throw or drop the object if it can. If it doesn\u2019t drop the object, it has Disadvantage on attack rolls and ability checks un-til the start of your next turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

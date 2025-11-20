@@ -1,0 +1,23 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Guidance",
+    "level": 0,
+    "school": "divination",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch Component: V, SDuration: Concentration, up to 1 minuteYou touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill. < Previous | Contents | Next >",
+    "duration": "Concentration, up to 1 minuteYou touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

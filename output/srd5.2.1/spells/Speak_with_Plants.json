@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Speak with Plants",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "10 minutesYou imbue plants in an immobile 30-foot Emanation with limited sentience and animation, giving them the ability to communicate with you and follow your simple commands. You can question plants about events in the spell\u2019s area within the past day, gain-ing information about creatures that have passed, weather, and other circumstances.You can also turn Difficult Terrain caused by plant growth (such as thickets and undergrowth) into ordinary terrain that lasts for the duration. Or youcan turn ordinary terrain where plants are present into Difficult Terrain that lasts for the duration.The spell doesn\u2019t enable plants to uproot them-selves and move about, but they can move their branches, tendrils, and stalks for you.If a Plant creature is in the area, you can commu-nicate with it as if you shared a common language. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou imbue plants in an immobile 30-foot Emanation with limited sentience and animation, giving them the ability to communicate with you and follow your simple commands. You can question plants about events in the spell\u2019s area within the past day, gain-ing information about creatures that have passed, weather, and other circumstances.\n\nYou can also turn Difficult Terrain caused by plant growth (such as thickets and undergrowth) into ordinary terrain that lasts for the duration. Or you\n\ncan turn ordinary terrain where plants are present into Difficult Terrain that lasts for the duration.\n\nThe spell doesn\u2019t enable plants to uproot them-selves and move about, but they can move their branches, tendrils, and stalks for you.\n\nIf a Plant creature is in the area, you can commu-nicate with it as if you shared a common language.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

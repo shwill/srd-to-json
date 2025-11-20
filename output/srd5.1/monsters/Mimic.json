@@ -1,0 +1,59 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Mimic",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": "shapechanger",
+    "alignment": "neutral",
+    "armor": {
+      "ac": 12,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 58,
+      "formula": "9d8 + 18"
+    },
+    "speed": {
+      "walk": 15
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "acid"
+    ],
+    "conditionImmunities": [
+      "prone"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 11 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsPseudopod",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage. If the mimic is in object form, the target is subjected to its Adhesive trait.Bite. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) acid damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

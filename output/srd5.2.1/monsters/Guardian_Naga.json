@@ -1,0 +1,85 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Guardian Naga",
+    "size": "Large",
+    "type": "Celestial",
+    "subType": null,
+    "alignment": "Lawful Good",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 4,
+    "hitPoints": {
+      "hp": 136,
+      "formula": "16d10 + 48"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 40,
+      "swim": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 19,
+        "modifier": 4
+      },
+      "dexterity": {
+        "score": 18,
+        "modifier": 4
+      },
+      "constitution": {
+        "score": 16,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 16,
+        "modifier": 3
+      },
+      "wisdom": {
+        "score": 19,
+        "modifier": 4
+      },
+      "charisma": {
+        "score": 18,
+        "modifier": 4
+      }
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 11,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 14"
+    ],
+    "languages": [
+      "Celestial",
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 10.0,
+      "xp": 5900
+    },
+    "proficiencyBonus": 4
+  }
+}

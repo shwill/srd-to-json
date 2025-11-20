@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Centaur",
+    "size": "Large",
+    "type": "Fey",
+    "subType": null,
+    "alignment": "Neutral Good",
+    "armor": {
+      "ac": 16,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 45,
+      "formula": "6d10 + 12"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Passive Perception 13"
+    ],
+    "languages": [
+      "Elvish",
+      "Sylvan"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Dust Mephit",
+    "size": "Small",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 17,
+      "formula": "5d6"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "poison"
+    ],
+    "damageVulnerabilities": [
+      "fire"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Auran",
+      "Terran"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsClaws",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) slashing damage.Blinding Breath (Recharge 6). The mephit exhales a 15---foot cone of blinding dust. Each creature in that area must succeed on a DC 10 Dexterity saving throw or be blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

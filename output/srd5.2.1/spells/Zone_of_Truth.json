@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Zone of Truth",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "10 minutesYou create a magical zone that guards against de-ception in a 15-foot-radius Sphere centered on a point within range. Until the spell ends, a creature that enters the spell\u2019s area for the first time on a turn or starts its turn there makes a Charisma sav-ing throw. On a failed save, a creature can\u2019t speak a deliberate lie while in the radius. You know whether a creature succeeds or fails on this save.An affected creature is aware of the spell and can avoid answering questions to which it would normally respond with a lie. Such a creature can be evasive yet must be truthful. < Previous | Contents",
+    "concentration": false,
+    "description": "s\n\nYou create a magical zone that guards against de-ception in a 15-foot-radius Sphere centered on a point within range. Until the spell ends, a creature that enters the spell\u2019s area for the first time on a turn or starts its turn there makes a Charisma sav-ing throw. On a failed save, a creature can\u2019t speak a deliberate lie while in the radius. You know whether a creature succeeds or fails on this save.\n\nAn affected creature is aware of the spell and can avoid answering questions to which it would normally respond with a lie. Such a creature can be evasive yet must be truthful.\n\n\n\n\n\n< Previous | Contents\n\n"
+  }
+}

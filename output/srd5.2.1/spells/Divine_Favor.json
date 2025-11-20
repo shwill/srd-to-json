@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Divine Favor",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 minuteUntil the spell ends, your attacks with weapons deal an extra 1d4 Radiant damage on a hit. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nUntil the spell ends, your attacks with weapons deal an extra 1d4 Radiant damage on a hit.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

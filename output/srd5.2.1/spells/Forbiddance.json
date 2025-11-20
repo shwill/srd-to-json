@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Forbiddance",
+    "castingTime": {
+      "value": "10 minutes or Ritual"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "ruby dust worth 1,000+ GP"
+    },
+    "duration": "1 dayYou create a ward against magical travel that pro-tects up to 40,000 square feet of floor space to a height of 30 feet above the floor. For the duration, creatures can\u2019t teleport into the area or use portals, such as those created by the Gate spell, to enter the area. The spell proofs the area against planar travel, and therefore prevents creatures from accessing the area by way of the Astral Plane, the Ethereal Plane, the Feywild, the Shadowfell, or the Plane Shift spell.In addition, the spell damages types of creatures that you choose when you cast it. Choose one or more of the following: Aberrations, Celestials, Ele-mentals, Fey, Fiends, and Undead. When a creature of a chosen type enters the spell\u2019s area for the first time on a turn or ends its turn there, the creature takes 5d10 Radiant or Necrotic damage (your choice when you cast this spell).You can designate a password when you cast the spell. A creature that speaks the password as it en-ters the area takes no damage from the spell.The spell\u2019s area can\u2019t overlap with the area of another Forbiddance spell. If you cast Forbiddance every day for 30 days in the same location, the spell lasts until it is dispelled, and the Material compo-nents are consumed on the last casting. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "y\n\nYou create a ward against magical travel that pro-tects up to 40,000 square feet of floor space to a height of 30 feet above the floor. For the duration, creatures can\u2019t teleport into the area or use portals, such as those created by the Gate spell, to enter the area. The spell proofs the area against planar travel, and therefore prevents creatures from accessing the area by way of the Astral Plane, the Ethereal Plane, the Feywild, the Shadowfell, or the Plane Shift spell.\n\nIn addition, the spell damages types of creatures that you choose when you cast it. Choose one or more of the following: Aberrations, Celestials, Ele-mentals, Fey, Fiends, and Undead. When a creature of a chosen type enters the spell\u2019s area for the first time on a turn or ends its turn there, the creature takes 5d10 Radiant or Necrotic damage (your choice when you cast this spell).\n\nYou can designate a password when you cast the spell. A creature that speaks the password as it en-ters the area takes no damage from the spell.\n\nThe spell\u2019s area can\u2019t overlap with the area of another Forbiddance spell. If you cast Forbiddance every day for 30 days in the same location, the spell lasts until it is dispelled, and the Material compo-nents are consumed on the last casting.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

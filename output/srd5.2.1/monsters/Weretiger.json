@@ -1,0 +1,78 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Weretiger",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Monstrosity (Lycanthrope), Neutral",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 120,
+      "formula": "16d8 + 48"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 17,
+        "modifier": 3
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 16,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 13,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 11,
+        "modifier": 0
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "Common (can\u2019t speak in tiger form)"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "proficiencyBonus": 2
+  }
+}

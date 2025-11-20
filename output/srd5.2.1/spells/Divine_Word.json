@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Divine Word",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "InstantaneousYou utter a word imbued with power from the Up-per Planes. Each creature of your choice in range makes a Charisma saving throw. On a failed save, a target that has 50 Hit Points or fewer suffers an effect based on its current Hit Points, as shown in the Divine Word Effects table. Regardless of its Hit Points, a Celestial, an Elemental, a Fey, or a Fiendtarget that fails its save is forced back to its plane of origin (if it isn\u2019t there already) and can\u2019t return to the current plane for 24 hours by any means short of a Wish spell. Divine Word Effects < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou utter a word imbued with power from the Up-per Planes. Each creature of your choice in range makes a Charisma saving throw. On a failed save, a target that has 50 Hit Points or fewer suffers an effect based on its current Hit Points, as shown in the Divine Word Effects table. Regardless of its Hit Points, a Celestial, an Elemental, a Fey, or a Fiend\n\ntarget that fails its save is forced back to its plane of origin (if it isn\u2019t there already) and can\u2019t return to the current plane for 24 hours by any means short of a Wish spell.\n\n\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

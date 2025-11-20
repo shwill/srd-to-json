@@ -1,0 +1,63 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Doppelganger",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": "shapechanger",
+    "alignment": "neutral",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 52,
+      "formula": "8d8 + 16"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "acidAdult Black DragonSTR DEX CON INT WIS CHADamage Immunities acidYoung Black DragonSTR DEX CON INT WIS CHADamage Immunities acidBlack Dragon WyrmlingSTR DEX CON INT WIS CHADamage Immunities acidBlue DragonSTR DEX CON INT WIS CHAAdult Blue DragonSTR DEX CON INT WIS CHAYoung Blue DragonSTR DEX CON INT WIS CHABlue Dragon WyrmlingSTR DEX CON INT WIS CHAGreen DragonSTR DEX CON INT WIS CHAAdult Green DragonSTR DEX CON INT WIS CHAYoung Green DragonSTR DEX CON INT WIS CHAGreen Dragon WyrmlingSTR DEX CON INT WIS CHARed DragonSTR DEX CON INT WIS CHADamage Immunities fireAdult Red DragonSTR DEX CON INT WIS CHADamage Immunities fireYoung Red DragonSTR DEX CON INT WIS CHADamage Immunities fireRed Dragon WyrmlingSTR DEX CON INT WIS CHADamage Immunities fireWhite DragonSTR DEX CON INT WIS CHADamage Immunities coldAdult White DragonSTR DEX CON INT WIS CHADamage Immunities coldYoung White DragonSTR DEX CON INT WIS CHADamage Immunities coldWhite Dragon WyrmlingSTR DEX CON INT WIS CHADamage Immunities cold < Previous | Contents | Next >"
+    ],
+    "conditionImmunities": [
+      "charmed"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 11"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The doppelganger makes two melee attacks.Slam. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage.Read Thoughts. The doppelganger magically reads the surface thoughts of one creature within 60 feet of it. The effect can penetrate barriers, but 3 feet of wood or dirt, 2 feet of stone, 2 inches of metal, or a thin sheet of lead blocks it. While the target is in range, the doppelganger can continue reading its thoughts, as long as the doppelganger\u2019s concentration isn\u2019t broken (as if concentrating on a spell). While reading the target\u2019s mind, the doppelganger has advantage on Wisdom (Insight) and Charisma (Deception, Intimidation, and Persuasion) checks against the target. < Previous | Contents | Next > Dragons, Chromatic< Previous | Contents | Next >Dragons, Chromatic Black DragonSTR DEX CON INT WIS CHADamage Immunities acidAdult Black DragonSTR DEX CON INT WIS CHADamage Immunities acidYoung Black DragonSTR DEX CON INT WIS CHADamage Immunities acidBlack Dragon WyrmlingSTR DEX CON INT WIS CHADamage Immunities acidBlue DragonSTR DEX CON INT WIS CHAAdult Blue DragonSTR DEX CON INT WIS CHAYoung Blue DragonSTR DEX CON INT WIS CHABlue Dragon WyrmlingSTR DEX CON INT WIS CHAGreen DragonSTR DEX CON INT WIS CHAAdult Green DragonSTR DEX CON INT WIS CHAYoung Green DragonSTR DEX CON INT WIS CHAGreen Dragon WyrmlingSTR DEX CON INT WIS CHARed DragonSTR DEX CON INT WIS CHADamage Immunities fireAdult Red DragonSTR DEX CON INT WIS CHADamage Immunities fireYoung Red DragonSTR DEX CON INT WIS CHADamage Immunities fireRed Dragon WyrmlingSTR DEX CON INT WIS CHADamage Immunities fireWhite DragonSTR DEX CON INT WIS CHADamage Immunities coldAdult White DragonSTR DEX CON INT WIS CHADamage Immunities coldYoung White DragonSTR DEX CON INT WIS CHADamage Immunities coldWhite Dragon WyrmlingSTR DEX CON INT WIS CHADamage Immunities cold < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

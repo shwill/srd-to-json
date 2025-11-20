@@ -1,0 +1,66 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Fire Elemental",
+    "size": "Large",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "neutral",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 102,
+      "formula": "12d10 + 36"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "conditionImmunities": [
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained",
+      "unconscious"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "Ignan"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The elemental makes two touch attacks.Touch. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) fire damage. If the target is a creature or a flammable object, it ignites. Until a creature takes an action to douse the fire, the target takes 5 (1d10) fire damage at the start of each of its turns. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

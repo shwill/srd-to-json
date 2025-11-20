@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Divine Word",
+    "castingTime": {
+      "value": "1 bonus action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "InstantaneousYou utter a divine word, imbued with the power that shaped the world at the dawn of creation. Choose any number of creatures you can see within range. Each creature that can hear you must make a Charisma saving throw. On a failed save, a creature suffers an effect based on its current hit points:\uf0b7 50 hit points or fewer: deafened for 1 minute\uf0b7 40 hit points or fewer: deafened and blinded for 10 minutes\uf0b7 30 hit points or fewer: blinded, deafened, and stunned for 1 hour\uf0b7 20 hit points or fewer: killed instantlyRegardless of its current hit points, a celestial, an elemental, a fey, or a fiend that fails its save is forced back to its plane of origin (if it isn\u2019t there already) and can\u2019t return to your current plane for 24 hours by any means short of a wish spell. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

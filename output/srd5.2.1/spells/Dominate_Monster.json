@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Dominate Monster",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 hourOne creature you can see within range must succeed on a Wisdom saving throw or have the Charmed condition for the duration. The target has Advantage on the save if you or your allies are fight-ing it. Whenever the target takes damage, it repeats the save, ending the spell on itself on a success.You have a telepathic link with the Charmed tar-get while the two of you are on the same plane of existence. On your turn, you can use this link to issue commands to the target (no action required), such as \u201cAttack that creature,\u201d \u201cMove over there,\u201d or \u201cFetch that object.\u201d The target does its best to obey on its turn. If it completes an order and doesn\u2019t re-ceive further direction from you, it acts and moves as it likes, focusing on protecting itself.You can command the target to take a Reaction but must take your own Reaction to do so.Using a Higher-Level Spell Slot. Your Concentra-tion can last longer with a level 9 spell slot (up to 8 hours). < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nOne creature you can see within range must succeed on a Wisdom saving throw or have the Charmed condition for the duration. The target has Advantage on the save if you or your allies are fight-ing it. Whenever the target takes damage, it repeats the save, ending the spell on itself on a success.\n\nYou have a telepathic link with the Charmed tar-get while the two of you are on the same plane of existence. On your turn, you can use this link to issue commands to the target (no action required), such as \u201cAttack that creature,\u201d \u201cMove over there,\u201d or \u201cFetch that object.\u201d The target does its best to obey on its turn. If it completes an order and doesn\u2019t re-ceive further direction from you, it acts and moves as it likes, focusing on protecting itself.\n\nYou can command the target to take a Reaction but must take your own Reaction to do so.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

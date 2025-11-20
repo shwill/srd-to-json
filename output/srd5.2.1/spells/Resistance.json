@@ -1,0 +1,23 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Resistance",
+    "level": 0,
+    "school": "abjuration",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch Component: V, SDuration: Concentration, up to 1 minuteYou touch a willing creature and choose a damage type: Acid, Bludgeoning, Cold, Fire, Lightning, Ne-crotic, Piercing, Poison, Radiant, Slashing, or Thun-der. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by 1d4. A creature can benefit from this spell only once per turn. < Previous | Contents | Next >",
+    "duration": "Concentration, up to 1 minuteYou touch a willing creature and choose a damage type: Acid, Bludgeoning, Cold, Fire, Lightning, Ne-crotic, Piercing, Poison, Radiant, Slashing, or Thun-der. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by 1d4. A creature can benefit from this spell only once per turn. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou touch a willing creature and choose a damage type: Acid, Bludgeoning, Cold, Fire, Lightning, Ne-crotic, Piercing, Poison, Radiant, Slashing, or Thun-der. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by 1d4. A creature can benefit from this spell only once per turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

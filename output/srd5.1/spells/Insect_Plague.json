@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Insect Plague",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "300 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a few grains of sugar, some kernels of grain, and a smear of fat"
+    },
+    "duration": "Concentration, up to 10 minutesSwarming, biting locusts fill a 20----foot----radius sphere centered on a point you choose within range. The sphere spreads around corners. The sphere remains for the duration, and its area is lightly obscured. The sphere\u2019s area is difficult terrain.When the area appears, each creature in it must make a Constitution saving throw. A creature takes 4d10 piercing damage on a failed save, or half as much damage on a successful one. A creature must also make this saving throw when it enters the spell\u2019s area for the first time on a turn or ends its turn there.At Higher Levels. When you cast this spell using a spell slot of 6th level or higher, the damage increases by 1d10 for each slot level above 5th. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

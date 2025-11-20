@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Reincarnate",
+    "castingTime": {
+      "value": "1 hour"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "rare oils worth 1,000+ GP, which the spell consumes"
+    },
+    "duration": "InstantaneousYou touch a dead Humanoid or a piece of one. If the creature has been dead no longer than 10 days, the spell forms a new body for it and calls the soul to enter that body. Roll 1d10 and consult the table below to determine the body\u2019s species, or the GM chooses another playable species.1d10Species1d10Species1Roll again.6Goliath2Dragonborn7Halfling3Dwarf8Human4Elf9Orc5Gnome 10 Tiefling The reincarnated creature makes any choices that a species\u2019 description offers, and the creature re-calls its former life. It retains the capabilities it had in its original form, except it loses the traits of its previous species and gains the traits of its new one. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a dead Humanoid or a piece of one. If the creature has been dead no longer than 10 days, the spell forms a new body for it and calls the soul to enter that body. Roll 1d10 and consult the table below to determine the body\u2019s species, or the GM chooses another playable species.\n\n\n\n1d10\n\nSpecies\n\n\n\n1d10\n\nSpecies\n\n1\n\nRoll again.\n\n\n\n6\n\nGoliath\n\n2\n\nDragonborn\n\n\n\n7\n\nHalfling\n\n3\n\nDwarf\n\n\n\n8\n\nHuman\n\n4\n\nElf\n\n\n\n9\n\nOrc\n\n5\n\nGnome\n\n\n\n10\n\nTiefling\n\nThe reincarnated creature makes any choices that a species\u2019 description offers, and the creature re-calls its former life. It retains the capabilities it had in its original form, except it loses the traits of its previous species and gains the traits of its new one.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

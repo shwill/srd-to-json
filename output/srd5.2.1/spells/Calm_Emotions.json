@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Calm Emotions",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteEach Humanoid in a 20-foot-radius Sphere centered on a point you choose within range must succeed on a Charisma saving throw or be affected by one of the following effects (choose for each creature):\u2022 The creature has Immunity to the Charmed and Frightened conditions until the spell ends. If the creature was already Charmed or Frightened, those conditions are suppressed for the duration.\u2022 The creature becomes Indifferent about crea-tures of your choice that it\u2019s Hostile toward. This indifference ends if the target takes damage or witnesses its allies taking damage. When the spell ends, the creature\u2019s attitude returns to normal. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nEach Humanoid in a 20-foot-radius Sphere centered on a point you choose within range must succeed on a Charisma saving throw or be affected by one of the following effects (choose for each creature):\n\n\u2022 The creature has Immunity to the Charmed and Frightened conditions until the spell ends. If the creature was already Charmed or Frightened, those conditions are suppressed for the duration.\n\n\u2022 The creature becomes Indifferent about crea-tures of your choice that it\u2019s Hostile toward. This indifference ends if the target takes damage or witnesses its allies taking damage. When the spell ends, the creature\u2019s attitude returns to normal.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

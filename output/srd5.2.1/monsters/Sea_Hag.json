@@ -1,0 +1,71 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Sea Hag",
+    "size": "Medium",
+    "type": "Fey",
+    "subType": null,
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 16,
+        "modifier": 3
+      },
+      "dexterity": {
+        "score": 13,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 16,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 12,
+        "modifier": 1
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 13,
+        "modifier": 1
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 11"
+    ],
+    "languages": [
+      "Common",
+      "Giant",
+      "Primordial (Aquan)"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

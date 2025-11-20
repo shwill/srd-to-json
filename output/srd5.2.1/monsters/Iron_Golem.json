@@ -1,0 +1,42 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Iron Golem",
+    "size": "Large",
+    "type": "Construct",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 20,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 9,
+    "hitPoints": {
+      "hp": 252,
+      "formula": "24d10 + 120"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "Understands Common plus two otherlanguages but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 16.0,
+      "xp": 15000
+    },
+    "proficiencyBonus": 5
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Creation",
+    "castingTime": {
+      "value": "1 minute"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a paintbrush"
+    },
+    "duration": "SpecialYou pull wisps of shadow material from the Shad-owfell to create an object within range. It is either an object of vegetable matter (soft goods, rope, wood, and the like) or mineral matter (stone, crys-tal, metal, and the like). The object must be no larger than a 5-foot Cube, and the object must be of a form and material that you have seen.The spell\u2019s duration depends on the object\u2019s ma-terial, as shown in the Materials table. If the object is composed of multiple materials, use the shortest duration. Using any object created by this spell as another spell\u2019s Material component causes the other spell to fail. Materials < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "l\n\nYou pull wisps of shadow material from the Shad-owfell to create an object within range. It is either an object of vegetable matter (soft goods, rope, wood, and the like) or mineral matter (stone, crys-tal, metal, and the like). The object must be no larger than a 5-foot Cube, and the object must be of a form and material that you have seen.\n\nThe spell\u2019s duration depends on the object\u2019s ma-terial, as shown in the Materials table. If the object is composed of multiple materials, use the shortest duration. Using any object created by this spell as another spell\u2019s Material component causes the other spell to fail.\n\n\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Grick",
+    "size": "Medium",
+    "type": "Aberration",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 54,
+      "formula": "12d8"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 12"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

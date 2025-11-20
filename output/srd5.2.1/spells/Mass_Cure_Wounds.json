@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mass Cure Wounds",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousA wave of healing energy washes out from a point you can see within range. Choose up to six crea-tures in a 30-foot-radius Sphere centered on that point. Each target regains Hit Points equal to 5d8 plus your spellcasting ability modifier.Using a Higher-Level Spell Slot. The healing in-creases by 1d8 for each spell slot level above 5. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nA wave of healing energy washes out from a point you can see within range. Choose up to six crea-tures in a 30-foot-radius Sphere centered on that point. Each target regains Hit Points equal to 5d8 plus your spellcasting ability modifier.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

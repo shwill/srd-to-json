@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Greater Invisibility",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteA creature you touch has the Invisible condition un-til the spell ends. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nA creature you touch has the Invisible condition un-til the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

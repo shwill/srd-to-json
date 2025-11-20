@@ -1,0 +1,67 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Assassin",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any non---good alignment",
+    "armor": {
+      "ac": 15,
+      "type": "studded leather",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "acrobatics": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "deception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "poison"
+    ],
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Thieves\u2019 cant plus any two languages"
+    ],
+    "challengeRating": {
+      "rating": 8.0,
+      "xp": 3900
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The assassin makes two shortsword attacks.Shortsword. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage, and the target must make a DC 15 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much damage on a successful one.Light Crossbow. Ranged Weapon Attack: +6 to hit, range 80/320 ft., one target. Hit: 7 (1d8 + 3) piercing damage, and the target must make a DC 15 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much damage on a successful one.Trained in the use of poison, assassins are remorseless killers who work for nobles, guildmasters, sovereigns, and anyone else who can afford them. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

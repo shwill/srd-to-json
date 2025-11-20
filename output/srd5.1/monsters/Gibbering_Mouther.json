@@ -1,0 +1,45 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Gibbering Mouther",
+    "size": "Medium",
+    "type": "Aberration",
+    "subType": null,
+    "alignment": "neutral",
+    "armor": {
+      "ac": 9,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 67,
+      "formula": "9d8 + 27"
+    },
+    "speed": {
+      "walk": 10,
+      "swim": 10
+    },
+    "conditionImmunities": [
+      "prone"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    }
+  }
+}

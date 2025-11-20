@@ -1,0 +1,46 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Elephant",
+    "size": "Huge",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 76,
+      "formula": "8d12 + 24"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "actions": [
+      {
+        "name": "ActionsGore",
+        "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 19 (3d8 + 6) piercing damage.Stomp. Melee Weapon Attack: +8 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

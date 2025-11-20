@@ -1,0 +1,79 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Gynosphinx",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "lawful neutral",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 136,
+      "formula": "16d10 + 48"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 60
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 12,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 12,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "psychic"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "frightened"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 18"
+    ],
+    "languages": [
+      "Common",
+      "Sphinx"
+    ],
+    "challengeRating": {
+      "rating": 11.0,
+      "xp": 7200
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The sphinx makes two claw attacks.Claw. Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage."
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Dissonant Whispers",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "InstantaneousOne creature of your choice that you can see within range hears a discordant melody in its mind. The target makes a Wisdom saving throw. On a failed save, it takes 3d6 Psychic damage and must imme-diately use its Reaction, if available, to move as far away from you as it can, using the safest route. On a successful save, the target takes half as much dam-age only.Using a Higher-Level Spell Slot. The damage in-creases by 1d6 for each spell slot level above 1. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nOne creature of your choice that you can see within range hears a discordant melody in its mind. The target makes a Wisdom saving throw. On a failed save, it takes 3d6 Psychic damage and must imme-diately use its Reaction, if available, to move as far away from you as it can, using the safest route. On a successful save, the target takes half as much dam-age only.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

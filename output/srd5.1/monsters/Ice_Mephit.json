@@ -1,0 +1,70 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Ice Mephit",
+    "size": "Small",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 21,
+      "formula": "6d6"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "cold",
+      "poison"
+    ],
+    "damageVulnerabilities": [
+      "bludgeoning",
+      "fire"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Aquan",
+      "Auran"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "Actions Claws",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) slashing damage plus 2 (1d4) cold damage.Frost Breath (Recharge 6). The mephit exhales a 15---foot cone of cold air. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 5(2d4) cold damage on a failed save, or half as much damage on a successful one. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

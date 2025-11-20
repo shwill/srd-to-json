@@ -1,0 +1,47 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Sea Horse",
+    "size": "Large",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 16,
+      "formula": "3d10"
+    },
+    "speed": {
+      "walk": 0,
+      "swim": 40
+    },
+    "senses": [
+      "passive Perception 11"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsRam",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage.Like their smaller kin, giant sea horses are shy, colorful fish with elongated bodies and curled tails. Aquatic elves train them as mounts. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

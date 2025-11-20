@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mass Suggestion",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": "a snake\u2019s tongue"
+    },
+    "duration": "24 hoursYou suggest a course of activity-described in no more than 25 words-to twelve or fewer creatures you can see within range that can hear and under-stand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to any of the targets or their allies. For example, you could say, \u201cWalk to the village down that road, and help the villagers there harvest crops until sunset.\u201d Or you could say, \u201cNow is not the time for violence. Drop your weapons, and dance! Stop in an hour.\u201dEach target must succeed on a Wisdom saving throw or have the Charmed condition for the dura-tion or until you or your allies deal damage to the target. Each Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the sug-gested activity can be completed in a shorter time, the spell ends for a target upon completing it.Using a Higher-Level Spell Slot. The duration is longer with a spell slot of level 7 (10 days), 8 (30days), or 9 (366 days). < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou suggest a course of activity-described in no more than 25 words-to twelve or fewer creatures you can see within range that can hear and under-stand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to any of the targets or their allies. For example, you could say, \u201cWalk to the village down that road, and help the villagers there harvest crops until sunset.\u201d Or you could say, \u201cNow is not the time for violence. Drop your weapons, and dance! Stop in an hour.\u201d\n\nEach target must succeed on a Wisdom saving throw or have the Charmed condition for the dura-tion or until you or your allies deal damage to the target. Each Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the sug-gested activity can be completed in a shorter time, the spell ends for a target upon completing it.\n\ndays), or 9 (366 days).\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

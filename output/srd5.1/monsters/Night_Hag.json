@@ -1,0 +1,71 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Night Hag",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold",
+      "fire; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks not made with silvered weapons"
+    ],
+    "conditionImmunities": [
+      "charmed"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 16"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Infernal",
+      "Primordial"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    }
+  }
+}

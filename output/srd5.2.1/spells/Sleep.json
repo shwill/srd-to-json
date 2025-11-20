@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Sleep",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a pinch of sand or rose petals"
+    },
+    "duration": "Concentration, up to 1 minuteEach creature of your choice in a 5-foot-radius Sphere centered on a point within range must suc-ceed on a Wisdom saving throw or have the Inca-pacitated condition until the end of its next turn, at which point it must repeat the save. If the targetfails the second save, the target has the Unconscious condition for the duration. The spell ends on a tar-get if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell\u2019s effect.Creatures that don\u2019t sleep, such as elves, or that have Immunity to the Exhaustion condition auto-matically succeed on saves against this spell. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nEach creature of your choice in a 5-foot-radius Sphere centered on a point within range must suc-ceed on a Wisdom saving throw or have the Inca-pacitated condition until the end of its next turn, at which point it must repeat the save. If the target\n\nfails the second save, the target has the Unconscious condition for the duration. The spell ends on a tar-get if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell\u2019s effect.\n\nCreatures that don\u2019t sleep, such as elves, or that have Immunity to the Exhaustion condition auto-matically succeed on saves against this spell.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

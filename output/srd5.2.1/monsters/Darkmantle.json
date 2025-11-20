@@ -1,0 +1,49 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Darkmantle",
+    "size": "Small",
+    "type": "Aberration",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 22,
+      "formula": "5d6 + 5"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 30
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 60 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "proficiencyBonus": 2
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Blur",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteYour body becomes blurred, shifting and wavering to all who can see you. For the duration, anycreature has disadvantage on attack rolls against you. An attacker is immune to this effect if it doesn\u2019t rely on sight, as with blindsight, or can see through illusions, as with truesight. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

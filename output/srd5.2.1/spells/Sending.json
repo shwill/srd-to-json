@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Sending",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Unlimited",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a copper wire"
+    },
+    "duration": "InstantaneousYou send a short message of 25 words or fewer to a creature you have met or a creature described to you by someone who has met it. The target hears the message in its mind, recognizes you as the sender if it knows you, and can answer in a like manner immediately. The spell enables targets to understand the meaning of your message.You can send the message across any distance and even to other planes of existence, but if the targetis on a different plane than you, there is a 5 percent chance that the message doesn\u2019t arrive. You know if the delivery fails.Upon receiving your message, a creature can block your ability to reach it again with this spell for 8 hours. If you try to send another message during that time, you learn that you are blocked, and the spell fails. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou send a short message of 25 words or fewer to a creature you have met or a creature described to you by someone who has met it. The target hears the message in its mind, recognizes you as the sender if it knows you, and can answer in a like manner immediately. The spell enables targets to understand the meaning of your message.\n\nYou can send the message across any distance and even to other planes of existence, but if the target\n\nis on a different plane than you, there is a 5 percent chance that the message doesn\u2019t arrive. You know if the delivery fails.\n\nUpon receiving your message, a creature can block your ability to reach it again with this spell for 8 hours. If you try to send another message during that time, you learn that you are blocked, and the spell fails.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

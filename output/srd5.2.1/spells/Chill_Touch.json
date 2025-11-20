@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Chill Touch",
+    "level": 0,
+    "school": "necromancy",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousChanneling the chill of the grave, make a melee spell attack against a target within reach. On a hit, the target takes 1d10 Necrotic damage, and it can\u2019t re-gain Hit Points until the end of your next turn.Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10). < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nChanneling the chill of the grave, make a melee spell attack against a target within reach. On a hit, the target takes 1d10 Necrotic damage, and it can\u2019t re-gain Hit Points until the end of your next turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

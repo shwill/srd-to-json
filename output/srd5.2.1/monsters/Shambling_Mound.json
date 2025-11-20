@@ -1,0 +1,43 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Shambling Mound",
+    "size": "Large",
+    "type": "Plant",
+    "subType": null,
+    "alignment": "Unaligned",
+    "hitPoints": {
+      "hp": 110,
+      "formula": "13d10 + 39"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 20
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 60 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "proficiencyBonus": 3
+  }
+}

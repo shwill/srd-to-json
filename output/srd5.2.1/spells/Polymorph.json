@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Polymorph",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a caterpillar cocoon"
+    },
+    "duration": "Concentration, up to 1 hourYou attempt to transform a creature that you can see within range into a Beast. The target must suc-ceed on a Wisdom saving throw or shape-shift into a Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target\u2019s (or the target\u2019s level ifit doesn\u2019t have a Challenge Rating). The target\u2019s game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice. See the \u201cAnimals\u201d section of \u201cMonsters\u201d for a sample of Beast stat blocks.The target gains a number of Temporary Hit Points equal to the Hit Points of the Beast form. These Temporary Hit Points vanish if any remain when the spell ends. The spell ends early on the tar-get if it has no Temporary Hit Points left.The target is limited in the actions it can perform by the anatomy of its new form, and it can\u2019t speak or cast spells.The target\u2019s gear melds into the new form. The creature can\u2019t use or otherwise benefit from any of that equipment. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nYou attempt to transform a creature that you can see within range into a Beast. The target must suc-ceed on a Wisdom saving throw or shape-shift into a Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target\u2019s (or the target\u2019s level if\n\nit doesn\u2019t have a Challenge Rating). The target\u2019s game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice. See the \u201cAnimals\u201d section of \u201cMonsters\u201d for a sample of Beast stat blocks.\n\nThe target gains a number of Temporary Hit Points equal to the Hit Points of the Beast form. These Temporary Hit Points vanish if any remain when the spell ends. The spell ends early on the tar-get if it has no Temporary Hit Points left.\n\nThe target is limited in the actions it can perform by the anatomy of its new form, and it can\u2019t speak or cast spells.\n\nThe target\u2019s gear melds into the new form. The creature can\u2019t use or otherwise benefit from any of that equipment.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

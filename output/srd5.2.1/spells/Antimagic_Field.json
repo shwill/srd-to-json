@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Antimagic Field",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "iron filings"
+    },
+    "duration": "Concentration, up to 1 hourAn aura of antimagic surrounds you in 10-foot Em-anation. No one can cast spells, take Magic actions, or create other magical effects inside the aura, and those things can\u2019t target or otherwise affect any-thing inside it. Magical properties of magic items don\u2019t work inside the aura or on anything inside it.Areas of effect created by spells or other magic can\u2019t extend into the aura, and no one can teleport into or out of it or use planar travel there. Portals close temporarily while in the aura.Ongoing spells, except those cast by an Artifact or a deity, are suppressed in the area. While an effect is suppressed, it doesn\u2019t function, but the time it spends suppressed counts against its duration.Dispel Magic has no effect on the aura, and the au-ras created by different Antimagic Field spells don\u2019t nullify each other. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nAn aura of antimagic surrounds you in 10-foot Em-anation. No one can cast spells, take Magic actions, or create other magical effects inside the aura, and those things can\u2019t target or otherwise affect any-thing inside it. Magical properties of magic items don\u2019t work inside the aura or on anything inside it.\n\nAreas of effect created by spells or other magic can\u2019t extend into the aura, and no one can teleport into or out of it or use planar travel there. Portals close temporarily while in the aura.\n\nOngoing spells, except those cast by an Artifact or a deity, are suppressed in the area. While an effect is suppressed, it doesn\u2019t function, but the time it spends suppressed counts against its duration.\n\nDispel Magic has no effect on the aura, and the au-ras created by different Antimagic Field spells don\u2019t nullify each other.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

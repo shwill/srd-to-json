@@ -1,0 +1,44 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Flyby. The wasp doesn\u2019t provoke an Opportunity At-",
+    "size": "Medium",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 22,
+      "formula": "5d8"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 50
+    },
+    "skills": null,
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "proficiencyBonus": 2
+  }
+}

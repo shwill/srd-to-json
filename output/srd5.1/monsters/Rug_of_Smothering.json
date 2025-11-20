@@ -1,0 +1,60 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Rug of Smothering",
+    "size": "Large",
+    "type": "Construct",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 33,
+      "formula": "6d10"
+    },
+    "speed": {
+      "walk": 10
+    },
+    "damageImmunities": [
+      "poison",
+      "psychic"
+    ],
+    "conditionImmunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "senses": [
+      "blindsight 60 ft. (blind beyond this radius)",
+      "passive Perception 6"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsSmother",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one Medium or smaller creature. Hit: The creature is grappled (escape DC 13). Until this grapple ends, the target is restrained, blinded, and at risk of suffocating, and the rug can\u2019t smother another target. In addition, at the start of each of the target\u2019s turns, the target takes 10 (2d6 + 3) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

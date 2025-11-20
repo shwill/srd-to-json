@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Marilith",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "Demon",
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 16,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 10,
+    "hitPoints": {
+      "hp": 220,
+      "formula": "21d10 + 105"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 18,
+        "modifier": 4
+      },
+      "dexterity": {
+        "score": 20,
+        "modifier": 5
+      },
+      "constitution": {
+        "score": 20,
+        "modifier": 5
+      },
+      "intelligence": {
+        "score": 18,
+        "modifier": 4
+      },
+      "wisdom": {
+        "score": 16,
+        "modifier": 3
+      },
+      "charisma": {
+        "score": 20,
+        "modifier": 5
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 18"
+    ],
+    "languages": [
+      "Abyssal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 16.0,
+      "xp": 15000
+    },
+    "proficiencyBonus": 5
+  }
+}

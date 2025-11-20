@@ -1,0 +1,71 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Bone Devil",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "devil",
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 19,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 142,
+      "formula": "15d10 + 60"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 40
+    },
+    "skills": {
+      "deception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks that aren\u2019t silvered"
+    ],
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Infernal",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 9.0,
+      "xp": 5000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The devil makes three attacks: two with its claws and one with its sting.Claw. Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 8 (1d8 + 4) slashing damage.Sting. Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) piercing damage plus 17 (5d6) poison damage, and the target must succeed on a DC 14 Constitution saving throw or become poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

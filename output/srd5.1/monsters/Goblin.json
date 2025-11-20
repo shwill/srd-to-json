@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Goblin",
+    "size": "Small",
+    "type": "Humanoid",
+    "subType": "goblinoid",
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 15,
+      "type": "leather armor, shield",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 7,
+      "formula": "2d6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 9"
+    ],
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "Actions Scimitar",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.Shortbow. Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage. < Previous | Contents | Next > Golems< Previous | Contents | Next >Golems Clay GolemSTR DEX CON INT WIS CHAFlesh GolemArmor Class 9STR DEX CON INT WIS CHAIron GolemSTR DEX CON INT WIS CHAStone GolemSTR DEX CON INT WIS CHAGorgonSTR DEX CON INT WIS CHALanguages -GrickSTR DEX CON INT WIS CHALanguages -GriffonArmor Class 12STR DEX CON INT WIS CHALanguages -GrimlockArmor Class 11STR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

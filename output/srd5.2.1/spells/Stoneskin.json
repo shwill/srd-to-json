@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Stoneskin",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "diamond dust worth 100+ GP, which the spell consumes"
+    },
+    "duration": "Concentration, up to 1 hourUntil the spell ends, one willing creature you touch has Resistance to Bludgeoning, Piercing, and Slash-ing damage. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nUntil the spell ends, one willing creature you touch has Resistance to Bludgeoning, Piercing, and Slash-ing damage.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

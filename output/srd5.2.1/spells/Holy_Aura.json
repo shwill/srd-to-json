@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Holy Aura",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a reliquary worth 1,000+ GP"
+    },
+    "duration": "Concentration, up to 1 minuteFor the duration, you emit an aura in a 30-foot Em-anation. While in the aura, creatures of your choice have Advantage on all saving throws, and other creatures have Disadvantage on attack rolls against them. In addition, when a Fiend or an Undead hits an affected creature with a melee attack roll, the at-tacker must succeed on a Constitution saving throw or have the Blinded condition until the end of its next turn. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nFor the duration, you emit an aura in a 30-foot Em-anation. While in the aura, creatures of your choice have Advantage on all saving throws, and other creatures have Disadvantage on attack rolls against them. In addition, when a Fiend or an Undead hits an affected creature with a melee attack roll, the at-tacker must succeed on a Constitution saving throw or have the Blinded condition until the end of its next turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

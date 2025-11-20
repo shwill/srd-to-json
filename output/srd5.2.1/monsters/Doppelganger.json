@@ -1,0 +1,78 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Doppelganger",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 4,
+    "hitPoints": {
+      "hp": 52,
+      "formula": "8d8 + 16"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 11,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 18,
+        "modifier": 4
+      },
+      "constitution": {
+        "score": 14,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 11,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 14,
+        "modifier": 2
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 11"
+    ],
+    "languages": [
+      "Common plus three other languages"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "proficiencyBonus": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Magic Jar",
+    "castingTime": {
+      "value": "1 minute"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a gem, crystal, or reliquary worth500+ GP"
+    },
+    "duration": "Until dispelledYour body falls into a catatonic state as your soul leaves it and enters the container you used for the spell\u2019s Material component. While your soul inhab-its the container, you are aware of your surround-ings as if you were in the container\u2019s space. You can\u2019t move or take Reactions. The only action you can take is to project your soul up to 100 feet out of the container, either returning to your living body (and ending the spell) or attempting to possess a Humanoid\u2019s body.You can attempt to possess any Humanoid within 100 feet of you that you can see (creatures warded by a Protection from Evil and Good or Magic Circle spell can\u2019t be possessed). The target makes a Cha-risma saving throw. On a failed save, your soul en-ters the target\u2019s body, and the target\u2019s soul becomes trapped in the container. On a successful save, the target resists your efforts to possess it, and you can\u2019t attempt to possess it again for 24 hours.Once you possess a creature\u2019s body, you control it. Your Hit Points, Hit Point Dice, Strength, Dexterity, Constitution, Speed, and senses are replaced by the creature\u2019s. You otherwise keep your game statistics.Meanwhile, the possessed creature\u2019s soul can per-ceive from the container using its own senses, but it can\u2019t move and it is Incapacitated.While possessing a body, you can take a Magic ac-tion to return from the host body to the container if it is within 100 feet of you, returning the host crea-ture\u2019s soul to its body. If the host body dies while you\u2019re in it, the creature dies, and you make a Cha-risma saving throw against your own spellcasting DC. On a success, you return to the container if it is within 100 feet of you. Otherwise, you die.If the container is destroyed or the spell ends, your soul returns to your body. If your body is more than 100 feet away from you or if your body is dead, you die. If another creature\u2019s soul is in the container when it is destroyed, the creature\u2019s soul returns toits body if the body is alive and within 100 feet. Oth-erwise, that creature dies.When the spell ends, the container is destroyed. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "d\n\nYour body falls into a catatonic state as your soul leaves it and enters the container you used for the spell\u2019s Material component. While your soul inhab-its the container, you are aware of your surround-ings as if you were in the container\u2019s space. You can\u2019t move or take Reactions. The only action you can take is to project your soul up to 100 feet out of the container, either returning to your living body (and ending the spell) or attempting to possess a Humanoid\u2019s body.\n\nYou can attempt to possess any Humanoid within 100 feet of you that you can see (creatures warded by a Protection from Evil and Good or Magic Circle spell can\u2019t be possessed). The target makes a Cha-risma saving throw. On a failed save, your soul en-ters the target\u2019s body, and the target\u2019s soul becomes trapped in the container. On a successful save, the target resists your efforts to possess it, and you can\u2019t attempt to possess it again for 24 hours.\n\nOnce you possess a creature\u2019s body, you control it. Your Hit Points, Hit Point Dice, Strength, Dexterity, Constitution, Speed, and senses are replaced by the creature\u2019s. You otherwise keep your game statistics.\n\nMeanwhile, the possessed creature\u2019s soul can per-ceive from the container using its own senses, but it can\u2019t move and it is Incapacitated.\n\nWhile possessing a body, you can take a Magic ac-tion to return from the host body to the container if it is within 100 feet of you, returning the host crea-ture\u2019s soul to its body. If the host body dies while you\u2019re in it, the creature dies, and you make a Cha-risma saving throw against your own spellcasting DC. On a success, you return to the container if it is within 100 feet of you. Otherwise, you die.\n\nIf the container is destroyed or the spell ends, your soul returns to your body. If your body is more than 100 feet away from you or if your body is dead, you die. If another creature\u2019s soul is in the container when it is destroyed, the creature\u2019s soul returns to\n\nits body if the body is alive and within 100 feet. Oth-erwise, that creature dies.\n\nWhen the spell ends, the container is destroyed.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

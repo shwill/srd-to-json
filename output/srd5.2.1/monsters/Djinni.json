@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Djinni",
+    "size": "Large",
+    "type": "Elemental",
+    "subType": "Genie",
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 218,
+      "formula": "19d10 + 114"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 90
+    },
+    "abilities": {
+      "strength": {
+        "score": 21,
+        "modifier": 5
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 22,
+        "modifier": 6
+      },
+      "intelligence": {
+        "score": 15,
+        "modifier": 2
+      },
+      "wisdom": {
+        "score": 16,
+        "modifier": 3
+      },
+      "charisma": {
+        "score": 20,
+        "modifier": 5
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 13"
+    ],
+    "languages": [
+      "Primordial (Auran)"
+    ],
+    "challengeRating": {
+      "rating": 11.0,
+      "xp": 7200
+    },
+    "proficiencyBonus": 4
+  }
+}

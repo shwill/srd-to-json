@@ -1,0 +1,28 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Beyond the Material",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "damageImmunities": [
+      "coldWolfSTR DEX CON INT WIS CHAWorgSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+    ],
+    "damageVulnerabilities": [
+      "fireAxe BeakArmor Class 11"
+    ],
+    "languages": [
+      "-BaboonArmor Class 12Languages -BadgerArmor Class 10Languages -BatArmor Class 12STR DEX CON INT WIS CHALanguages -Black BearSTR DEX CON INT WIS CHALanguages -Blink DogArmor Class 13STR DEX CON INT WIS CHABlood HawkArmor Class 12STR DEX CON INT WIS CHALanguages -BoarSTR DEX CON INT WIS CHALanguages -Brown BearLanguages -CamelArmor Class 9Languages -CatArmor Class 12STR DEX CON INT WIS CHAConstrictor SnakeArmor Class 12STR DEX CON INT WIS CHALanguages -CrabLanguages -CrocodileLanguages -Death DogArmor Class 12STR DEX CON INT WIS CHALanguages -DeerArmor Class 13Languages -Dire WolfDraft HorseArmor Class 10STR DEX CON INT WIS CHALanguages -EagleArmor Class 12STR DEX CON INT WIS CHALanguages -ElephantSTR DEX CON INT WIS CHALanguages -ElkArmor Class 10Languages -Flying SnakeArmor Class 14STR DEX CON INT WIS CHALanguages -FrogArmor Class 11Languages -Giant ApeArmor Class 12Giant BadgerArmor Class 10STR DEX CON INT WIS CHALanguages -Giant BatArmor Class 13STR DEX CON INT WIS CHALanguages -Giant BoarSTR DEX CON INT WIS CHALanguages -Giant CentipedeLanguages -Giant Constrictor SnakeArmor Class 12Languages -Giant CrabSTR DEX CON INT WIS CHALanguages -Giant CrocodileSTR DEX CON INT WIS CHALanguages -Giant EagleArmor Class 13Giant ElkSTR DEX CON INT WIS CHAGiant Fire BeetleSTR DEX CON INT WIS CHALanguages -Giant FrogArmor Class 11Languages -Giant GoatSTR DEX CON INT WIS CHALanguages -Giant HyenaArmor Class 12STR DEX CON INT WIS CHALanguages -Giant LizardLanguages -Giant OctopusArmor Class 11Languages -Giant OwlArmor Class 12STR DEX CON INT WIS CHAGiant Poisonous SnakeArmor Class 14STR DEX CON INT WIS CHALanguages -Giant RatLanguages -Giant ScorpionSTR DEX CON INT WIS CHALanguages -Giant Sea HorseSTR DEX CON INT WIS CHALanguages -Giant SharkSTR DEX CON INT WIS CHALanguages -Giant SpiderSTR DEX CON INT WIS CHALanguages -Giant ToadArmor Class 11STR DEX CON INT WIS CHALanguages -Giant VultureArmor Class 10STR DEX CON INT WIS CHAGiant WaspArmor Class 12STR DEX CON INT WIS CHALanguages -Giant WeaselSTR DEX CON INT WIS CHALanguages -Giant Wolf SpiderArmor Class 13STR DEX CON INT WIS CHALanguages -GoatSTR DEX CON INT WIS CHALanguages -HawkArmor Class 13Languages -Hunter SharkLanguages -HyenaArmor Class 11STR DEX CON INT WIS CHALanguages -JackalSTR DEX CON INT WIS CHALanguages -Killer WhaleLanguages -LionArmor Class 12STR DEX CON INT WIS CHALizardArmor Class 10STR DEX CON INT WIS CHALanguages -MammothLanguages -MastiffArmor Class 12Languages -MuleArmor Class 10STR DEX CON INT WIS CHALanguages -OctopusArmor Class 12STR DEX CON INT WIS CHALanguages -OwlArmor Class 11Languages -PantherArmor Class 12STR DEX CON INT WIS CHAPhase SpiderSTR DEX CON INT WIS CHALanguages -Poisonous SnakeArmor Class 13STR DEX CON INT WIS CHALanguages -Polar BearSTR DEX CON INT WIS CHALanguages -PonyArmor Class 10STR DEX CON INT WIS CHALanguages -QuipperArmor Class 13Languages -RatArmor Class 10Languages -RavenArmor Class 12STR DEX CON INT WIS CHALanguages -Reef SharkSTR DEX CON INT WIS CHALanguages -RhinocerosLanguages -Riding HorseArmor Class 10STR DEX CON INT WIS CHALanguages -Saber---Toothed TigerArmor Class 12STR DEX CON INT WIS CHAScorpionLanguages -Sea HorseArmor Class 11Languages -SpiderArmor Class 12STR DEX CON INT WIS CHALanguages -Swarm of BatsArmor Class 12STR DEX CON INT WIS CHALanguages -Swarm of InsectsLanguages -Swarm of Poisonous SnakesArmor Class 14Languages -Swarm of QuippersArmor Class 13Languages -Swarm of RatsArmor Class 10STR DEX CON INT WIS CHALanguages -Swarm of RavensArmor Class 12STR DEX CON INT WIS CHALanguages -TigerArmor Class 12STR DEX CON INT WIS CHALanguages -VultureArmor Class 10Languages -WarhorseArmor Class 11Languages -WeaselArmor Class 13STR DEX CON INT WIS CHAWinter WolfSTR DEX CON INT WIS CHADamage Immunities coldWolfSTR DEX CON INT WIS CHAWorgSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+    ]
+  }
+}

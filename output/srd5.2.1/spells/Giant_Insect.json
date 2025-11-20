@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Giant Insect",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 10 minutesYou summon a giant centipede, spider, or wasp (cho-sen when you cast the spell). It manifests in an un-occupied space you can see within range and uses the Giant Insect stat block. The form you choose determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don\u2019t issue any, it takes the Dodge action and uses its movement to avoid danger.Using a Higher-Level Spell Slot. Use the spell slot\u2019s level for the spell\u2019s level in the stat block.Giant Insect Large Beast, UnalignedAC 11 + the spell\u2019s levelHP 30 + 10 for each spell level above 4Speed 40 ft., Climb 40 ft., Fly 40 ft. (Wasp only)+2 +2-4 -4MOD SAVE MOD SAVE MOD SAVEStr 17+3 +3Dex 13+1 +1Con 15Int 4-3 -3Wis 14+2 +2Cha 3Senses Darkvision 60 ft.; Passive Perception 12 Languages Understands the languages you know CR None (XP 0; PB equals your Proficiency Bonus) Traits Actions Bonus Actions < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou summon a giant centipede, spider, or wasp (cho-sen when you cast the spell). It manifests in an un-occupied space you can see within range and uses the Giant Insect stat block. The form you choose determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don\u2019t issue any, it takes the Dodge action and uses its movement to avoid danger.\n\n\n\nGiant Insect\n\n\n\nLarge Beast, Unaligned\n\nAC 11 + the spell\u2019s level\n\nHP 30 + 10 for each spell level above 4\n\nSpeed 40 ft., Climb 40 ft., Fly 40 ft. (Wasp only)\n\n\n\n+2 +2\n\n-4 -4\n\n\n\nMOD SAVE MOD SAVE MOD SAVE\n\nStr 17\n\n+3 +3\n\nDex 13\n\n+1 +1\n\nCon 15\n\nInt 4\n\n-3 -3\n\nWis 14\n\n+2 +2\n\nCha 3\n\n\n\nSenses Darkvision 60 ft.; Passive Perception 12 Languages Understands the languages you know CR None (XP 0; PB equals your Proficiency Bonus)\n\n\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

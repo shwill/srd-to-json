@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mass Healing Word",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "InstantaneousUp to six creatures of your choice that you can see within range regain Hit Points equal to 2d4 plus your spellcasting ability modifier.Using a Higher-Level Spell Slot. The healing in-creases by 1d4 for each spell slot level above 3. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nUp to six creatures of your choice that you can see within range regain Hit Points equal to 2d4 plus your spellcasting ability modifier.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

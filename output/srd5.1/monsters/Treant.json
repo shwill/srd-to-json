@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Treant",
+    "size": "Huge",
+    "type": "Plant",
+    "subType": null,
+    "alignment": "chaotic good",
+    "armor": {
+      "ac": 16,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 138,
+      "formula": "12d12 + 60"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing"
+    ],
+    "damageVulnerabilities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Common",
+      "Druidic",
+      "Elvish",
+      "Sylvan"
+    ],
+    "challengeRating": {
+      "rating": 9.0,
+      "xp": 5000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The treant makes two slam attacks.Slam. Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 16 (3d6 + 6) bludgeoning damage.Rock. Ranged Weapon Attack: +10 to hit, range 60/180 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage.Animate Trees (1/Day). The treant magically animates one or two trees it can see within 60 feet of it. These trees have the same statistics as a treant, except they have Intelligence and Charisma scores of 1, they can\u2019t speak, and they have only the Slam action option. An animated tree acts as an ally of the treant. The tree remains animate for 1 day or until it dies; until the treant dies or is more than 120 feet from the tree; or until the treant takes a bonus action to turn it back into an inanimate tree. The tree then takes root if possible. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

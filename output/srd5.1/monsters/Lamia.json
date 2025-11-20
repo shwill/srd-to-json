@@ -1,0 +1,62 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lamia",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 97,
+      "formula": "13d10 + 26"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The lamia makes two attacks: one with its claws and one with its dagger or Intoxicating Touch.Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.Dagger. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.Intoxicating Touch. Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: The target is magically cursed for 1 hour. Until the curse ends, the target has disadvantage on Wisdom saving throws and all ability checks. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

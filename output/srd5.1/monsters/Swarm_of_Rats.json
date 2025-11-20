@@ -1,0 +1,62 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Swarm of Rats",
+    "size": "Medium",
+    "type": "Swarm",
+    "subType": null,
+    "alignment": "of Tiny beasts, unaligned",
+    "armor": {
+      "ac": 10,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 24,
+      "formula": "7d8 - 7"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "frightened",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "prone",
+      "restrained",
+      "stunned"
+    ],
+    "senses": [
+      "darkvision 30 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsBites",
+        "description": "Melee Weapon Attack: +2 to hit, reach 0 ft., one target in the swarm\u2019s space. Hit: 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

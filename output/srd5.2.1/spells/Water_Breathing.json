@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Water Breathing",
+    "castingTime": {
+      "value": "Action or Ritual"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a short reed"
+    },
+    "duration": "24 hoursThis spell grants up to ten willing creatures of your choice within range the ability to breathe under-water until the spell ends. Affected creatures also retain their normal mode of respiration. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nThis spell grants up to ten willing creatures of your choice within range the ability to breathe under-water until the spell ends. Affected creatures also retain their normal mode of respiration.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

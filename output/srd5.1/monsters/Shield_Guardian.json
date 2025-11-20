@@ -1,0 +1,30 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Shield Guardian",
+    "size": "Large",
+    "type": "Construct",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 142,
+      "formula": "15d10 + 60"
+    },
+    "speed": {
+      "walk": 30
+    }
+  }
+}

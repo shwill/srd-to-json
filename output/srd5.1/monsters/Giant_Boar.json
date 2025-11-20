@@ -1,0 +1,46 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Boar",
+    "size": "Large",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 12,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 42,
+      "formula": "5d10 + 15"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "senses": [
+      "passive Perception 8"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsTusk",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

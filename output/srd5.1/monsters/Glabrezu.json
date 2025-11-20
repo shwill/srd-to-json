@@ -1,0 +1,61 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Glabrezu",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "demon",
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 157,
+      "formula": "15d10 + 75"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "damageResistances": [
+      "cold",
+      "fire",
+      "lightning; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Abyssal",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 9.0,
+      "xp": 5000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The glabrezu makes four attacks: two with its pincers and two with its fists. Alternatively, it makes two attacks with its pincers and casts one spell.Pincer. Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) bludgeoning damage. If the target is a Medium or smaller creature, it is grappled (escape DC 15). The glabrezu has two pincers, each of which can grapple only one target.Fist. Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

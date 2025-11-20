@@ -1,0 +1,78 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Blink Dog",
+    "size": "Medium",
+    "type": "Fey",
+    "subType": null,
+    "alignment": "Lawful Good",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 22,
+      "formula": "4d8 + 4"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 12,
+        "modifier": 1
+      },
+      "dexterity": {
+        "score": 17,
+        "modifier": 3
+      },
+      "constitution": {
+        "score": 12,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 13,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 11,
+        "modifier": 0
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "Blink Dog; understands Elvish and Sylvan but can\u2019t speak them"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "proficiencyBonus": 2
+  }
+}

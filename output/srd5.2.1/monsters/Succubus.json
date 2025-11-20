@@ -1,0 +1,93 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Succubus",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 15,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 71,
+      "formula": "13d8 + 13"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "abilities": {
+      "strength": {
+        "score": 8,
+        "modifier": -1
+      },
+      "dexterity": {
+        "score": 17,
+        "modifier": 3
+      },
+      "constitution": {
+        "score": 13,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 15,
+        "modifier": 2
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 20,
+        "modifier": 5
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Infernal; telepathy 60 ft."
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "proficiencyBonus": 2
+  }
+}

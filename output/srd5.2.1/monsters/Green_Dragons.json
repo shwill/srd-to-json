@@ -1,0 +1,81 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Green Dragons",
+    "size": "Medium",
+    "type": "Dragon",
+    "subType": "Chromatic",
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 38,
+      "formula": "7d8 + 7"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 15,
+        "modifier": 2
+      },
+      "dexterity": {
+        "score": 12,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 13,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 14,
+        "modifier": 2
+      },
+      "wisdom": {
+        "score": 11,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 13,
+        "modifier": 1
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 10 ft.",
+      "Darkvision 60 ft.; Passive Perception 14"
+    ],
+    "languages": [
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

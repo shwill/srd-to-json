@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Earthquake",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "500 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a fractured rock"
+    },
+    "duration": "Concentration, up to 1 minuteChoose a point on the ground that you can see within range. For the duration, an intense tremor rips through the ground in a 100-foot-radius circle centered on that point. The ground there is Difficult Terrain.When you cast this spell and at the end of each of your turns for the duration, each creature on the ground in the area makes a Dexterity saving throw. On a failed save, a creature has the Prone condition, and its Concentration is broken.You can also cause the effects below.Fissures. A total of 1d6 fissures open in the spell\u2019s area at the end of the turn you cast it. You choose the fissures\u2019 locations, which can\u2019t be under struc-tures. Each fissure is 1d10 \u00d7 10 feet deep and 10 feet wide, and it extends from one edge of the spell\u2019s area to another edge. A creature in the same space as a fissure must succeed on a Dexterity saving throw or fall in. A creature that successfully saves moves with the fissure\u2019s edge as it opens.Structures. The tremor deals 50 Bludgeoning damage to any structure in contact with the ground in the area when you cast the spell and at the end of each of your turns until the spell ends. If a structure drops to 0 Hit Points, it collapses.A creature within a distance from a collapsing structure equal to half the structure\u2019s height makes a Dexterity saving throw. On a failed save, the crea-ture takes 12d6 Bludgeoning damage, has the Prone condition, and is buried in the rubble, requiring a DC 20 Strength (Athletics) check as an action to es-cape. On a successful save, the creature takes half as much damage only. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nChoose a point on the ground that you can see within range. For the duration, an intense tremor rips through the ground in a 100-foot-radius circle centered on that point. The ground there is Difficult Terrain.\n\nWhen you cast this spell and at the end of each of your turns for the duration, each creature on the ground in the area makes a Dexterity saving throw. On a failed save, a creature has the Prone condition, and its Concentration is broken.\n\nYou can also cause the effects below.\n\nA creature within a distance from a collapsing structure equal to half the structure\u2019s height makes a Dexterity saving throw. On a failed save, the crea-ture takes 12d6 Bludgeoning damage, has the Prone condition, and is buried in the rubble, requiring a DC 20 Strength (Athletics) check as an action to es-cape. On a successful save, the creature takes half as much damage only.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

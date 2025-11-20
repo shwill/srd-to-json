@@ -1,0 +1,79 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Pit Fiend",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "Devil",
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 21,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 14,
+    "hitPoints": {
+      "hp": 337,
+      "formula": "27d10 + 189"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "abilities": {
+      "strength": {
+        "score": 26,
+        "modifier": 8
+      },
+      "dexterity": {
+        "score": 14,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 24,
+        "modifier": 7
+      },
+      "intelligence": {
+        "score": 22,
+        "modifier": 6
+      },
+      "wisdom": {
+        "score": 18,
+        "modifier": 4
+      },
+      "charisma": {
+        "score": 24,
+        "modifier": 7
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 10,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 19,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 20"
+    ],
+    "languages": [
+      "Infernal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 20.0,
+      "xp": 25000
+    },
+    "proficiencyBonus": 6
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Tarrasque",
+    "size": "Gargantuan",
+    "type": "Monstrosity",
+    "subType": "Titan",
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 25,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 18,
+    "hitPoints": {
+      "hp": 697,
+      "formula": "34d20 + 340"
+    },
+    "speed": {
+      "walk": 60,
+      "burrow": 40,
+      "climb": 60
+    },
+    "skills": {
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 120 ft.; Passive Perception 19"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 30.0,
+      "xp": 155000
+    },
+    "proficiencyBonus": 9
+  }
+}

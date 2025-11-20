@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Plane Shift",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a forked, metal rod worth 250+GP and attuned to a plane of existence"
+    },
+    "duration": "InstantaneousYou and up to eight willing creatures who link hands in a circle are transported to a different plane of existence. You can specify a target destination in general terms, such as a specific city on the Elemen-tal Plane of Fire or palace on the second level of the Nine Hells, and you appear in or near that destina-tion, as determined by the GM.Alternatively, if you know the sigil sequence of a teleportation circle on another plane of existence, this spell can take you to that circle. If the teleporta-tion circle is too small to hold all the creatures you transported, they appear in the closest unoccupied spaces next to the circle. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou and up to eight willing creatures who link hands in a circle are transported to a different plane of existence. You can specify a target destination in general terms, such as a specific city on the Elemen-tal Plane of Fire or palace on the second level of the Nine Hells, and you appear in or near that destina-tion, as determined by the GM.\n\nAlternatively, if you know the sigil sequence of a teleportation circle on another plane of existence, this spell can take you to that circle. If the teleporta-tion circle is too small to hold all the creatures you transported, they appear in the closest unoccupied spaces next to the circle.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

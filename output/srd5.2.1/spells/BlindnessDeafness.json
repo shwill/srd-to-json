@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Blindness/Deafness",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "1 minuteOne creature that you can see within range must succeed on a Constitution saving throw, or it has the Blinded or Deafened condition (your choice) for the duration. At the end of each of its turns, thetarget repeats the save, ending the spell on itself on a success.Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nOne creature that you can see within range must succeed on a Constitution saving throw, or it has the Blinded or Deafened condition (your choice) for the duration. At the end of each of its turns, the\n\ntarget repeats the save, ending the spell on itself on a success.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

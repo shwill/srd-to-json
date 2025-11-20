@@ -1,0 +1,80 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Pseudodragon",
+    "size": "Tiny",
+    "type": "Dragon",
+    "subType": null,
+    "alignment": "Neutral Good",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 10,
+      "formula": "3d4 + 3"
+    },
+    "speed": {
+      "walk": 15,
+      "fly": 60
+    },
+    "abilities": {
+      "strength": {
+        "score": 6,
+        "modifier": -2
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 13,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 10,
+        "modifier": 0
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 10 ft.",
+      "Darkvision 60 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "Understands Common and Draconic but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "proficiencyBonus": 2
+  }
+}

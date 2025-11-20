@@ -1,0 +1,49 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Wyvern",
+    "size": "Large",
+    "type": "Dragon",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 0,
+    "hitPoints": {
+      "hp": 127,
+      "formula": "15d10 + 45"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 80
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 14"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 6.0,
+      "xp": 2300
+    },
+    "proficiencyBonus": 3
+  }
+}

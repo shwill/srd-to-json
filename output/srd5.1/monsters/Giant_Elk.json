@@ -1,0 +1,55 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Elk",
+    "size": "Huge",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 14,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 42,
+      "formula": "5d12 + 10"
+    },
+    "speed": {
+      "walk": 60
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 14"
+    ],
+    "languages": [
+      "Giant Elk",
+      "understands Common",
+      "Elvish",
+      "and Sylvan but can\u2019t speak them"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsRam",
+        "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.Hooves. Melee Weapon Attack: +6 to hit, reach 5 ft., one prone creature. Hit: 22 (4d8 + 4) bludgeoning damage.The majestic giant elk is rare to the point that its appearance is often taken as a foreshadowing of an important event, such as the birth of a king. Legends tell of gods that take the form of giant elk when visiting the Material Plane. Many cultures therefore believe that to hunt these creatures is to invite divine wrath. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

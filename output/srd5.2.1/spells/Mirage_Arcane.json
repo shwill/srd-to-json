@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Mirage Arcane",
+    "castingTime": {
+      "value": "10 minutes"
+    },
+    "range": "Sight",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "10 daysYou make terrain in an area up to 1 mile square look, sound, smell, and even feel like some other sort of terrain. Open fields or a road could be made to resemble a swamp, hill, crevasse, or some other rough or impassable terrain. A pond can be made to seem like a grassy meadow, a precipice like a gentle slope, or a rock-strewn gully like a wide and smooth road.Similarly, you can alter the appearance of struc-tures or add them where none are present. The spell doesn\u2019t disguise, conceal, or add creatures.The illusion includes audible, visual, tactile, and olfactory elements, so it can turn clear groundinto Difficult Terrain (or vice versa) or otherwise impede movement through the area. Any piece of the illusory terrain (such as a rock or stick) that is removed from the spell\u2019s area disappears immediately.Creatures with Truesight can see through the illu-sion to the terrain\u2019s true form; however, all other el-ements of the illusion remain, so while the creature is aware of the illusion\u2019s presence, the creature can still physically interact with the illusion. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou make terrain in an area up to 1 mile square look, sound, smell, and even feel like some other sort of terrain. Open fields or a road could be made to resemble a swamp, hill, crevasse, or some other rough or impassable terrain. A pond can be made to seem like a grassy meadow, a precipice like a gentle slope, or a rock-strewn gully like a wide and smooth road.\n\nSimilarly, you can alter the appearance of struc-tures or add them where none are present. The spell doesn\u2019t disguise, conceal, or add creatures.\n\nThe illusion includes audible, visual, tactile, and olfactory elements, so it can turn clear ground\n\ninto Difficult Terrain (or vice versa) or otherwise impede movement through the area. Any piece of the illusory terrain (such as a rock or stick) that is removed from the spell\u2019s area disappears immediately.\n\nCreatures with Truesight can see through the illu-sion to the terrain\u2019s true form; however, all other el-ements of the illusion remain, so while the creature is aware of the illusion\u2019s presence, the creature can still physically interact with the illusion.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

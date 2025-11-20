@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Horned Devil",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "Devil",
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 7,
+    "hitPoints": {
+      "hp": 199,
+      "formula": "19d10 + 95"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "abilities": {
+      "strength": {
+        "score": 22,
+        "modifier": 6
+      },
+      "dexterity": {
+        "score": 17,
+        "modifier": 3
+      },
+      "constitution": {
+        "score": 21,
+        "modifier": 5
+      },
+      "intelligence": {
+        "score": 12,
+        "modifier": 1
+      },
+      "wisdom": {
+        "score": 16,
+        "modifier": 3
+      },
+      "charisma": {
+        "score": 18,
+        "modifier": 4
+      }
+    },
+    "senses": [
+      "Darkvision 150 ft. (unimpeded by magical Darkness); Passive Perception 13"
+    ],
+    "languages": [
+      "Infernal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 11.0,
+      "xp": 7200
+    },
+    "proficiencyBonus": 4
+  }
+}

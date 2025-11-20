@@ -1,0 +1,58 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Roper",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 20,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 93,
+      "formula": "11d10 + 33"
+    },
+    "speed": {
+      "walk": 10,
+      "climb": 10
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 16"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The roper makes four attacks with its tendrils, uses Reel, and makes one attack with its bite.Bite. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 22 (4d8 + 4) piercing damage.Tendril. Melee Weapon Attack: +7 to hit, reach 50 ft., one creature. Hit: The target is grappled (escape DC 15). Until the grapple ends, the target is restrained and has disadvantage on Strength checks and Strength saving throws, and the roper can\u2019t use the same tendril on another target.Reel. The roper pulls each creature grappled by it up to 25 feet straight toward it. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

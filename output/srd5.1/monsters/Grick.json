@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Grick",
+    "size": "Medium",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "neutral",
+    "armor": {
+      "ac": 14,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 27,
+      "formula": "6d8"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The grick makes one attack with its tentacles. If that attack hits, the grick can make one beak attack against the same target.Tentacles. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage.Beak. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

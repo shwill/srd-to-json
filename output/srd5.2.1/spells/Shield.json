@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Shield",
+    "castingTime": {
+      "value": "Reaction, which you take when you are hit by an attack roll or targeted by the Magic Missile spell",
+      "trigger": "when you are hit by an attack roll or targeted by the Magic Missile spell"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 roundAn imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5bonus to AC, including against the triggering attack, and you take no damage from Magic Missile. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "d\n\nAn imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5\n\nbonus to AC, including against the triggering attack, and you take no damage from Magic Missile.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

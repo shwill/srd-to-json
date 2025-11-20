@@ -1,0 +1,21 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Searing Smite",
+    "castingTime": {
+      "value": "Bonus Action, which you take immedi-ately after hitting a target with a Melee weapon or an Unarmed Strike"
+    },
+    "range": "Self Component: V Duration: 1 minuteAs you hit the target, it takes an extra 1d6 Fire dam-age from the attack. At the start of each of its turns until the spell ends, the target takes 1d6 Fire dam-age and then makes a Constitution saving throw.On a failed save, the spell continues. On a successful save, the spell ends.Using a Higher-Level Spell Slot. All the damage increases by 1d6 for each spell slot level above 1. < Previous | Contents | Next >",
+    "duration": "1 minuteAs you hit the target, it takes an extra 1d6 Fire dam-age from the attack. At the start of each of its turns until the spell ends, the target takes 1d6 Fire dam-age and then makes a Constitution saving throw.On a failed save, the spell continues. On a successful save, the spell ends.Using a Higher-Level Spell Slot. All the damage increases by 1d6 for each spell slot level above 1. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nAs you hit the target, it takes an extra 1d6 Fire dam-age from the attack. At the start of each of its turns until the spell ends, the target takes 1d6 Fire dam-age and then makes a Constitution saving throw.\n\nOn a failed save, the spell continues. On a successful save, the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

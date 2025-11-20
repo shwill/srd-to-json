@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Modify Memory",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteYou attempt to reshape another creature\u2019s mem-ories. One creature that you can see within range makes a Wisdom saving throw. If you are fighting the creature, it has Advantage on the save. On a failed save, the target has the Charmed condition for the duration. While Charmed in this way, the target also has the Incapacitated condition and is unaware of its surroundings, though it can hear you. If it takes any damage or is targeted by another spell, this spell ends, and no memories are modified.While this charm lasts, you can affect the target\u2019s memory of an event that it experienced within the last 24 hours and that lasted no more than 10 min-utes. You can permanently eliminate all memory of the event, allow the target to recall the event with perfect clarity, change its memory of the event\u2019s de-tails, or create a memory of some other event.You must speak to the target to describe how its memories are affected, and it must be able to under-stand your language for the modified memories to take root. Its mind fills in any gaps in the details of your description. If the spell ends before you finish describing the modified memories, the creature\u2019s memory isn\u2019t altered. Otherwise, the modified memories take hold when the spell ends.A modified memory doesn\u2019t necessarily affect how a creature behaves, particularly if the mem-ory contradicts the creature\u2019s natural inclinations, alignment, or beliefs. An illogical modified memory, such as a false memory of how much the creature enjoyed swimming in acid, is dismissed as a bad dream. The GM might deem a modified memory too nonsensical to affect a creature.A Remove Curse or Greater Restoration spell cast on the target restores the creature\u2019s true memory.Using a Higher-Level Spell Slot. You can alter the target\u2019s memories of an event that took place up to 7 days ago (level 6 spell slot), 30 days ago (level 7 spell slot), 365 days ago (level 8 spell slot), or any time in the creature\u2019s past (level 9 spell slot). < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou attempt to reshape another creature\u2019s mem-ories. One creature that you can see within range makes a Wisdom saving throw. If you are fighting the creature, it has Advantage on the save. On a failed save, the target has the Charmed condition for the duration. While Charmed in this way, the target also has the Incapacitated condition and is unaware of its surroundings, though it can hear you. If it takes any damage or is targeted by another spell, this spell ends, and no memories are modified.\n\nWhile this charm lasts, you can affect the target\u2019s memory of an event that it experienced within the last 24 hours and that lasted no more than 10 min-utes. You can permanently eliminate all memory of the event, allow the target to recall the event with perfect clarity, change its memory of the event\u2019s de-tails, or create a memory of some other event.\n\nYou must speak to the target to describe how its memories are affected, and it must be able to under-stand your language for the modified memories to take root. Its mind fills in any gaps in the details of your description. If the spell ends before you finish describing the modified memories, the creature\u2019s memory isn\u2019t altered. Otherwise, the modified memories take hold when the spell ends.\n\nA modified memory doesn\u2019t necessarily affect how a creature behaves, particularly if the mem-ory contradicts the creature\u2019s natural inclinations, alignment, or beliefs. An illogical modified memory, such as a false memory of how much the creature enjoyed swimming in acid, is dismissed as a bad dream. The GM might deem a modified memory too nonsensical to affect a creature.\n\nA Remove Curse or Greater Restoration spell cast on the target restores the creature\u2019s true memory.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Finger of Death",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousYou unleash negative energy toward a creature you can see within range. The target makes a Constitu-tion saving throw, taking 7d8 + 30 Necrotic damage on a failed save or half as much damage on a suc-cessful one.A Humanoid killed by this spell rises at the start of your next turn as a Zombie (see \u201cMonsters\u201d) that follows your verbal orders. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou unleash negative energy toward a creature you can see within range. The target makes a Constitu-tion saving throw, taking 7d8 + 30 Necrotic damage on a failed save or half as much damage on a suc-cessful one.\n\nA Humanoid killed by this spell rises at the start of your next turn as a Zombie (see \u201cMonsters\u201d) that follows your verbal orders.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Commune",
+    "castingTime": {
+      "value": "1 minute"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "incense and a vial of holy or unholy water"
+    },
+    "duration": "1 minuteYou contact your deity or a divine proxy and ask up to three questions that can be answered with a yes or no. You must ask your questions before the spellends. You receive a correct answer for each question.Divine beings aren\u2019t necessarily omniscient, so you might receive \u201cunclear\u201d as an answer if a question pertains to information that lies beyond the deity\u2019s knowledge. In a case where a one----word answer could be misleading or contrary to the deity\u2019s interests, the GM might offer a short phrase as an answer instead.If you cast the spell two or more times before finishing your next long rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer. The GM makes this roll in secret. < Previous | Contents | Next >",
+    "concentration": false,
+    "ritual": true
+  }
+}

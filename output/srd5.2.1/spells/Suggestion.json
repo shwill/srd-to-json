@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Suggestion",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": "a drop of honey"
+    },
+    "duration": "Concentration, up to 8 hoursYou suggest a course of activity-described in no more than 25 words-to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not in-volve anything that would obviously deal damage to the target or its allies. For example, you could say, \u201cFetch the key to the cult\u2019s treasure vault, and give the key to me.\u201d Or you could say, \u201cStop fighting, leave this library peacefully, and don\u2019t return.\u201dThe target must succeed on a Wisdom saving throw or have the Charmed condition for the dura-tion or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activitycan continue for the entire duration, but if the sug-gested activity can be completed in a shorter time, the spell ends for the target upon completing it. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou suggest a course of activity-described in no more than 25 words-to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not in-volve anything that would obviously deal damage to the target or its allies. For example, you could say, \u201cFetch the key to the cult\u2019s treasure vault, and give the key to me.\u201d Or you could say, \u201cStop fighting, leave this library peacefully, and don\u2019t return.\u201d\n\nThe target must succeed on a Wisdom saving throw or have the Charmed condition for the dura-tion or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity\n\ncan continue for the entire duration, but if the sug-gested activity can be completed in a shorter time, the spell ends for the target upon completing it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

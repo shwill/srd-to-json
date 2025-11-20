@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Hydra",
+    "size": "Huge",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 172,
+      "formula": "15d12 + 75"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 16"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 8.0,
+      "xp": 3900
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The hydra makes as many bite attacks as it has heads.Bite. Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 10 (1d10 + 5) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

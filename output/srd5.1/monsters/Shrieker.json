@@ -1,0 +1,58 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Shrieker",
+    "size": "Medium",
+    "type": "Plant",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 5,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 13,
+      "formula": "3d8"
+    },
+    "speed": {
+      "walk": 0
+    },
+    "conditionImmunities": [
+      "blinded",
+      "deafened",
+      "frightened"
+    ],
+    "senses": [
+      "blindsight 30 ft. (blind beyond this radius)",
+      "passive Perception 6 < Previous | Contents | Next >"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.0,
+      "xp": 10
+    },
+    "actions": [
+      {
+        "name": "actionsShriek",
+        "description": "When bright light or a creature is within 30 feet of the shrieker, it emits a shriek audible within 300 feet of it. The shrieker continues to shriek until the disturbance moves out of range and for 1d4 of the shrieker\u2019s turns afterward. < Previous | Contents | Next >"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "ReactionsShriek",
+        "description": "When bright light or a creature is within 30 feet of the shrieker, it emits a shriek audible within 300 feet of it. The shrieker continues to shriek until the disturbance moves out of range and for 1d4 of the shrieker\u2019s turns afterward. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

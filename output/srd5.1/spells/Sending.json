@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Sending",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Unlimited",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a short piece of fine copper wire"
+    },
+    "duration": "1 roundYou send a short message of twenty----five words or less to a creature with which you are familiar. The creature hears the message in its mind, recognizes you as the sender if it knows you, and can answer in a like manner immediately. The spell enablescreatures with Intelligence scores of at least 1 to understand the meaning of your message.You can send the message across any distance and even to other planes of existence, but if the target is on a different plane than you, there is a 5 percent chance that the message doesn\u2019t arrive. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

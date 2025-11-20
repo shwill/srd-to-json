@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Sacred Flame",
+    "level": 0,
+    "school": "evocation",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousFlame-like radiance descends on a creature that you can see within range. The target must succeed ona Dexterity saving throw or take 1d8 Radiant dam-age. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nFlame-like radiance descends on a creature that you can see within range. The target must succeed on\n\na Dexterity saving throw or take 1d8 Radiant dam-age. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

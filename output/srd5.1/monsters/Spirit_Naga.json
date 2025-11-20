@@ -1,0 +1,55 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Spirit Naga",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "damageImmunities": [
+      "poison"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 8.0,
+      "xp": 3900
+    },
+    "actions": [
+      {
+        "name": "ActionsBite",
+        "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one creature. Hit: 7 (1d6 + 4) piercing damage, and the target must make a DC 13 Constitution saving throw, taking 31 (7d8) poison damage on a failed save, or half as much damage on a successful one. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

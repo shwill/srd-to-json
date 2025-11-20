@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Solar",
+    "size": "Large",
+    "type": "Celestial",
+    "subType": "Angel",
+    "alignment": "Lawful Good",
+    "armor": {
+      "ac": 21,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 20,
+    "hitPoints": {
+      "hp": 297,
+      "formula": "22d10 + 176"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 150
+    },
+    "abilities": {
+      "strength": {
+        "score": 26,
+        "modifier": 8
+      },
+      "dexterity": {
+        "score": 22,
+        "modifier": 6
+      },
+      "constitution": {
+        "score": 26,
+        "modifier": 8
+      },
+      "intelligence": {
+        "score": 25,
+        "modifier": 7
+      },
+      "wisdom": {
+        "score": 25,
+        "modifier": 7
+      },
+      "charisma": {
+        "score": 30,
+        "modifier": 10
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 14,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 24"
+    ],
+    "languages": [
+      "All; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 21.0,
+      "xp": 33000
+    },
+    "proficiencyBonus": 7
+  }
+}

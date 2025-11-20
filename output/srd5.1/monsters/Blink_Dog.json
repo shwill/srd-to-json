@@ -1,0 +1,57 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Blink Dog",
+    "size": "Medium",
+    "type": "Fey",
+    "subType": null,
+    "alignment": "lawful good",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 22,
+      "formula": "4d8 + 4"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Blink Dog",
+      "understands Sylvan but can\u2019t speak it"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsBite",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage.Teleport (Recharge 4-6). The dog magically teleports, along with any equipment it is wearing or carrying, up to 40 feet to an unoccupied space it can see. Before or after teleporting, the dog can make one bite attack.A blink dog takes its name from its ability to blink in and out of existence, a talent it uses to aid its attacks and to avoid harm. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

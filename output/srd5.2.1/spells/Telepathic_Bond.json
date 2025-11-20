@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Telepathic Bond",
+    "castingTime": {
+      "value": "Action or Ritual"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "two eggs"
+    },
+    "duration": "1 hourYou forge a telepathic link among up to eight willing creatures of your choice within range, psychically linking each creature to all the others for the dura-tion. Creatures that can\u2019t communicate in any lan-guages aren\u2019t affected by this spell.Until the spell ends, the targets can communicate telepathically through the bond whether or not they share a language. The communication is possible over any distance, though it can\u2019t extend to other planes of existence. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nYou forge a telepathic link among up to eight willing creatures of your choice within range, psychically linking each creature to all the others for the dura-tion. Creatures that can\u2019t communicate in any lan-guages aren\u2019t affected by this spell.\n\nUntil the spell ends, the targets can communicate telepathically through the bond whether or not they share a language. The communication is possible over any distance, though it can\u2019t extend to other planes of existence.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

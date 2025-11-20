@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Archmage",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 12,
+      "type": "15 with mage armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 99,
+      "formula": "18d8 + 18"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 13,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 13,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 12"
+    ],
+    "languages": [
+      "any six languages"
+    ],
+    "challengeRating": {
+      "rating": 12.0,
+      "xp": 8400
+    },
+    "actions": [
+      {
+        "name": "ActionsDagger",
+        "description": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.Archmages are powerful (and usually quite old) spellcasters dedicated to the study of the arcane arts. Benevolent ones counsel kings and queens, while evil ones rule as tyrants and pursue lichdom. Those who are neither good nor evil sequester themselves in remote towers to practice their magic without interruption.An archmage typically has one or more apprentice mages, and an archmage\u2019s abode has numerous magical wards and guardians to discourage interlopers. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

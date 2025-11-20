@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Reverse Gravity",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "100 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a lodestone and iron filings"
+    },
+    "duration": "Concentration, up to 1 minuteThis spell reverses gravity in a 50-foot-radius, 100-foot high Cylinder centered on a point within range. All creatures and objects in that area that aren\u2019t anchored to the ground fall upward and reach the top of the Cylinder. A creature can make a Dexterity saving throw to grab a fixed object it can reach, thus avoiding the fall upward.If a ceiling or an anchored object is encountered in this upward fall, creatures and objects strike it just as they would during a downward fall. If an af-fected creature or object reaches the Cylinder\u2019s top without striking anything, it hovers there for the duration. When the spell ends, affected objects and creatures fall downward. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nThis spell reverses gravity in a 50-foot-radius, 100-foot high Cylinder centered on a point within range. All creatures and objects in that area that aren\u2019t anchored to the ground fall upward and reach the top of the Cylinder. A creature can make a Dexterity saving throw to grab a fixed object it can reach, thus avoiding the fall upward.\n\nIf a ceiling or an anchored object is encountered in this upward fall, creatures and objects strike it just as they would during a downward fall. If an af-fected creature or object reaches the Cylinder\u2019s top without striking anything, it hovers there for the duration. When the spell ends, affected objects and creatures fall downward.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

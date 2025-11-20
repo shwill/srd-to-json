@@ -1,0 +1,89 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Night Hag",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 5,
+    "hitPoints": {
+      "hp": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 18,
+        "modifier": 4
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 16,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 16,
+        "modifier": 3
+      },
+      "wisdom": {
+        "score": 14,
+        "modifier": 2
+      },
+      "charisma": {
+        "score": 16,
+        "modifier": 3
+      }
+    },
+    "skills": {
+      "deception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 15"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Infernal",
+      "Primordial"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "proficiencyBonus": 3
+  }
+}

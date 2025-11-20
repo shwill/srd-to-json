@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Greater Restoration",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "diamond dust worth at least 100 gp, which the spell consumes"
+    },
+    "duration": "InstantaneousYou imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target\u2019s exhaustion level by one, or end one of the following effects on the target:\uf0b7 One effect that charmed or petrified the target\uf0b7 One curse, including the target\u2019s attunement to a cursed magic item\uf0b7 Any reduction to one of the target\u2019s ability scores\uf0b7 One effect reducing the target\u2019s hit point maximum < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

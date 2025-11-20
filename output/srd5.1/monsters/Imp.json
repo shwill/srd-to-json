@@ -1,0 +1,73 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Imp",
+    "size": "Tiny",
+    "type": "Fiend",
+    "subType": "devil, shapechanger",
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 10,
+      "formula": "3d4 + 3"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": 40
+    },
+    "skills": {
+      "deception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks that aren\u2019t silvered"
+    ],
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 11"
+    ],
+    "languages": [
+      "Infernal",
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    }
+  }
+}

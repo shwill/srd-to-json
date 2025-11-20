@@ -1,0 +1,62 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Nalfeshnee",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "demon",
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 18,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 184,
+      "formula": "16d10 + 96"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": 30
+    },
+    "damageResistances": [
+      "cold",
+      "fire",
+      "lightning; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 11"
+    ],
+    "languages": [
+      "Abyssal",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 13.0,
+      "xp": 10000
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The nalfeshnee uses Horror Nimbus if it can. It then makes three attacks: one with its bite and two with its claws.Bite. Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 32 (5d10 + 5) piercing damage.Claw. Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 15 (3d6 + 5) slashing damage.Horror Nimbus (Recharge 5-6). The nalfeshnee magically emits scintillating, multicolored light. Each creature within 15 feet of the nalfeshnee that can see the light must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature\u2019s saving throw is successful or the effect ends for it, thecreature is immune to the nalfeshnee\u2019s Horror Nimbus for the next 24 hours.Teleport. The nalfeshnee magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

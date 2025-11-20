@@ -1,0 +1,82 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lich",
+    "size": "Medium",
+    "type": "Undead",
+    "subType": null,
+    "alignment": "any evil alignment",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 18,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 12,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold",
+      "lightning",
+      "necrotic"
+    ],
+    "damageImmunities": [
+      "poison; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "poisoned"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 19"
+    ],
+    "languages": [
+      "Common plus up to five other languages"
+    ],
+    "challengeRating": {
+      "rating": 21.0,
+      "xp": 33000
+    },
+    "actions": [
+      {
+        "name": "ActionsParalyzing Touch",
+        "description": "Melee Spell Attack: +12 to hit, reach 5 ft., one creature. Hit: 10 (3d6) cold damage. The target must succeed on a DC 18 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hideous Laughter",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a tart and a feather"
+    },
+    "duration": "Concentration, up to 1 minuteOne creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the Prone and Incapacitated conditions for the duration. During that time, it laughs uncon-trollably if it\u2019s capable of laughter, and it can\u2019t end the Prone condition on itself.At the end of each of its turns and each time it takes damage, it makes another Wisdom saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nOne creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the Prone and Incapacitated conditions for the duration. During that time, it laughs uncon-trollably if it\u2019s capable of laughter, and it can\u2019t end the Prone condition on itself.\n\nAt the end of each of its turns and each time it takes damage, it makes another Wisdom saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

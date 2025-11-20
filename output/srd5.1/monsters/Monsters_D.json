@@ -1,0 +1,27 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Monsters (D)",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "damageResistances": [
+      "coldPit FiendSTR DEX CON INT WIS CHADinosaursPlesiosaurusTriceratops"
+    ],
+    "languages": [
+      "-DemonsBalorSTR DEX CON INT WIS CHADretchSTR DEX CON INT WIS CHAGlabrezuSTR DEX CON INT WIS CHAHezrouSTR DEX CON INT WIS CHAMarilithSTR DEX CON INT WIS CHANalfeshneeSTR DEX CON INT WIS CHAQuasitSTR DEX CON INT WIS CHAVrockSTR DEX CON INT WIS CHADevilsBarbed DevilSTR DEX CON INT WIS CHABearded DevilSTR DEX CON INT WIS CHABone DevilSTR DEX CON INT WIS CHAChain DevilSTR DEX CON INT WIS CHAErinyesSTR DEX CON INT WIS CHAHorned DevilSTR DEX CON INT WIS CHAIce DevilSTR DEX CON INT WIS CHAImpArmor Class 13STR DEX CON INT WIS CHALemureArmor Class 7Damage Resistances coldPit FiendSTR DEX CON INT WIS CHADinosaursPlesiosaurusTriceratopsLanguages -Tyrannosaurus RexSTR DEX CON INT WIS CHADoppelgangerArmor Class 14STR DEX CON INT WIS CHADragons",
+      "ChromaticBlack DragonSTR DEX CON INT WIS CHAAdult Black DragonSTR DEX CON INT WIS CHAYoung Black DragonSTR DEX CON INT WIS CHABlack Dragon WyrmlingSTR DEX CON INT WIS CHABlue DragonSTR DEX CON INT WIS CHAAdult Blue DragonSTR DEX CON INT WIS CHAYoung Blue DragonSTR DEX CON INT WIS CHABlue Dragon WyrmlingSTR DEX CON INT WIS CHAGreen DragonSTR DEX CON INT WIS CHAAdult Green DragonSTR DEX CON INT WIS CHAYoung Green DragonSTR DEX CON INT WIS CHAGreen Dragon WyrmlingSTR DEX CON INT WIS CHARed DragonSTR DEX CON INT WIS CHAAdult Red DragonSTR DEX CON INT WIS CHAYoung Red DragonSTR DEX CON INT WIS CHARed Dragon WyrmlingSTR DEX CON INT WIS CHAWhite DragonSTR DEX CON INT WIS CHAAdult White DragonSTR DEX CON INT WIS CHAYoung White DragonSTR DEX CON INT WIS CHAWhite Dragon WyrmlingSTR DEX CON INT WIS CHADragons",
+      "MetallicBrass DragonSTR DEX CON INT WIS CHAAdult Brass DragonSTR DEX CON INT WIS CHAYoung Brass DragonSTR DEX CON INT WIS CHABrass Dragon WyrmlingSTR DEX CON INT WIS CHABronze DragonSTR DEX CON INT WIS CHAAdult Bronze DragonSTR DEX CON INT WIS CHAYoung Bronze DragonSTR DEX CON INT WIS CHABronze Dragon WyrmlingSTR DEX CON INT WIS CHACopper DragonSTR DEX CON INT WIS CHAAdult Copper DragonSTR DEX CON INT WIS CHAYoung Copper DragonSTR DEX CON INT WIS CHACopper Dragon WyrmlingSTR DEX CON INT WIS CHAGold DragonSTR DEX CON INT WIS CHAAdult Gold DragonSTR DEX CON INT WIS CHAYoung Gold DragonSTR DEX CON INT WIS CHAGold Dragon WyrmlingSTR DEX CON INT WIS CHASilver DragonSTR DEX CON INT WIS CHAAdult Silver DragonSTR DEX CON INT WIS CHAYoung Silver DragonSTR DEX CON INT WIS CHASilver Dragon WyrmlingSTR DEX CON INT WIS CHADragon TurtleSTR DEX CON INT WIS CHADriderSTR DEX CON INT WIS CHADryadSTR DEX CON INT WIS CHADuergarSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Bulette",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 94,
+      "formula": "9d10 + 45"
+    },
+    "speed": {
+      "walk": 40,
+      "burrow": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "tremorsense 60 ft.",
+      "passive Perception 16"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 30 (4d12 + 4) piercing damage.Deadly Leap. If the bulette jumps at least 15 feet as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 16 Strength or Dexterity saving throw (target\u2019s choice) or be knocked prone and take 14 (3d6 + 4) bludgeoning damage plus 14 (3d6 + 4) slashing damage. On a successful save, the creature takes only half the damage, isn\u2019t knocked prone, and is pushed 5 feet out of the bulette\u2019s space into an unoccupied space of the creature\u2019s choice. If no unoccupied space is within range, the creature instead falls prone in the bulette\u2019s space. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

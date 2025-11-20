@@ -1,0 +1,43 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Kobold",
+    "size": "Small",
+    "type": "Dragon",
+    "subType": null,
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 7,
+      "formula": "3d6 - 3"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 8"
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "proficiencyBonus": 2
+  }
+}

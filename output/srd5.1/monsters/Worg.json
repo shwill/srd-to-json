@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Worg",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 13,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 26,
+      "formula": "4d10 + 4"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 14"
+    ],
+    "languages": [
+      "Goblin",
+      "Worg"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.A worg is an evil predator that delights in hunting and devouring creatures weaker than itself. Cunning and malevolent, worgs roam across the remote wilderness or are raised by goblins and hobgoblins. Those creatures use worgs as mounts, but a worg will turn on its rider if it feels mistreated or malnourished. Worgs speak in their own languageand Goblin, and a few learn to speak Common as well. < Previous | Contents | Next > Appendix MM-B: Nonplayer Characters< Previous | Contents | Next >Appendix MM-B: Nonplayer CharactersThis appendix contains statistics for various humanoid nonplayer characters (NPCs) that adventurers might encounter during a campaign, including lowly commoners and mighty archmages. These stat blocks can be used to represent both human and nonhuman NPCs. Customizing NPCsAcolyteSTR DEX CON INT WIS CHAArchmageSTR DEX CON INT WIS CHAAssassinSTR DEX CON INT WIS CHABanditSTR DEX CON INT WIS CHABandit CaptainSTR DEX CON INT WIS CHABerserkerSTR DEX CON INT WIS CHACommonerSTR DEX CON INT WIS CHACultistSTR DEX CON INT WIS CHACult FanaticSTR DEX CON INT WIS CHADruidSTR DEX CON INT WIS CHAGladiatorSTR DEX CON INT WIS CHAGuardSTR DEX CON INT WIS CHAKnightSTR DEX CON INT WIS CHAMageSTR DEX CON INT WIS CHANobleSTR DEX CON INT WIS CHAPriestSTR DEX CON INT WIS CHAScoutSTR DEX CON INT WIS CHASpySTR DEX CON INT WIS CHAThugSTR DEX CON INT WIS CHATribal WarriorVeteranSTR DEX CON INT WIS CHA < Previous | Contents | Next > Customizing NPCs< Previous | Contents | Next >Customizing NPCsThere are many easy ways to customize the NPCs in this appendix for your home campaign.Racial Traits. You can add racial traits to an NPC. For example, a halfling druid might have a speed of 25 feet and the Lucky trait. Adding racial traits to an NPC doesn\u2019t alter its challenge rating. For more on racial traits, see the Player\u2019s Handbook.Spell Swaps. One way to customize an NPC spellcaster is to replace one or more of its spells. You can substitute any spell on the NPC\u2019s spell list with a different spell of the same level from the same spell list. Swapping spells in this manner doesn\u2019t alter an NPC\u2019s challenge rating.Armor and Weapon Swaps. You can upgrade or downgrade an NPC\u2019s armor, or add or switch weapons. Adjustments to Armor Class and damage can change an NPC\u2019s challenge rating.Magic Items. The more powerful an NPC, the more likely it has one or more magic items in its possession. An archmage, for example, might have a magic staff or wand, as well as one or more potions and scrolls. Giving an NPC a potent damage----dealing magic item could alter its challenge rating. AcolyteSTR DEX CON INT WIS CHAArchmageSTR DEX CON INT WIS CHAAssassinSTR DEX CON INT WIS CHABanditSTR DEX CON INT WIS CHABandit CaptainSTR DEX CON INT WIS CHABerserkerSTR DEX CON INT WIS CHACommonerSTR DEX CON INT WIS CHACultistSTR DEX CON INT WIS CHACult FanaticSTR DEX CON INT WIS CHADruidSTR DEX CON INT WIS CHAGladiatorSTR DEX CON INT WIS CHAGuardSTR DEX CON INT WIS CHAKnightSTR DEX CON INT WIS CHAMageSTR DEX CON INT WIS CHANobleSTR DEX CON INT WIS CHAPriestSTR DEX CON INT WIS CHAScoutSTR DEX CON INT WIS CHASpySTR DEX CON INT WIS CHAThugSTR DEX CON INT WIS CHATribal WarriorVeteranSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

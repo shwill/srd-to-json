@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Barkskin",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a handful of oak bark"
+    },
+    "duration": "Concentration, up to 1 hourYou touch a willing creature. Until the spell ends, the target\u2019s skin has a rough, bark----like appearance, and the target\u2019s AC can\u2019t be less than 16, regardless of what kind of armor it is wearing. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Otyugh",
+    "size": "Large",
+    "type": "Aberration",
+    "subType": null,
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 0,
+    "hitPoints": {
+      "hp": 104,
+      "formula": "11d10 + 44"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Darkvision 120 ft.; Passive Perception 11"
+    ],
+    "languages": [
+      "Otyugh; telepathy 120 ft. (doesn\u2019t allow the receiving"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "proficiencyBonus": 3
+  }
+}

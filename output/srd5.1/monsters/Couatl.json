@@ -1,0 +1,57 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Couatl",
+    "size": "Medium",
+    "type": "Celestial",
+    "subType": null,
+    "alignment": "lawful good",
+    "armor": {
+      "ac": 19,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 97,
+      "formula": "13d8 + 39"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 90
+    },
+    "damageResistances": [
+      "radiant"
+    ],
+    "damageImmunities": [
+      "psychic; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "senses": [
+      "truesight 120 ft.",
+      "passive Perception 15"
+    ],
+    "languages": [
+      "all",
+      "telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "actions": [
+      {
+        "name": "Actions Bite",
+        "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 8 (1d6 + 5) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 24 hours. Until this poison ends, the target is unconscious. Another creature can use an action to shake the target awake.Constrict. Melee Weapon Attack: +6 to hit, reach 10 ft., one Medium or smaller creature. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained, and the couatl can\u2019t constrict another target.Change Shape. The couatl magically polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the couatl\u2019s choice).In a new form, the couatl retains its game statistics and ability to speak, but its AC, movement modes, Strength, Dexterity, and other actions are replaced by those of the new form, and it gains any statistics and capabilities (except class features,"
+      }
+    ]
+  }
+}

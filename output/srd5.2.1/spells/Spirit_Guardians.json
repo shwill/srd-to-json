@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Spirit Guardians",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a prayer scroll"
+    },
+    "duration": "Concentration, up to 10 minutesProtective spirits flit around you in a 15-foot Ema-nation for the duration. If you are good or neutral, their spectral form appears angelic or fey (your choice). If you are evil, they appear fiendish.When you cast this spell, you can designate crea-tures to be unaffected by it. Any other creature\u2019s Speed is halved in the Emanation, and whenever the Emanation enters a creature\u2019s space and whenevera creature enters the Emanation or ends its turn there, the creature must make a Wisdom saving throw. On a failed save, the creature takes 3d8 Ra-diant damage (if you are good or neutral) or 3d8 Ne-crotic damage (if you are evil). On a successful save, the creature takes half as much damage. A creature makes this save only once per turn.Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 3. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nProtective spirits flit around you in a 15-foot Ema-nation for the duration. If you are good or neutral, their spectral form appears angelic or fey (your choice). If you are evil, they appear fiendish.\n\nWhen you cast this spell, you can designate crea-tures to be unaffected by it. Any other creature\u2019s Speed is halved in the Emanation, and whenever the Emanation enters a creature\u2019s space and whenever\n\na creature enters the Emanation or ends its turn there, the creature must make a Wisdom saving throw. On a failed save, the creature takes 3d8 Ra-diant damage (if you are good or neutral) or 3d8 Ne-crotic damage (if you are evil). On a successful save, the creature takes half as much damage. A creature makes this save only once per turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

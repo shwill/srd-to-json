@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Orc",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "orc",
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 13,
+      "type": "hide armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 15,
+      "formula": "2d8 + 6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "intimidation": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "Common",
+      "Orc"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsGreataxe",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d12 + 3) slashing damage.Javelin. Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 6 (1d6 + 3) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Guard",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 16,
+      "type": "chain shirt, shield",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 11,
+      "formula": "2d8 + 2"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 12"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "actions": [
+      {
+        "name": "ActionsSpear",
+        "description": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 +1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack.Guards include members of a city watch, sentries in a citadel or fortified town, and the bodyguards of merchants and nobles. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

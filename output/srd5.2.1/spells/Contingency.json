@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Contingency",
+    "castingTime": {
+      "value": "10 minutes"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a gem-encrusted statuette ofyourself worth 1,500+ GP"
+    },
+    "duration": "10 daysChoose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you. You cast that spell-called the contin-gent spell-as part of casting Contingency, expend-ing spell slots for both, but the contingent spell doesn\u2019t come into effect. Instead, it takes effect when a certain trigger occurs. You describe that trigger when you cast the two spells. For example, a Contingency cast with Water Breathing might stip-ulate that Water Breathing comes into effect when you are engulfed in water or a similar liquid.The contingent spell takes effect immediately af-ter the trigger occurs for the first time, whether or not you want it to, and then Contingency ends.The contingent spell takes effect only on you, even if it can normally target others. You can use only one Contingency spell at a time. If you cast this spell again, the effect of another Contingency spell on you ends. Also, Contingency ends on you if its material component is ever not on your person. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nChoose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you. You cast that spell-called the contin-gent spell-as part of casting Contingency, expend-ing spell slots for both, but the contingent spell doesn\u2019t come into effect. Instead, it takes effect when a certain trigger occurs. You describe that trigger when you cast the two spells. For example, a Contingency cast with Water Breathing might stip-ulate that Water Breathing comes into effect when you are engulfed in water or a similar liquid.\n\nThe contingent spell takes effect immediately af-ter the trigger occurs for the first time, whether or not you want it to, and then Contingency ends.\n\nThe contingent spell takes effect only on you, even if it can normally target others. You can use only one Contingency spell at a time. If you cast this spell again, the effect of another Contingency spell on you ends. Also, Contingency ends on you if its material component is ever not on your person.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

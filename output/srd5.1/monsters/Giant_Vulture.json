@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Giant Vulture",
+    "size": "Large",
+    "type": "Beast",
+    "subType": null,
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 10,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 22,
+      "formula": "3d10 + 6"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 60
+    },
+    "skills": {
+      "perception": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "understands Common but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The vulture makes two attacks: one with its beak and one with its talons.Beak. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage.Talons. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage.A giant vulture has advanced intelligence and a malevolent bent. Unlike its smaller kin, it will attack a wounded creature to hasten its end. Giant vultures have been known to haunt a thirsty, starving creature for days to enjoy its suffering. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

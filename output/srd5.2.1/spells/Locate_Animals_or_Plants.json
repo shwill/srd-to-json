@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Locate Animals or Plants",
+    "castingTime": {
+      "value": "Action or Ritual"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "fur from a bloodhound"
+    },
+    "duration": "InstantaneousDescribe or name a specific kind of Beast, Plant creature, or nonmagical plant. You learn the direc-tion and distance to the closest creature or plant of that kind within 5 miles, if any are present. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nDescribe or name a specific kind of Beast, Plant creature, or nonmagical plant. You learn the direc-tion and distance to the closest creature or plant of that kind within 5 miles, if any are present.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

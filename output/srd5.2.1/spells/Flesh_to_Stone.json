@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Flesh to Stone",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a cockatrice feather"
+    },
+    "duration": "Concentration, up to 1 minuteYou attempt to turn one creature that you can see within range into stone. The target makes a Consti-tution saving throw. On a failed save, it has the Re-strained condition for the duration. On a successful save, its Speed is 0 until the start of your next turn. Constructs automatically succeed on the save.A Restrained target makes another Constitution saving throw at the end of each of its turns. If it successfully saves against this spell three times, the spell ends. If it fails its saves three times, it is turned to stone and has the Petrified condition for the duration. The successes and failures needn\u2019t be consecutive; keep track of both until the target col-lects three of a kind.If you maintain your Concentration on this spell for the entire possible duration, the target is Petri-fied until the condition is ended by Greater Resto-ration or similar magic. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou attempt to turn one creature that you can see within range into stone. The target makes a Consti-tution saving throw. On a failed save, it has the Re-strained condition for the duration. On a successful save, its Speed is 0 until the start of your next turn. Constructs automatically succeed on the save.\n\nA Restrained target makes another Constitution saving throw at the end of each of its turns. If it successfully saves against this spell three times, the spell ends. If it fails its saves three times, it is turned to stone and has the Petrified condition for the duration. The successes and failures needn\u2019t be consecutive; keep track of both until the target col-lects three of a kind.\n\nIf you maintain your Concentration on this spell for the entire possible duration, the target is Petri-fied until the condition is ended by Greater Resto-ration or similar magic.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

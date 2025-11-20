@@ -1,0 +1,73 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Storm Giant",
+    "size": "Huge",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "chaotic good",
+    "armor": {
+      "ac": 16,
+      "type": "scale mail",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 230,
+      "formula": "20d12 + 100"
+    },
+    "speed": {
+      "walk": 50,
+      "swim": 50
+    },
+    "skills": {
+      "arcana": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      },
+      "athletics": {
+        "bonus": 14,
+        "proficiency": "proficient"
+      },
+      "history": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold < Previous | Contents | Next >"
+    ],
+    "damageImmunities": [
+      "lightning",
+      "thunder"
+    ],
+    "senses": [
+      "passive Perception 19"
+    ],
+    "languages": [
+      "Common",
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 13.0,
+      "xp": 10000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The giant makes two greatsword attacks.Greatsword. Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 30 (6d6 + 9) slashing damage.Rock. Ranged Weapon Attack: +14 to hit, range 60/240 ft., one target. Hit: 35 (4d12 + 9) bludgeoning damage.Lightning Strike (Recharge 5-6). The giant hurls a magical lightning bolt at a point it can see within 500 feet of it. Each creature within 10 feet of that point must make a DC 17 Dexterity saving throw, taking 54 (12d8) lightning damage on a failed save, or half as much damage on a successful one. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

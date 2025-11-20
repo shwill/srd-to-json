@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Werebear",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Monstrosity (Lycanthrope), Neutral Good",
+    "armor": {
+      "ac": 15,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 19,
+        "modifier": 4
+      },
+      "dexterity": {
+        "score": 10,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 17,
+        "modifier": 3
+      },
+      "intelligence": {
+        "score": 11,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 12,
+        "modifier": 1
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 17"
+    ],
+    "languages": [
+      "Common (can\u2019t speak in bear form)"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "proficiencyBonus": 3
+  }
+}

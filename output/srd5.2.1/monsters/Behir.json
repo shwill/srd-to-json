@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Behir",
+    "size": "Huge",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Neutral Evil",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 168,
+      "formula": "16d12 + 64"
+    },
+    "speed": {
+      "walk": 50,
+      "climb": 50
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 90 ft.; Passive Perception 16"
+    ],
+    "languages": [
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 11.0,
+      "xp": 7200
+    },
+    "proficiencyBonus": 4
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Blink",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 minuteRoll 1d6 at the end of each of your turns for the duration. On a roll of 4-6, you vanish from your cur-rent plane of existence and appear in the Ethereal Plane (the spell ends instantly if you are already on that plane). While on the Ethereal Plane, you canperceive the plane you left, which is cast in shades of gray, but you can\u2019t see anything there more than 60 feet away. You can affect and be affected only by other creatures on the Ethereal Plane, and crea-tures on the other plane can\u2019t perceive you unless they have a special ability that lets them perceive things on the Ethereal Plane.You return to the other plane at the start of your next turn and when the spell ends if you are on the Ethereal Plane. You return to an unoccupied space of your choice that you can see within 10 feet of the space you left. If no unoccupied space is available within that range, you appear in the nearest unoc-cupied space. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nRoll 1d6 at the end of each of your turns for the duration. On a roll of 4-6, you vanish from your cur-rent plane of existence and appear in the Ethereal Plane (the spell ends instantly if you are already on that plane). While on the Ethereal Plane, you can\n\nperceive the plane you left, which is cast in shades of gray, but you can\u2019t see anything there more than 60 feet away. You can affect and be affected only by other creatures on the Ethereal Plane, and crea-tures on the other plane can\u2019t perceive you unless they have a special ability that lets them perceive things on the Ethereal Plane.\n\nYou return to the other plane at the start of your next turn and when the spell ends if you are on the Ethereal Plane. You return to an unoccupied space of your choice that you can see within 10 feet of the space you left. If no unoccupied space is available within that range, you appear in the nearest unoc-cupied space.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

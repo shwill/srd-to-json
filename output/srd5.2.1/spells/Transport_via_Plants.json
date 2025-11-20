@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Transport via Plants",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "10 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "1 minuteThis spell creates a magical link between a Large or larger inanimate plant within range and another plant, at any distance, on the same plane of exis-tence. You must have seen or touched the destina-tion plant at least once before. For the duration, anycreature can step into the target plant and exit from the destination plant by using 5 feet of movement. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nThis spell creates a magical link between a Large or larger inanimate plant within range and another plant, at any distance, on the same plane of exis-tence. You must have seen or touched the destina-tion plant at least once before. For the duration, any\n\ncreature can step into the target plant and exit from the destination plant by using 5 feet of movement.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

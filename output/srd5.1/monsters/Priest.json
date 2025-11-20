@@ -1,0 +1,60 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Priest",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any alignment",
+    "armor": {
+      "ac": 13,
+      "type": "chain shirt",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 27,
+      "formula": "5d8 + 5"
+    },
+    "speed": {
+      "walk": 25
+    },
+    "skills": {
+      "medicine": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 13"
+    ],
+    "languages": [
+      "any two languages"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsMace",
+        "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage.Priests bring the teachings of their gods to the common folk. They are the spiritual leaders of temples and shrines and often hold positions of influence in their communities. Evil priests might work openly under a tyrant, or they might be the leaders of religious sects hidden in the shadows of good society, overseeing depraved rites.A priest typically has one or more acolytes to help with religious ceremonies and other sacred duties. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

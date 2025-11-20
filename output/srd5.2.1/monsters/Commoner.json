@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Commoner",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Humanoid, Neutral",
+    "armor": {
+      "ac": 10,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 0,
+    "hitPoints": {
+      "hp": 4,
+      "formula": "1d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 10,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 10,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 10,
+        "modifier": 0
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 10,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 10,
+        "modifier": 0
+      }
+    },
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 0.0,
+      "xp": 10
+    },
+    "proficiencyBonus": 2
+  }
+}

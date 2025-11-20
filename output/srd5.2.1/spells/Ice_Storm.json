@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Ice Storm",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "300 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a mitten"
+    },
+    "duration": "InstantaneousHail falls in a 20-foot-radius, 40-foot-high Cylinder centered on a point within range. Each creaturein the Cylinder makes a Dexterity saving throw. A creature takes 2d10 Bludgeoning damage and 4d6 Cold damage on a failed save or half as much dam-age on a successful one.Hailstones turn ground in the Cylinder into Diffi-cult Terrain until the end of your next turn.Using a Higher-Level Spell Slot. The Bludgeoning damage increases by 1d10 for each spell slot level above 4. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nHail falls in a 20-foot-radius, 40-foot-high Cylinder centered on a point within range. Each creature\n\nin the Cylinder makes a Dexterity saving throw. A creature takes 2d10 Bludgeoning damage and 4d6 Cold damage on a failed save or half as much dam-age on a successful one.\n\nHailstones turn ground in the Cylinder into Diffi-cult Terrain until the end of your next turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

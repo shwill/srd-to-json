@@ -1,0 +1,67 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Earth Elemental",
+    "size": "Large",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "neutral",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 126,
+      "formula": "12d10 + 60"
+    },
+    "speed": {
+      "walk": 30,
+      "burrow": 30
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageImmunities": [
+      "poison"
+    ],
+    "damageVulnerabilities": [
+      "thunder"
+    ],
+    "conditionImmunities": [
+      "exhaustion",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "unconscious"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "tremorsense 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "Terran"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The elemental makes two slam attacks.Slam. Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

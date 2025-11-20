@@ -1,0 +1,66 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Rakshasa",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 16,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 110,
+      "formula": "13d8 + 52"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skills": {
+      "deception": {
+        "bonus": 10,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 8,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageVulnerabilities": [
+      "piercing from magic weapons wielded by good creatures"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 13"
+    ],
+    "languages": [
+      "Common",
+      "Infernal"
+    ],
+    "challengeRating": {
+      "rating": 13.0,
+      "xp": 10000
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The rakshasa makes two claw attacks.Claw. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage, and the target is cursed if it is a creature. The magical curse takes effect whenever the target takes a short or long rest, filling the target\u2019s thoughts with horrible images and dreams. The cursed target gains no benefit from finishing a short or long rest. The curse lasts until it is lifted by a remove curse spell or similar magic. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

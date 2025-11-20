@@ -1,0 +1,43 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Crawling Claw",
+    "size": "Medium",
+    "type": "Swarm",
+    "subType": null,
+    "alignment": "of Tiny Undead, Neutral Evil",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 49,
+      "formula": "11d8"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "senses": [
+      "Blindsight 30 ft.; Passive Perception 10"
+    ],
+    "languages": [
+      "Understands Common but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "proficiencyBonus": 2
+  }
+}

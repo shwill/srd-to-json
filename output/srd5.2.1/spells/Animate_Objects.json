@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Animate Objects",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteObjects animate at your command. Choose a num-ber of nonmagical objects within range that aren\u2019t being worn or carried, aren\u2019t fixed to a surface, and aren\u2019t Gargantuan. The maximum number of objects is equal to your spellcasting ability modifier; for this number, a Medium or smaller target counts asone object, a Large target counts as two, and a Huge target counts as three.Each target animates, sprouts legs, and becomes a Construct that uses the Animated Object stat block; this creature is under your control until the spell ends or until it is reduced to 0 Hit Points. Each creature you make with this spell is an ally to you and your allies. In combat, it shares your Initiative count and takes its turn immediately after yours.Until the spell ends, you can take a Bonus Action to mentally command any creature you made with this spell if the creature is within 500 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to each one). If you issue no commands, the creature takes the Dodge action and moves only to avoid harm. When the creature drops to 0 Hit Points, it reverts to its object form, and any remain-ing damage carries over to that form.Using a Higher-Level Spell Slot. The creature\u2019s Slam damage increases by 1d4 (Medium or smaller), 1d6 (Large), or 1d12 (Huge) for each spell slot level above 5.Animated Object Huge or Smaller Construct, UnalignedAC 15HP 10 (Medium or smaller), 20 (Large), 40 (Huge)Speed 30 ft.+0 +0-5 -5MOD SAVE MOD SAVE MOD SAVEStr 16+3+3Dex 10+0+0 Con 10 Cha 1Int 3-4-4Wis 3-4-4Immunities Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, PoisonedSenses Blindsight 30 ft.; Passive Perception 6 Languages Understands the languages you know CR None (XP 0; PB equals your Proficiency Bonus) Actions < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nObjects animate at your command. Choose a num-ber of nonmagical objects within range that aren\u2019t being worn or carried, aren\u2019t fixed to a surface, and aren\u2019t Gargantuan. The maximum number of objects is equal to your spellcasting ability modifier; for this number, a Medium or smaller target counts as\n\none object, a Large target counts as two, and a Huge target counts as three.\n\nEach target animates, sprouts legs, and becomes a Construct that uses the Animated Object stat block; this creature is under your control until the spell ends or until it is reduced to 0 Hit Points. Each creature you make with this spell is an ally to you and your allies. In combat, it shares your Initiative count and takes its turn immediately after yours.\n\nUntil the spell ends, you can take a Bonus Action to mentally command any creature you made with this spell if the creature is within 500 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to each one). If you issue no commands, the creature takes the Dodge action and moves only to avoid harm. When the creature drops to 0 Hit Points, it reverts to its object form, and any remain-ing damage carries over to that form.\n\n\n\nAnimated Object\n\n\n\nHuge or Smaller Construct, Unaligned\n\nAC 15\n\nHP 10 (Medium or smaller), 20 (Large), 40 (Huge)\n\nSpeed 30 ft.\n\n\n\n+0 +0\n\n-5 -5\n\n\n\nMOD SAVE MOD SAVE MOD SAVE\n\nStr 16\n\n+3\n\n+3\n\nDex 10\n\n+0\n\n+0\n\nCon 10\n\nCha 1\n\nInt 3\n\n-4\n\n-4\n\nWis 3\n\n-4\n\n-4\n\n\n\nImmunities Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned\n\nSenses Blindsight 30 ft.; Passive Perception 6 Languages Understands the languages you know CR None (XP 0; PB equals your Proficiency Bonus)\n\n\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

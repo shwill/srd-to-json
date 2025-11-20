@@ -1,0 +1,74 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Toughs",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Humanoid, Neutral",
+    "armor": {
+      "ac": 16,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 2,
+    "hitPoints": {
+      "hp": 82,
+      "formula": "11d8 + 33"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 15,
+        "modifier": 2
+      },
+      "dexterity": {
+        "score": 12,
+        "modifier": 1
+      },
+      "constitution": {
+        "score": 14,
+        "modifier": 2
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 10,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 11,
+        "modifier": 0
+      }
+    },
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "proficiencyBonus": 2,
+    "actions": [
+      {
+        "name": "ActionsMace",
+        "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6+ 2) Bludgeoning damage.Tough BossHeavy Crossbow. Ranged Attack Roll: +3, range 100/400 ft. Hit: 6 (1d10 + 1) Piercing damage.Medium or Small Humanoid, NeutralAC 16 Initiative +2 (12)HP 82 (11d8 + 33)Speed 30 ft.MOD SAVE MOD SAVE MOD SAVEStr 17+3+5Dex 14+2+2Con 16+3+5Int 11+0+0Wis 10+0+0Cha 11+0+2Gear Chain Mail, Heavy Crossbow, WarhammerSenses Passive Perception 10Languages Common plus one other languageCR 4 (XP 1,100; PB +2)TraitsPack Tactics. The tough has Advantage on an attack roll against a creature if at least one of the tough\u2019s allies is within 5 feet of the creature and the ally doesn\u2019t have the Incapacitated condition.ActionsMultiattack. The tough makes two attacks, using War-hammer or Heavy Crossbow in any combination.Warhammer. Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself.Heavy Crossbow. Ranged Attack Roll: +4, range 100/400 ft. Hit: 13 (2d10 + 2) Piercing damage.Medium or Small Humanoid, NeutralAC 12 Initiative +1 (11)HP 32 (5d8 + 10)Speed 30 ft. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

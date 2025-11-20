@@ -1,0 +1,82 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Bone Devil",
+    "size": "Gargantuan",
+    "type": "Dragon",
+    "subType": "Chromatic",
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 22,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 14,
+    "hitPoints": {
+      "hp": 481,
+      "formula": "26d20 + 208"
+    },
+    "speed": {
+      "walk": 40,
+      "burrow": 40,
+      "fly": 80
+    },
+    "abilities": {
+      "strength": {
+        "score": 29,
+        "modifier": 9
+      },
+      "dexterity": {
+        "score": 10,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 27,
+        "modifier": 8
+      },
+      "intelligence": {
+        "score": 18,
+        "modifier": 4
+      },
+      "wisdom": {
+        "score": 17,
+        "modifier": 3
+      },
+      "charisma": {
+        "score": 25,
+        "modifier": 7
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 17,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Blindsight 60 ft.",
+      "Darkvision 120 ft.; Passive Perception 27"
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 23.0,
+      "xp": 50000
+    },
+    "proficiencyBonus": 7
+  }
+}

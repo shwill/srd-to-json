@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Shocking Grasp",
+    "level": 0,
+    "school": "evocation",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousLightning springs from you to a creature that you try to touch. Make a melee spell attack against thetarget. On a hit, the target takes 1d8 Lightning dam-age, and it can\u2019t make Opportunity Attacks until the start of its next turn.Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nLightning springs from you to a creature that you try to touch. Make a melee spell attack against the\n\ntarget. On a hit, the target takes 1d8 Lightning dam-age, and it can\u2019t make Opportunity Attacks until the start of its next turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Monsters (O)",
+    "armor": {
+      "ac": 7,
+      "type": null,
+      "notes": null
+    },
+    "damageResistances": [
+      "acid"
+    ],
+    "languages": [
+      "-Gelatinous CubeArmor Class 6Languages -Gray OozeArmor Class 8Languages -Ochre JellyArmor Class 8Damage Resistances acidLanguages -OrcSTR DEX CON INT WIS CHAOtyughSTR DEX CON INT WIS CHAOwlbearSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+    ]
+  }
+}

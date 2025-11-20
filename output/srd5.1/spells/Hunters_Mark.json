@@ -1,0 +1,23 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hunter\u2019s Mark",
+    "castingTime": {
+      "value": "1 bonus action"
+    },
+    "range": "90 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    }
+  }
+}

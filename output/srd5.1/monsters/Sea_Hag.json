@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Sea Hag",
+    "size": "Medium",
+    "type": "Fey",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 14,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 40
+    },
+    "damageResistances": [
+      "fireHell Hound"
+    ],
+    "damageImmunities": [
+      "fireHobgoblinSTR DEX CON INT WIS CHAHippogriffArmor Class 11STR DEX CON INT WIS CHA"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 11"
+    ],
+    "languages": [
+      "Aquan",
+      "Common",
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsClaws",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.Death Glare. The hag targets one frightened creature she can see within 30 feet of her. If the target can see the hag, it must succeed on a DC 11 Wisdom saving throw against this magic or drop to 0 hit points.Illusory Appearance. The hag covers herself and anything she is wearing or carrying with a magical illusion that makes her look like an ugly creature of her general size and humanoid shape. The effect ends if the hag takes a bonus action to end it or if she dies.The changes wrought by this effect fail to hold up to physical inspection. For example, the hag could appear to have no claws, but someone touching her hand might feel the claws. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a DC 16 Intelligence (Investigation) check to discern that the hag is disguised. < Previous | Contents | Next > Half-Dragon Template< Previous | Contents | Next >Half-Dragon TemplateA beast, humanoid, giant, or monstrosity can become a half----dragon. It keeps its statistics, except as follows.Challenge. To avoid recalculating the creature\u2019s challenge rating, apply the template only to a creature that meets the optional prerequisite in the Breath Weapon table below. Otherwise, recalculate the rating after you apply the template.Senses. The half----dragon gains blindsight with a radius of 10 feet and darkvision with a radius of 60 feet.Resistances. The half----dragon gains resistance to a type of damage based on its color.Color Damage ResistanceBlack or copper AcidBlue or bronze Lightning Brass, gold, or red Fire Green Poison Silver or white Cold Languages. The half----dragon speaks Draconic in addition to any other languages it knows.New Action: Breath Weapon. The half----dragon has the breath weapon of its dragon half. The half----dragon\u2019s size determines how this action functions.Optional HarpyArmor Class 11STR DEX CON INT WIS CHAHalf---Red Dragon VeteranSTR DEX CON INT WIS CHADamage Resistances fireHell HoundDamage Immunities fireHobgoblinSTR DEX CON INT WIS CHAHippogriffArmor Class 11STR DEX CON INT WIS CHALanguages -HomunculusSTR DEX CON INT WIS CHAHydraLanguages - < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

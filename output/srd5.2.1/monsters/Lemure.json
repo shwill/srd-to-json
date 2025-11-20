@@ -1,0 +1,36 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Lemure",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": "Devil",
+    "alignment": "Lawful Evil",
+    "hitPoints": {
+      "hp": 9,
+      "formula": "2d8"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "senses": [
+      "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 10"
+    ],
+    "languages": [
+      "Understands Infernal but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 0.0,
+      "xp": 10
+    },
+    "proficiencyBonus": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Faerie Fire",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteObjects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a Dex-terity saving throw. For the duration, objects and affected creatures shed Dim Light in a 10-foot ra-dius and can\u2019t benefit from the Invisible condition.Attack rolls against an affected creature or object have Advantage if the attacker can see it. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nObjects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a Dex-terity saving throw. For the duration, objects and affected creatures shed Dim Light in a 10-foot ra-dius and can\u2019t benefit from the Invisible condition.\n\nAttack rolls against an affected creature or object have Advantage if the attacker can see it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

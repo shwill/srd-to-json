@@ -1,0 +1,54 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Darkmantle",
+    "size": "Small",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "unaligned",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 22,
+      "formula": "5d6 + 5"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 30
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "blindsight 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsCrush",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d6 + 3) bludgeoning damage, and the darkmantle attaches to the target. If the target is Medium or smaller and the darkmantle has advantage on the attack roll, it attaches by engulfing the target\u2019s head, and the target is also blinded and unable to breathe while the darkmantle is attached in this way.While attached to the target, the darkmantle can attack no other creature except the target but has advantage on its attack rolls. The darkmantle\u2019s speed also becomes 0, it can\u2019t benefit from any bonus to its speed, and it moves with the target.A creature can detach the darkmantle by making a successful DC 13 Strength check as an action. On its turn, the darkmantle can detach itself from the target by using 5 feet of movement.Darkness Aura (1/Day). A 15---foot radius of magical darkness extends out from the darkmantle, moves with it, and spreads around corners. The darkness lasts as long as the darkmantle maintains concentration, up to 10 minutes (as if concentrating on a spell). Darkvision can\u2019t penetrate this darkness, and no natural light can illuminate it. If any of the darkness overlaps with an area of light created by a spell of 2nd level or lower, the spell creating the light is dispelled. < Previous | Contents | Next > Demons< Previous | Contents | Next >Demons BalorSTR DEX CON INT WIS CHADretchSTR DEX CON INT WIS CHAGlabrezuSTR DEX CON INT WIS CHAHezrouSTR DEX CON INT WIS CHAMarilithSTR DEX CON INT WIS CHANalfeshneeSTR DEX CON INT WIS CHAQuasitSTR DEX CON INT WIS CHAVrockSTR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

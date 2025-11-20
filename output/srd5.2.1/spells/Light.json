@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Light",
+    "level": 0,
+    "school": "evocation",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": "a firefly or phosphorescent moss"
+    },
+    "duration": "1 hourYou touch one Large or smaller object that isn\u2019t being worn or carried by someone else. Until the spell ends, the object sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The light can be colored as you like.Covering the object with something opaque blocks the light. The spell ends if you cast it again. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nYou touch one Large or smaller object that isn\u2019t being worn or carried by someone else. Until the spell ends, the object sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The light can be colored as you like.\n\nCovering the object with something opaque blocks the light. The spell ends if you cast it again.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Weird",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to one minuteDrawing on the deepest fears of a group of creatures, you create illusory creatures in their minds, visibleonly to them. Each creature in a 30----foot----radius sphere centered on a point of your choice within range must make a Wisdom saving throw. On a failed save, a creature becomes frightened for the duration. The illusion calls on the creature\u2019s deepest fears, manifesting its worst nightmares as an implacable threat. At the end of each of the frightened creature\u2019s turns, it must succeed on a Wisdom saving throw or take 4d10 psychic damage. On a successful save, the spell ends for that creature. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

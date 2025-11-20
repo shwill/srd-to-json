@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Antipathy/Sympathy",
+    "castingTime": {
+      "value": "1 hour"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a mix of vinegar and honey"
+    },
+    "duration": "10 daysAs you cast the spell, choose whether it creates antipathy or sympathy, and target one creature or object that is Huge or smaller. Then specify a kind of creature, such as red dragons, goblins, or vampires. A creature of the chosen kind makes a Wisdom saving throw when it comes within 120 feet of the target. Your choice of antipathy or sympathy deter-mines what happens to a creature when it fails that save:Antipathy. The creature has the Frightened condi-tion. The Frightened creature must use its move-ment on its turns to get as far away as possible from the target, moving by the safest route.Sympathy. The creature has the Charmed condi-tion. The Charmed creature must use its move-ment on its turns to get as close as possible to the target, moving by the safest route. If the creature is within 5 feet of the target, the creature can\u2019t willingly move away. If the target damages the Charmed creature, that creature can make aWisdom saving throw to end the effect, as de-scribed below.Ending the Effect. If the Frightened or Charmed creature ends its turn more than 120 feet away from the target, the creature makes a Wisdom sav-ing throw. On a successful save, the creature is no longer affected by the target. A creature that suc-cessfully saves against this effect is immune to it for 1 minute, after which it can be affected again. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nAs you cast the spell, choose whether it creates antipathy or sympathy, and target one creature or object that is Huge or smaller. Then specify a kind of creature, such as red dragons, goblins, or vampires. A creature of the chosen kind makes a Wisdom saving throw when it comes within 120 feet of the target. Your choice of antipathy or sympathy deter-mines what happens to a creature when it fails that save:\n\nAntipathy. The creature has the Frightened condi-tion. The Frightened creature must use its move-ment on its turns to get as far away as possible from the target, moving by the safest route.\n\nSympathy. The creature has the Charmed condi-tion. The Charmed creature must use its move-ment on its turns to get as close as possible to the target, moving by the safest route. If the creature is within 5 feet of the target, the creature can\u2019t willingly move away. If the target damages the Charmed creature, that creature can make a\n\nWisdom saving throw to end the effect, as de-scribed below.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

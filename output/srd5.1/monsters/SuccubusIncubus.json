@@ -1,0 +1,75 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Succubus/Incubus",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": "shapechanger",
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 66,
+      "formula": "12d8 + 12"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "skills": {
+      "deception": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "insight": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 9,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "cold",
+      "fire",
+      "lightning",
+      "poison; bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 15"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Infernal",
+      "telepathy 60 ft."
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    }
+  }
+}

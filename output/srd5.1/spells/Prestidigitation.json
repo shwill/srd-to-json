@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Prestidigitation",
+    "level": 0,
+    "school": "transmutation",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "10 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Up to 1 hourThis spell is a minor magical trick that novice spellcasters use for practice. You create one of the following magical effects within range:\uf0b7 You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\uf0b7 You instantaneously light or snuff out a candle, a torch, or a small campfire.\uf0b7 You instantaneously clean or soil an object no larger than 1 cubic foot.\uf0b7 You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\uf0b7 You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\uf0b7 You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.If you cast this spell multiple times, you can have up to three of its non----instantaneous effects active at a time, and you can dismiss such an effect as an action. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

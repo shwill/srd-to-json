@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Awakened Plants",
+    "size": "Small",
+    "type": "Plant",
+    "subType": null,
+    "alignment": "Neutral",
+    "hitPoints": {
+      "hp": 10,
+      "formula": "3d6"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "abilities": {
+      "strength": {
+        "score": 3,
+        "modifier": -4
+      },
+      "dexterity": {
+        "score": 8,
+        "modifier": -1
+      },
+      "constitution": {
+        "score": 11,
+        "modifier": 0
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 10,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 6,
+        "modifier": -2
+      }
+    },
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "Common plus one other language"
+    ],
+    "challengeRating": {
+      "rating": 0.0,
+      "xp": 10
+    },
+    "proficiencyBonus": 2,
+    "actions": [
+      {
+        "name": "ActionsRake",
+        "description": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 Slash-ing damage.Awakened Tree Huge Plant, NeutralAC 13 Initiative -2 (8)HP 59 (7d12 + 14)Speed 20 ft.MOD SAVE MOD SAVE MOD SAVEStr 19+4+4Dex 6-2-2Con 15+2+2Int 10+0+0Wis 10+0+0Cha 7-2-2Vulnerabilities FireResistances Bludgeoning, PiercingSenses Passive Perception 10Languages Common plus one other languageCR 2 (XP 450; PB +2) Actions < Previous | Contents | Next > Actions < Previous | Contents | Next >Actions Slam. Melee Attack Roll: +6, reach 10 ft. Hit: 14 (3d6+ 4) Bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

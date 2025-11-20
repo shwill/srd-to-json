@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Enthrall",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteYou weave a distracting string of words, causing creatures of your choice that you can see within range to make a Wisdom saving throw. Any crea-ture you or your companions are fighting automati-cally succeeds on this save. On a failed save, a target has a -10 penalty to Wisdom (Perception) checks and Passive Perception until the spell ends. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou weave a distracting string of words, causing creatures of your choice that you can see within range to make a Wisdom saving throw. Any crea-ture you or your companions are fighting automati-cally succeeds on this save. On a failed save, a target has a -10 penalty to Wisdom (Perception) checks and Passive Perception until the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

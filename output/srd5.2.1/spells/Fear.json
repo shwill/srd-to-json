@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Fear",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a white feather"
+    },
+    "duration": "Concentration, up to 1 minuteEach creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.A Frightened creature takes the Dash action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn\u2019t have line of sight to you, the creature makes a Wis-dom saving throw. On a successful save, the spell ends on that creature. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nEach creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.\n\nA Frightened creature takes the Dash action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn\u2019t have line of sight to you, the creature makes a Wis-dom saving throw. On a successful save, the spell ends on that creature.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

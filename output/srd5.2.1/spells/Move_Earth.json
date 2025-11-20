@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Move Earth",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a miniature shovel"
+    },
+    "duration": "Concentration, up to 2 hoursChoose an area of terrain no larger than 40 feet on a side within range. You can reshape dirt, sand, or clay in the area in any manner you choose for the duration. You can raise or lower the area\u2019s eleva-tion, create or fill in a trench, erect or flatten a wall, or form a pillar. The extent of any such changes can\u2019t exceed half the area\u2019s largest dimension. For example, if you affect a 40-foot square, you can create a pillar up to 20 feet high, raise or lower the square\u2019s elevation by up to 20 feet, dig a trench up to 20 feet deep, and so on. It takes 10 minutes for these changes to complete. Because the terrain\u2019s transformation occurs slowly, creatures in the area can\u2019t usually be trapped or injured by the ground\u2019s movement.At the end of every 10 minutes you spend concen-trating on the spell, you can choose a new area of terrain to affect within range.This spell can\u2019t manipulate natural stone or stone construction. Rocks and structures shift to accom-modate the new terrain. If the way you shape the terrain would make a structure unstable, it might collapse.Similarly, this spell doesn\u2019t directly affect plant growth. The moved earth carries any plants along with it. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nChoose an area of terrain no larger than 40 feet on a side within range. You can reshape dirt, sand, or clay in the area in any manner you choose for the duration. You can raise or lower the area\u2019s eleva-tion, create or fill in a trench, erect or flatten a wall, or form a pillar. The extent of any such changes can\u2019t exceed half the area\u2019s largest dimension. For example, if you affect a 40-foot square, you can create a pillar up to 20 feet high, raise or lower the square\u2019s elevation by up to 20 feet, dig a trench up to 20 feet deep, and so on. It takes 10 minutes for these changes to complete. Because the terrain\u2019s transformation occurs slowly, creatures in the area can\u2019t usually be trapped or injured by the ground\u2019s movement.\n\nAt the end of every 10 minutes you spend concen-trating on the spell, you can choose a new area of terrain to affect within range.\n\nThis spell can\u2019t manipulate natural stone or stone construction. Rocks and structures shift to accom-modate the new terrain. If the way you shape the terrain would make a structure unstable, it might collapse.\n\nSimilarly, this spell doesn\u2019t directly affect plant growth. The moved earth carries any plants along with it.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Nalfeshnee",
+    "size": "Large",
+    "type": "Fiend",
+    "subType": "Demon",
+    "alignment": "Chaotic Evil",
+    "armor": {
+      "ac": 18,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 5,
+    "hitPoints": {
+      "hp": 184,
+      "formula": "16d10 + 96"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 21,
+        "modifier": 5
+      },
+      "dexterity": {
+        "score": 10,
+        "modifier": 0
+      },
+      "constitution": {
+        "score": 22,
+        "modifier": 6
+      },
+      "intelligence": {
+        "score": 19,
+        "modifier": 4
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 15,
+        "modifier": 2
+      }
+    },
+    "senses": [
+      "Truesight 120 ft.; Passive Perception 11"
+    ],
+    "languages": [
+      "Abyssal; telepathy 120 ft."
+    ],
+    "challengeRating": {
+      "rating": 13.0,
+      "xp": 10000
+    },
+    "proficiencyBonus": 5
+  }
+}

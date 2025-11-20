@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Pass without Trace",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "ashes from burned mistletoe"
+    },
+    "duration": "Concentration, up to 1 hourYou radiate a concealing aura in a 30-foot Emana-tion for the duration. While in the aura, you and each creature you choose have a +10 bonus to Dex-terity (Stealth) checks and leave no tracks. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nYou radiate a concealing aura in a 30-foot Emana-tion for the duration. While in the aura, you and each creature you choose have a +10 bonus to Dex-terity (Stealth) checks and leave no tracks.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

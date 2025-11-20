@@ -1,0 +1,82 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Stone Giant",
+    "size": "Huge",
+    "type": "Giant",
+    "subType": null,
+    "alignment": "Neutral",
+    "armor": {
+      "ac": 17,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 5,
+    "hitPoints": {
+      "hp": 126,
+      "formula": "11d12 + 55"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "abilities": {
+      "strength": {
+        "score": 23,
+        "modifier": 6
+      },
+      "dexterity": {
+        "score": 15,
+        "modifier": 2
+      },
+      "constitution": {
+        "score": 20,
+        "modifier": 5
+      },
+      "intelligence": {
+        "score": 10,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 12,
+        "modifier": 1
+      },
+      "charisma": {
+        "score": 9,
+        "modifier": -1
+      }
+    },
+    "skills": {
+      "athletics": {
+        "bonus": 12,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 14"
+    ],
+    "languages": [
+      "Giant"
+    ],
+    "challengeRating": {
+      "rating": 7.0,
+      "xp": 2900
+    },
+    "proficiencyBonus": 3
+  }
+}

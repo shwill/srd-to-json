@@ -1,0 +1,48 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Kobold",
+    "size": "Small",
+    "type": "Humanoid",
+    "subType": "kobold",
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 5,
+      "formula": "2d6 - 2"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 8"
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "challengeRating": {
+      "rating": 0.125,
+      "xp": 25
+    },
+    "actions": [
+      {
+        "name": "Actions Dagger",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.Sling. Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

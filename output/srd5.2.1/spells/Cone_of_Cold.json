@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Cone of Cold",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a small crystal or glass cone"
+    },
+    "duration": "InstantaneousYou unleash a blast of cold air. Each creature in a 60-foot Cone originating from you makes aConstitution saving throw, taking 8d8 Cold damage on a failed save or half as much damage on a suc-cessful one. A creature killed by this spell becomes a frozen statue until it thaws.Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 5. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou unleash a blast of cold air. Each creature in a 60-foot Cone originating from you makes a\n\nConstitution saving throw, taking 8d8 Cold damage on a failed save or half as much damage on a suc-cessful one. A creature killed by this spell becomes a frozen statue until it thaws.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

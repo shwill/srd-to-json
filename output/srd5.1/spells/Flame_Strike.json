@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Flame Strike",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "pinch of sulfur"
+    },
+    "duration": "InstantaneousA vertical column of divine fire roars down from the heavens in a location you specify. Each creature in a 10----foot----radius, 40----foot----high cylinder centered on a point within range must make a Dexterity saving throw. A creature takes 4d6 fire damage and 4d6radiant damage on a failed save, or half as much damage on a successful one.At Higher Levels. When you cast this spell using a spell slot of 6th level or higher, the fire damage or the radiant damage (your choice) increases by 1d6 for each slot level above 5th. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

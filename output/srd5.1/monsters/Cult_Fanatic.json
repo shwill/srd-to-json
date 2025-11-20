@@ -1,0 +1,60 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Cult Fanatic",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any non---good alignment",
+    "armor": {
+      "ac": 13,
+      "type": "leather armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 33,
+      "formula": "6d8 + 6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "deception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "persuasion": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "religion": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 11"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The fanatic makes two melee attacks.Dagger. Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one creature. Hit: 4 (1d4+ 2) piercing damage.Fanatics are often part of a cult\u2019s leadership, using their charisma and dogma to influence and prey on those of weak will. Most are interested in personal power above all else. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

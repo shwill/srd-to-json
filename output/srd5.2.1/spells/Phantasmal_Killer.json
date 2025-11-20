@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Phantasmal Killer",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 1 minuteYou tap into the nightmares of a creature you can see within range and create an illusion of its deep-est fears, visible only to that creature. The target makes a Wisdom saving throw. On a failed save, the target takes 4d10 Psychic damage and has Disad-vantage on ability checks and attack rolls for the duration. On a successful save, the target takes half as much damage, and the spell ends.For the duration, the target makes a Wisdom sav-ing throw at the end of each of its turns. On a failed save, it takes the Psychic damage again. On a suc-cessful save, the spell ends.Using a Higher-Level Spell Slot. The damage in-creases by 1d10 for each spell slot level above 4. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou tap into the nightmares of a creature you can see within range and create an illusion of its deep-est fears, visible only to that creature. The target makes a Wisdom saving throw. On a failed save, the target takes 4d10 Psychic damage and has Disad-vantage on ability checks and attack rolls for the duration. On a successful save, the target takes half as much damage, and the spell ends.\n\nFor the duration, the target makes a Wisdom sav-ing throw at the end of each of its turns. On a failed save, it takes the Psychic damage again. On a suc-cessful save, the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

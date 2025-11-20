@@ -1,0 +1,58 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Bugbear",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "goblinoid",
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 16,
+      "type": "hide armor, shield",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 27,
+      "formula": "5d8 + 5"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "stealth": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "survival": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "challengeRating": {
+      "rating": 1.0,
+      "xp": 200
+    },
+    "actions": [
+      {
+        "name": "Actions Morningstar",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 11 (2d8 + 2) piercing damage.Javelin. Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 9 (2d6 + 2) piercing damage in melee or 5 (1d6 + 2) piercing damage at range. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

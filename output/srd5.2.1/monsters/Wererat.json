@@ -1,0 +1,85 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Wererat",
+    "size": "Medium",
+    "type": "Or",
+    "subType": null,
+    "alignment": "Small Monstrosity (Lycanthrope), Lawful Evil",
+    "armor": {
+      "ac": 13,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 60,
+      "formula": "11d8 + 11"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "abilities": {
+      "strength": {
+        "score": 10,
+        "modifier": 0
+      },
+      "dexterity": {
+        "score": 16,
+        "modifier": 3
+      },
+      "constitution": {
+        "score": 12,
+        "modifier": 1
+      },
+      "intelligence": {
+        "score": 11,
+        "modifier": 0
+      },
+      "wisdom": {
+        "score": 10,
+        "modifier": 0
+      },
+      "charisma": {
+        "score": 8,
+        "modifier": -1
+      }
+    },
+    "skills": {
+      "perception": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 14"
+    ],
+    "languages": [
+      "Common (can\u2019t speak in rat form)"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2,
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The wererat makes two attacks, using Scratch or Hand Crossbow in any combination. It can replace one attack with a Bite attack.Bite (Rat or Hybrid Form Only). Melee Attack Roll:+5, reach 5 ft. Hit: 8 (2d4 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 11. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Wererat under the GM\u2019s control and has 10 Hit Points. Success: The target is im-mune to this wererat\u2019s curse for 24 hours.Scratch. Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6+ 3) Slashing damage. Hand Crossbow (Humanoid or Hybrid Form Only).Bonus Actions < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

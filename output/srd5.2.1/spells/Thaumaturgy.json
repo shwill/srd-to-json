@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Thaumaturgy",
+    "level": 0,
+    "school": "transmutation",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "Up to 1 minuteYou manifest a minor wonder within range. You cre-ate one of the effects below within range. If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time.Altered Eyes. You alter the appearance of your eyes for 1 minute.Booming Voice. Your voice booms up to three times as loud as normal for 1 minute. For the dura-tion, you have Advantage on Charisma (Intimida-tion) checks.Fire Play. You cause flames to flicker, brighten, dim, or change color for 1 minute.Invisible Hand. You instantaneously cause an un-locked door or window to fly open or slam shut.Phantom Sound. You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.Tremors. You cause harmless tremors in the ground for 1 minute. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nYou manifest a minor wonder within range. You cre-ate one of the effects below within range. If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

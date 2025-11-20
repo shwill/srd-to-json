@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Arcane Lock",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "gold dust worth 25+ GP, whichthe spell consumes"
+    },
+    "duration": "Until dispelledYou touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can\u2019t be unlocked by any nonmagical means.You and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a password that, when spoken within 5 feet of the object, unlocks it for 1 minute. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "d\n\nYou touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can\u2019t be unlocked by any nonmagical means.\n\nYou and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a password that, when spoken within 5 feet of the object, unlocks it for 1 minute.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

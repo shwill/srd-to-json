@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Color Spray",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Self (15----foot cone)",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a pinch of powder or sand that is colored red, yellow, and blue"
+    },
+    "duration": "1 roundA dazzling array of flashing, colored light springs from your hand. Roll 6d10; the total is how many hit points of creatures this spell can effect. Creatures in a 15----foot cone originating from you are affected in ascending order of their current hit points (ignoring unconscious creatures and creatures that can\u2019t see).Starting with the creature that has the lowest current hit points, each creature affected by this spell is blinded until the spell ends. Subtract each creature\u2019s hit points from the total before moving on to the creature with the next lowest hit points. A creature\u2019s hit points must be equal to or less than the remaining total for that creature to be affected.At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d10 for each slot level above 1st. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

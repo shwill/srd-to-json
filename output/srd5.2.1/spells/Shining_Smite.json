@@ -1,0 +1,21 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Shining Smite",
+    "castingTime": {
+      "value": "Bonus Action, which you take immedi-ately after hitting a creature with a Melee weapon or an Unarmed Strike"
+    },
+    "range": "SelfComponent: VDuration: Concentration, up to 1 minuteThe target hit by the strike takes an extra 2d6 Radi-ant damage from the attack. Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can\u2019t benefit from the Invisible condition.Using a Higher-Level Spell Slot. The damage in-creases by 1d6 for each spell slot level above 2. < Previous | Contents | Next >",
+    "duration": "Concentration, up to 1 minuteThe target hit by the strike takes an extra 2d6 Radi-ant damage from the attack. Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can\u2019t benefit from the Invisible condition.Using a Higher-Level Spell Slot. The damage in-creases by 1d6 for each spell slot level above 2. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nThe target hit by the strike takes an extra 2d6 Radi-ant damage from the attack. Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can\u2019t benefit from the Invisible condition.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

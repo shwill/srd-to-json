@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Shield of Faith",
+    "castingTime": {
+      "value": "1 bonus action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a small parchment with a bit of holy text written on it"
+    },
+    "duration": "Concentration, up to 10 minutesA shimmering field appears and surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration. < Previous | Contents | Next >",
+    "concentration": true
+  }
+}

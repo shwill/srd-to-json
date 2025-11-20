@@ -1,0 +1,63 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Gnome, Deep (Svirfneblin)",
+    "size": "Small",
+    "type": "Humanoid",
+    "subType": "gnome",
+    "alignment": "neutral good",
+    "armor": {
+      "ac": 15,
+      "type": "chain shirt",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 16,
+      "formula": "3d6 + 6"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "skills": {
+      "investigation": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      },
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 4,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "darkvision 120 ft.",
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Gnomish",
+      "Terran",
+      "Undercommon"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsWar Pick",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.Poisoned Dart. Ranged Weapon Attack: +4 to hit, range 30/120 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

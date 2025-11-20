@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Protection from Evil and Good",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a flask of Holy Water worth 25+GP, which the spell consumes"
+    },
+    "duration": "Concentration up to 10 minutesUntil the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead.The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can\u2019t be pos-sessed by or gain the Charmed or Frightened condi-tions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the tar-get has Advantage on any new saving throw against the relevant effect. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nUntil the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead.\n\nThe protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can\u2019t be pos-sessed by or gain the Charmed or Frightened condi-tions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the tar-get has Advantage on any new saving throw against the relevant effect.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

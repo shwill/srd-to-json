@@ -1,0 +1,61 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Gargoyle",
+    "size": "Medium",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "chaotic evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks that aren\u2019t adamantine"
+    ],
+    "damageImmunities": [
+      "poison"
+    ],
+    "conditionImmunities": [
+      "exhaustion",
+      "petrified",
+      "poisoned"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 10"
+    ],
+    "languages": [
+      "Terran"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "The gargoyle makes two attacks: one with its bite and one with its claws.Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.Claws. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage. < Previous | Contents | Next > Genies< Previous | Contents | Next >Genies DjinniSTR DEX CON INT WIS CHAEfreetiSTR DEX CON INT WIS CHADamage Immunities fireGhostArmor Class 11STR DEX CON INT WIS CHA < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

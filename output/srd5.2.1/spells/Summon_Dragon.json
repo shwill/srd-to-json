@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Summon Dragon",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "an object with the image of adragon engraved on it worth 500+ GP"
+    },
+    "duration": "Concentration, up to 1 hourYou call forth a Dragon spirit. It manifests in an un-occupied space that you can see within range and uses the Draconic Spirit stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don\u2019t issue any, it takes the Dodge action and uses its movement to avoid danger.Using a Higher-Level Spell Slot. Use the spell slot\u2019s level for the spell\u2019s level in the stat block.Draconic Spirit Large Dragon, NeutralAC 14 + the spell\u2019s levelHP 50 + 10 for each spell level above 5Speed 30 ft., Fly 60 ft., Swim 30 ft.+3 +3+2 +2MOD SAVE MOD SAVE MOD SAVEStr 19+4 +4Dex 14+2 +2Con 17Int 10+0 +0Wis 14+2 +2 Cha 14 Resistances Acid, Cold, Fire, Lightning, Poison Immunities Charmed, Frightened, Poisoned Senses Blindsight 30 ft., Darkvision 60 ft.;Passive Perception 12Languages Draconic, understands the languages you knowCR None (XP 0; PB equals your Proficiency Bonus) Traits Actions < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "r\n\nYou call forth a Dragon spirit. It manifests in an un-occupied space that you can see within range and uses the Draconic Spirit stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don\u2019t issue any, it takes the Dodge action and uses its movement to avoid danger.\n\n\n\nDraconic Spirit\n\n\n\nLarge Dragon, Neutral\n\nAC 14 + the spell\u2019s level\n\nHP 50 + 10 for each spell level above 5\n\nSpeed 30 ft., Fly 60 ft., Swim 30 ft.\n\n\n\n+3 +3\n\n+2 +2\n\n\n\nMOD SAVE MOD SAVE MOD SAVE\n\nStr 19\n\n+4 +4\n\nDex 14\n\n+2 +2\n\nCon 17\n\nInt 10\n\n+0 +0\n\nWis 14\n\n+2 +2\n\nCha 14\n\n\n\nResistances Acid, Cold, Fire, Lightning, Poison Immunities Charmed, Frightened, Poisoned Senses Blindsight 30 ft., Darkvision 60 ft.;\n\nPassive Perception 12\n\nLanguages Draconic, understands the languages you know\n\nCR None (XP 0; PB equals your Proficiency Bonus)\n\n\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

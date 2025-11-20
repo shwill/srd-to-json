@@ -1,0 +1,21 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Power Word Kill",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet Component: V Duration: InstantaneousYou compel one creature you can see within range to die. If the target has 100 Hit Points or fewer, it dies. Otherwise, it takes 12d12 Psychic damage. < Previous | Contents | Next >",
+    "duration": "InstantaneousYou compel one creature you can see within range to die. If the target has 100 Hit Points or fewer, it dies. Otherwise, it takes 12d12 Psychic damage. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou compel one creature you can see within range to die. If the target has 100 Hit Points or fewer, it dies. Otherwise, it takes 12d12 Psychic damage.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

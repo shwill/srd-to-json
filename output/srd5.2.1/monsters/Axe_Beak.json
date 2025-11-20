@@ -1,0 +1,42 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Axe Beak",
+    "size": "Large",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 1,
+    "hitPoints": {
+      "hp": 19,
+      "formula": "3d10 + 3"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "senses": [
+      "Passive Perception 10"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "proficiencyBonus": 2
+  }
+}

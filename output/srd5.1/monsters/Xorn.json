@@ -1,0 +1,62 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Xorn",
+    "size": "Medium",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "neutral",
+    "armor": {
+      "ac": 19,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 73,
+      "formula": "7d8 + 42"
+    },
+    "speed": {
+      "walk": 20,
+      "burrow": 20
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      },
+      "stealth": {
+        "bonus": 3,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "piercing and slashing from nonmagical attacks that aren\u2019t adamantine"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "tremorsense 60 ft.",
+      "passive Perception 16"
+    ],
+    "languages": [
+      "Terran"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The xorn makes three claw attacks and one bite attack.Claw. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.Bite. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (3d6 + 3) piercing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

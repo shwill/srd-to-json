@@ -1,0 +1,36 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Gelatinous Cube",
+    "size": "Large",
+    "type": "Ooze",
+    "subType": null,
+    "alignment": "Unaligned",
+    "hitPoints": {
+      "hp": 63,
+      "formula": "6d10 + 30"
+    },
+    "speed": {
+      "walk": 15
+    },
+    "senses": [
+      "Blindsight 60 ft.; Passive Perception 8"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "proficiencyBonus": 2
+  }
+}

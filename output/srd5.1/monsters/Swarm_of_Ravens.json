@@ -1,0 +1,68 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Swarm of Ravens",
+    "size": "Medium",
+    "type": "Swarm",
+    "subType": null,
+    "alignment": "of Tiny beasts, unaligned",
+    "armor": {
+      "ac": 12,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 24,
+      "formula": "7d8 - 7"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 50
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "conditionImmunities": [
+      "charmed",
+      "frightened",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "prone",
+      "restrained",
+      "stunned"
+    ],
+    "senses": [
+      "passive Perception 15"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "actions": [
+      {
+        "name": "ActionsBeaks",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target in the swarm\u2019s space. Hit: 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer.Variant: Insect SwarmsDifferent kinds of insects can gather in swarms, and each swarm has the special characteristics described below.Swarm of Beetles. A swarm of beetles gains a burrowing speed of 5 feet.Swarm of Centipedes. A creature reduced to 0 hit points by a swarm of centipedes is stable but poisoned for 1 hour, even after regaining hit points, and paralyzed while poisoned in this way.Swarm of Spiders. A swarm of spiders has the following additional traits.Spider Climb. The swarm can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.Web Sense. While in contact with a web, the swarm knows the exact location of any other creature in contact with the same web.Web Walker. The swarm ignores movement restrictions caused by webbing.Swarm of Wasps. A swarm of wasps has a walking speed of 5 feet, a flying speed of 30 feet, and no climbing speed. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "True Resurrection",
+    "castingTime": {
+      "value": "1 hour"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "diamonds worth 25,000+ GP,which the spell consumes"
+    },
+    "duration": "InstantaneousYou touch a creature that has been dead for no longer than 200 years and that died for any reason except old age. The creature is revived with all its Hit Points.This spell closes all wounds, neutralizes any poison, cures all magical contagions, and lifts any curses affecting the creature when it died. The spell replaces damaged or missing organs and limbs.If the creature was Undead, it is restored to its non-Undead form.The spell can provide a new body if the original no longer exists, in which case you must speak thecreature\u2019s name. The creature then appears in an unoccupied space you choose within 10 feet of you. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a creature that has been dead for no longer than 200 years and that died for any reason except old age. The creature is revived with all its Hit Points.\n\nThis spell closes all wounds, neutralizes any poison, cures all magical contagions, and lifts any curses affecting the creature when it died. The spell replaces damaged or missing organs and limbs.\n\nIf the creature was Undead, it is restored to its non-Undead form.\n\nThe spell can provide a new body if the original no longer exists, in which case you must speak the\n\ncreature\u2019s name. The creature then appears in an unoccupied space you choose within 10 feet of you.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

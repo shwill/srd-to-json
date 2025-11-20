@@ -1,0 +1,21 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Power Word Heal",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet Component: V Duration: InstantaneousA wave of healing energy washes over one creature you can see within range. The target regains all its Hit Points. If the creature has the Charmed, Fright-ened, Paralyzed, Poisoned, or Stunned condition, the condition ends. If the creature has the Prone condition, it can use its Reaction to stand up. < Previous | Contents | Next >",
+    "duration": "InstantaneousA wave of healing energy washes over one creature you can see within range. The target regains all its Hit Points. If the creature has the Charmed, Fright-ened, Paralyzed, Poisoned, or Stunned condition, the condition ends. If the creature has the Prone condition, it can use its Reaction to stand up. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nA wave of healing energy washes over one creature you can see within range. The target regains all its Hit Points. If the creature has the Charmed, Fright-ened, Paralyzed, Poisoned, or Stunned condition, the condition ends. If the creature has the Prone condition, it can use its Reaction to stand up.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

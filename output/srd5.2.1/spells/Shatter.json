@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Shatter",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a chip of mica"
+    },
+    "duration": "InstantaneousA loud noise erupts from a point of your choice within range. Each creature in a 10-foot-radius Sphere centered there makes a Constitution saving throw, taking 3d8 Thunder damage on a failed save or half as much damage on a successful one. A Con-struct has Disadvantage on the save.A nonmagical object that isn\u2019t being worn or car-ried also takes the damage if it\u2019s in the spell\u2019s area. Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 2. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nA loud noise erupts from a point of your choice within range. Each creature in a 10-foot-radius Sphere centered there makes a Constitution saving throw, taking 3d8 Thunder damage on a failed save or half as much damage on a successful one. A Con-struct has Disadvantage on the save.\n\nA nonmagical object that isn\u2019t being worn or car-ried also takes the damage if it\u2019s in the spell\u2019s area. Using a Higher-Level Spell Slot. The damage in-\n\ncreases by 1d8 for each spell slot level above 2.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

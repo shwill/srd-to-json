@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Fire Storm",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "150 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousA storm made up of sheets of roaring flame appears in a location you choose within range. The area of the storm consists of up to ten 10----foot cubes, which you can arrange as you wish. Each cube must have at least one face adjacent to the face of another cube.Each creature in the area must make a Dexterity saving throw. It takes 7d10 fire damage on a failed save, or half as much damage on a successful one.The fire damages objects in the area and ignites flammable objects that aren\u2019t being worn or carried. If you choose, plant life in the area is unaffected by this spell. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

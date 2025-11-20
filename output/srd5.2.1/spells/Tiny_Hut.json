@@ -1,0 +1,27 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Tiny Hut",
+    "castingTime": {
+      "value": "1 minute or Ritual"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a crystal bead"
+    },
+    "duration": "8 hoursA 10-foot Emanation springs into existence around you and remains stationary for the duration. The spell fails when you cast it if the Emanation isn\u2019t big enough to fully encapsulate all creatures in its area.Creatures and objects within the Emanation when you cast the spell can move through it freely. All other creatures and objects are barred from passing through it. Spells of level 3 or lower can\u2019t be cast through it, and the effects of such spells can\u2019t extend into it.The atmosphere inside the Emanation is comfort-able and dry, regardless of the weather outside. Until the spell ends, you can command the interior to have Dim Light or Darkness (no action required). The Em-anation is opaque from the outside and of any color you choose, but it\u2019s transparent from the inside.The spell ends early if you leave the Emanation or if you cast it again. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nA 10-foot Emanation springs into existence around you and remains stationary for the duration. The spell fails when you cast it if the Emanation isn\u2019t big enough to fully encapsulate all creatures in its area.\n\nCreatures and objects within the Emanation when you cast the spell can move through it freely. All other creatures and objects are barred from passing through it. Spells of level 3 or lower can\u2019t be cast through it, and the effects of such spells can\u2019t extend into it.\n\nThe atmosphere inside the Emanation is comfort-able and dry, regardless of the weather outside. Until the spell ends, you can command the interior to have Dim Light or Darkness (no action required). The Em-anation is opaque from the outside and of any color you choose, but it\u2019s transparent from the inside.\n\nThe spell ends early if you leave the Emanation or if you cast it again.\n\n\n\n\n\n< Previous | Contents | Next >\n\n",
+    "ritual": true
+  }
+}

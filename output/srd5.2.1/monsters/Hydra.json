@@ -1,0 +1,49 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Hydra",
+    "size": "Huge",
+    "type": "Monstrosity",
+    "subType": null,
+    "alignment": "Unaligned",
+    "armor": {
+      "ac": 15,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 4,
+    "hitPoints": {
+      "hp": 184,
+      "formula": "16d12 + 80"
+    },
+    "speed": {
+      "walk": 40,
+      "swim": 40
+    },
+    "skills": {
+      "perception": {
+        "bonus": 6,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 16"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 8.0,
+      "xp": 3900
+    },
+    "proficiencyBonus": 3
+  }
+}

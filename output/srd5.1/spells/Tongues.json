@@ -1,0 +1,25 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:20.952834Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Tongues",
+    "castingTime": {
+      "value": "1 action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": "a small clay model of a ziggurat"
+    },
+    "duration": "1 hourThis spell grants the creature you touch the ability to understand any spoken language it hears. Moreover,when the target speaks, any creature that knows at least one language and can hear the target understands what it says. < Previous | Contents | Next >",
+    "concentration": false
+  }
+}

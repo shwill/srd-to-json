@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Conjure Elemental",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 10 minutesYou conjure a Large, intangible spirit from the Ele-mental Planes that appears in an unoccupied space within range. Choose the spirit\u2019s element, which determines its damage type: air (Lightning), earth (Thunder), fire (Fire), or water (Cold). The spirit lasts for the duration.Whenever a creature you can see enters the spir-it\u2019s space or starts its turn within 5 feet of the spirit, you can force that creature to make a Dexterity sav-ing throw if the spirit has no creature Restrained.On failed save, the target takes 8d8 damage of the spirit\u2019s type, and the target has the Restrained condition until the spell ends. At the start of each of its turns, the Restrained target repeats the save.On a failed save, the target takes 4d8 damage of the spirit\u2019s type. On a successful save, the target isn\u2019t Restrained by the spirit.Using a Higher-Level Spell Slot. The damage in-creases by 1d8 for each spell slot level above 5. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou conjure a Large, intangible spirit from the Ele-mental Planes that appears in an unoccupied space within range. Choose the spirit\u2019s element, which determines its damage type: air (Lightning), earth (Thunder), fire (Fire), or water (Cold). The spirit lasts for the duration.\n\nWhenever a creature you can see enters the spir-it\u2019s space or starts its turn within 5 feet of the spirit, you can force that creature to make a Dexterity sav-ing throw if the spirit has no creature Restrained.\n\nOn failed save, the target takes 8d8 damage of the spirit\u2019s type, and the target has the Restrained condition until the spell ends. At the start of each of its turns, the Restrained target repeats the save.\n\nOn a failed save, the target takes 4d8 damage of the spirit\u2019s type. On a successful save, the target isn\u2019t Restrained by the spirit.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Shillelagh",
+    "level": 0,
+    "school": "transmutation",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "mistletoe"
+    },
+    "duration": "1 minuteA Club or Quarterstaff you are holding is imbued with nature\u2019s power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon\u2019s damage die becomesa d8. If the attack deals damage, it can be Force damage or the weapon\u2019s normal damage type (your choice).The spell ends early if you cast it again or if you let go of the weapon.Cantrip Upgrade. The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6). < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "e\n\nA Club or Quarterstaff you are holding is imbued with nature\u2019s power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon\u2019s damage die becomes\n\na d8. If the attack deals damage, it can be Force damage or the weapon\u2019s normal damage type (your choice).\n\nThe spell ends early if you cast it again or if you let go of the weapon.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

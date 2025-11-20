@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Insect Plague",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "300 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a locust"
+    },
+    "duration": "Concentration, up to 10 minutesSwarming locusts fill a 20-foot-radius Sphere centered on a point you choose within range. The Sphere remains for the duration, and its area is Lightly Obscured and Difficult Terrain.When the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage on a successful one. A creature also makes this save when it enters the spell\u2019s area for the first time on a turn or ends its turn there. A creature makes this save only once per turn.Using a Higher-Level Spell Slot. The damage in-creases by 1d10 for each spell slot level above 5. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nSwarming locusts fill a 20-foot-radius Sphere centered on a point you choose within range. The Sphere remains for the duration, and its area is Lightly Obscured and Difficult Terrain.\n\nWhen the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage on a successful one. A creature also makes this save when it enters the spell\u2019s area for the first time on a turn or ends its turn there. A creature makes this save only once per turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

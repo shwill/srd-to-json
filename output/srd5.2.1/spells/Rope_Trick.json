@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Rope Trick",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a segment of rope"
+    },
+    "duration": "1 hourYou touch a rope. One end of it hovers upward until the rope hangs perpendicular to the ground or the rope reaches a ceiling. At the rope\u2019s upper end, an Invisible 3-foot-by-5-foot portal opens to an extra-dimensional space that lasts until the spell ends.That space can be reached by climbing the rope, which can be pulled into or dropped out of it.The space can hold up to eight Medium or smaller creatures. Attacks, spells, and other effects can\u2019t pass into or out of the space, but creatures insideit can see through the portal. Anything inside the space drops out when the spell ends. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nYou touch a rope. One end of it hovers upward until the rope hangs perpendicular to the ground or the rope reaches a ceiling. At the rope\u2019s upper end, an Invisible 3-foot-by-5-foot portal opens to an extra-dimensional space that lasts until the spell ends.\n\nThat space can be reached by climbing the rope, which can be pulled into or dropped out of it.\n\nThe space can hold up to eight Medium or smaller creatures. Attacks, spells, and other effects can\u2019t pass into or out of the space, but creatures inside\n\nit can see through the portal. Anything inside the space drops out when the spell ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

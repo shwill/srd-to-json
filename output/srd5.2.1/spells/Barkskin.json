@@ -1,0 +1,21 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Barkskin",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "TouchComponent: V, S, M (a handful of bark)Duration: 1 hourYou touch a willing creature. Until the spell ends, the target\u2019s skin assumes a bark-like appearance, and the target has an Armor Class of 17 if its AC is lower than that. < Previous | Contents | Next >",
+    "duration": "1 hourYou touch a willing creature. Until the spell ends, the target\u2019s skin assumes a bark-like appearance, and the target has an Armor Class of 17 if its AC is lower than that. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nYou touch a willing creature. Until the spell ends, the target\u2019s skin assumes a bark-like appearance, and the target has an Armor Class of 17 if its AC is lower than that.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Conjure Animals",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 10 minutesYou conjure nature spirits that appear as a Large pack of spectral, intangible animals in an unoccu-pied space you can see within range. The pack lasts for the duration, and you choose the spirits\u2019 animal form, such as wolves, serpents, or birds.You have Advantage on Strength saving throws while you\u2019re within 5 feet of the pack, and when you move on your turn, you can also move the pack up to 30 feet to an unoccupied space you can see.Whenever the pack moves within 10 feet of a crea-ture you can see and whenever a creature you can see enters a space within 10 feet of the pack or endsits turn there, you can force that creature to make a Dexterity saving throw. On a failed save, the crea-ture takes 3d10 Slashing damage. A creature makes this save only once per turn.Using a Higher-Level Spell Slot. The damage in-creases by 1d10 for each spell slot level above 3. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou conjure nature spirits that appear as a Large pack of spectral, intangible animals in an unoccu-pied space you can see within range. The pack lasts for the duration, and you choose the spirits\u2019 animal form, such as wolves, serpents, or birds.\n\nYou have Advantage on Strength saving throws while you\u2019re within 5 feet of the pack, and when you move on your turn, you can also move the pack up to 30 feet to an unoccupied space you can see.\n\nWhenever the pack moves within 10 feet of a crea-ture you can see and whenever a creature you can see enters a space within 10 feet of the pack or ends\n\nits turn there, you can force that creature to make a Dexterity saving throw. On a failed save, the crea-\n\nture takes 3d10 Slashing damage. A creature makes this save only once per turn.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

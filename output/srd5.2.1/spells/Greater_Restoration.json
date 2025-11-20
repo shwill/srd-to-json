@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Greater Restoration",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "diamond dust worth 100+ GP, which the spell consumes"
+    },
+    "duration": "InstantaneousYou touch a creature and magically remove one of the following effects from it:\u2022 1 Exhaustion level\u2022 The Charmed or Petrified condition\u2022 A curse, including the target\u2019s Attunement to a cursed magic item\u2022 Any reduction to one of the target\u2019s ability scores\u2022 Any reduction to the target\u2019s Hit Point maximum < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou touch a creature and magically remove one of the following effects from it:\n\n\u2022 1 Exhaustion level\n\n\u2022 The Charmed or Petrified condition\n\n\u2022 A curse, including the target\u2019s Attunement to a cursed magic item\n\n\u2022 Any reduction to one of the target\u2019s ability scores\n\n\u2022 Any reduction to the target\u2019s Hit Point maximum\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

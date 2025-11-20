@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Expeditious Retreat",
+    "castingTime": {
+      "value": "Bonus Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "Concentration, up to 10 minutesYou take the Dash action, and until the spell ends, you can take that action again as a Bonus Action. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "s\n\nYou take the Dash action, and until the spell ends, you can take that action again as a Bonus Action.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

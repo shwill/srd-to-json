@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Glibness",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "Self",
+    "components": {
+      "verbal": true,
+      "somatic": false,
+      "material": null
+    },
+    "duration": "1 hourUntil the spell ends, when you make a Charisma check, you can replace the number you roll with a15. Additionally, no matter what you say, magic that would determine if you are telling the truth indi-cates that you are being truthful. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "r\n\nUntil the spell ends, when you make a Charisma check, you can replace the number you roll with a\n\n15. Additionally, no matter what you say, magic that would determine if you are telling the truth indi-cates that you are being truthful.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

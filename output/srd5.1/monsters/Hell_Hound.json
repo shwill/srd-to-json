@@ -1,0 +1,56 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Hell Hound",
+    "size": "Medium",
+    "type": "Fiend",
+    "subType": null,
+    "alignment": "lawful evil",
+    "armor": {
+      "ac": 15,
+      "type": "natural armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 45,
+      "formula": "7d8 + 14"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "skills": {
+      "perception": {
+        "bonus": 5,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "fire < Previous | Contents | Next >"
+    ],
+    "senses": [
+      "darkvision 60 ft.",
+      "passive Perception 15"
+    ],
+    "languages": [
+      "understands Infernal but can\u2019t speak it"
+    ],
+    "challengeRating": {
+      "rating": 3.0,
+      "xp": 700
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The hippogriff makes two attacks: one with its beak and one with its claws.Beak. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

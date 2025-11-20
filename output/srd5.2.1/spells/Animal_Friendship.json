@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Animal Friendship",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a morsel of food"
+    },
+    "duration": "24 hoursTarget a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If youor one of your allies deals damage to the target, the spells ends.Using a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nTarget a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If you\n\nor one of your allies deals damage to the target, the spells ends.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

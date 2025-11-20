@@ -1,0 +1,51 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Wereboar",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "human, shapechanger",
+    "alignment": "neutral evil",
+    "armor": {
+      "ac": 10,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks not made with silvered weapons"
+    ],
+    "senses": [
+      "passive Perception 12"
+    ],
+    "languages": [
+      "Common (can\u2019t speak in boar form)"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    }
+  }
+}

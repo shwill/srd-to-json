@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Seeming",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "30 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "8 hoursYou give an illusory appearance to each creature of your choice that you can see within range. An un-willing target can make a Charisma saving throw, and if it succeeds, it is unaffected by this spell.You can give the same appearance or different ones to the targets. The spell can change the ap-pearance of the targets\u2019 bodies and equipment. You can make each creature seem 1 foot shorter or taller and appear heavier or lighter. A target\u2019s newappearance must have the same basic arrangement of limbs as the target, but the extent of the illusionis otherwise up to you. The spell lasts for the duration.The changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to a creature\u2019s outfit, objects pass through the hat.A creature that takes the Study action to examine a target can make an Intelligence (Investigation) check against your spell save DC. If it succeeds, it becomes aware that the target is disguised. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou give an illusory appearance to each creature of your choice that you can see within range. An un-willing target can make a Charisma saving throw, and if it succeeds, it is unaffected by this spell.\n\nYou can give the same appearance or different ones to the targets. The spell can change the ap-pearance of the targets\u2019 bodies and equipment. You can make each creature seem 1 foot shorter or taller and appear heavier or lighter. A target\u2019s new\n\nappearance must have the same basic arrangement of limbs as the target, but the extent of the illusion\n\nis otherwise up to you. The spell lasts for the duration.\n\nThe changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to a creature\u2019s outfit, objects pass through the hat.\n\nA creature that takes the Study action to examine a target can make an Intelligence (Investigation) check against your spell save DC. If it succeeds, it becomes aware that the target is disguised.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

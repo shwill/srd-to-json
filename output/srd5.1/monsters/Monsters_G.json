@@ -1,0 +1,26 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Monsters (G)",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "conditionImmunities": [
+      "prone"
+    ],
+    "languages": [
+      "-GnollSTR DEX CON INT WIS CHAGnome",
+      "Deep (Svirfneblin)STR DEX CON INT WIS CHAGoblinSTR DEX CON INT WIS CHAGolemsClay GolemSTR DEX CON INT WIS CHAFlesh GolemArmor Class 9STR DEX CON INT WIS CHAIron GolemSTR DEX CON INT WIS CHAStone GolemSTR DEX CON INT WIS CHAGorgonSTR DEX CON INT WIS CHAGrickSTR DEX CON INT WIS CHAGriffonArmor Class 12STR DEX CON INT WIS CHAGrimlockArmor Class 11STR DEX CON INT WIS CHA < Previous | Contents | Next >"
+    ]
+  }
+}

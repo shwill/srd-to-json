@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Awaken",
+    "castingTime": {
+      "value": "8 hours"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "an agate worth 1,000+ GP, which the spell consumes"
+    },
+    "duration": "InstantaneousYou spend the casting time tracing magical path-ways within a precious gemstone, and then touch the target. The target must be either a Beast or Plant creature with an Intelligence of 3 or less or a natural plant that isn\u2019t a creature. The target gainsan Intelligence of 10 and the ability to speak one language you know. If the target is a natural plant, it becomes a Plant creature and gains the ability to move its limbs, roots, vines, creepers, and so forth, and it gains senses similar to a human\u2019s. The GM chooses statistics appropriate for the awakened Plant, such as the statistics for the Awakened Shrub or Awakened Tree in \u201cMonsters.\u201dThe awakened target has the Charmed condition for 30 days or until you or your allies deal damage to it. When that condition ends, the awakened crea-ture chooses its attitude toward you. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou spend the casting time tracing magical path-ways within a precious gemstone, and then touch the target. The target must be either a Beast or Plant creature with an Intelligence of 3 or less or a natural plant that isn\u2019t a creature. The target gains\n\nan Intelligence of 10 and the ability to speak one language you know. If the target is a natural plant, it becomes a Plant creature and gains the ability to move its limbs, roots, vines, creepers, and so forth, and it gains senses similar to a human\u2019s. The GM chooses statistics appropriate for the awakened Plant, such as the statistics for the Awakened Shrub or Awakened Tree in \u201cMonsters.\u201d\n\nThe awakened target has the Charmed condition for 30 days or until you or your allies deal damage to it. When that condition ends, the awakened crea-ture chooses its attitude toward you.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

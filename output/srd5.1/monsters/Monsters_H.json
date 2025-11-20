@@ -1,0 +1,25 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Monsters (H)",
+    "armor": {
+      "ac": 11,
+      "type": null,
+      "notes": null
+    },
+    "damageImmunities": [
+      "fireHobgoblinSTR DEX CON INT WIS CHAHippogriffArmor Class 11STR DEX CON INT WIS CHAHomunculusSTR DEX CON INT WIS CHAHydra"
+    ],
+    "languages": [
+      "- < Previous | Contents | Next >"
+    ]
+  }
+}

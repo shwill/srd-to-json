@@ -1,0 +1,37 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Black Pudding",
+    "size": "Large",
+    "type": "Ooze",
+    "subType": null,
+    "alignment": "Unaligned",
+    "hitPoints": {
+      "hp": 68,
+      "formula": "8d10 + 24"
+    },
+    "speed": {
+      "walk": 20,
+      "climb": 20
+    },
+    "senses": [
+      "Blindsight 60 ft.; Passive Perception 8"
+    ],
+    "languages": [
+      "None"
+    ],
+    "challengeRating": {
+      "rating": 4.0,
+      "xp": 1100
+    },
+    "proficiencyBonus": 2
+  }
+}

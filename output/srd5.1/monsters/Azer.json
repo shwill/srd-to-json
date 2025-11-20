@@ -1,0 +1,53 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Azer",
+    "size": "Medium",
+    "type": "Elemental",
+    "subType": null,
+    "alignment": "lawful neutral",
+    "armor": {
+      "ac": 17,
+      "type": "natural armor, shield",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 39,
+      "formula": "6d8 + 12"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": [
+      "passive Perception 11"
+    ],
+    "languages": [
+      "Ignan"
+    ],
+    "challengeRating": {
+      "rating": 2.0,
+      "xp": 450
+    },
+    "actions": [
+      {
+        "name": "ActionsWarhammer",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage, or 8 (1d10 + 3) bludgeoning damage if used with two hands to make a melee attack, plus 3 (1d6) fire damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

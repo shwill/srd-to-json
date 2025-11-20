@@ -1,0 +1,58 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Werebear",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "human, shapechanger",
+    "alignment": "neutral good",
+    "armor": {
+      "ac": 10,
+      "type": null,
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "skills": {
+      "perception": {
+        "bonus": 7,
+        "proficiency": "proficient"
+      }
+    },
+    "damageImmunities": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks not made with silvered weapons"
+    ],
+    "senses": [
+      "passive Perception 17"
+    ],
+    "languages": [
+      "Common (can\u2019t speak in bear form)"
+    ],
+    "challengeRating": {
+      "rating": 5.0,
+      "xp": 1800
+    },
+    "actions": [
+      {
+        "name": "Actions Multiattack",
+        "description": "In bear form, the werebear makes two claw attacks. In humanoid form, it makes two greataxe attacks. In hybrid form, it can attack like a bear or a humanoid.Bite (Bear or Hybrid Form Only). Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) piercing damage. If the target is a humanoid, it must succeed on a DC 14 Constitution saving throw or be cursed with werebear lycanthropy.Claw (Bear or Hybrid Form Only). Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.Greataxe (Humanoid or Hybrid Form Only). Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:17.661174Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2014",
+      "source": "SRD 5.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Thug",
+    "size": "Medium",
+    "type": "Humanoid",
+    "subType": "any race",
+    "alignment": "any non---good alignment",
+    "armor": {
+      "ac": 11,
+      "type": "leather armor",
+      "notes": null
+    },
+    "hitPoints": {
+      "hp": 32,
+      "formula": "5d8 + 10"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skills": {
+      "intimidation": {
+        "bonus": 2,
+        "proficiency": "proficient"
+      }
+    },
+    "senses": [
+      "passive Perception 10"
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "challengeRating": {
+      "rating": 0.5,
+      "xp": 100
+    },
+    "actions": [
+      {
+        "name": "ActionsMultiattack",
+        "description": "The thug makes two melee attacks.Mace. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) bludgeoning damage.Heavy Crossbow. Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage.Thugs are ruthless enforcers skilled at intimidation and violence. They work for money and have few scruples. < Previous | Contents | Next >"
+      }
+    ]
+  }
+}

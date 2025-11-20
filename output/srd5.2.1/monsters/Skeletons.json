@@ -1,0 +1,42 @@
+{
+  "monster": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:21.602139Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": null,
+      "habitat": null
+    },
+    "name": "Skeletons",
+    "size": "Medium",
+    "type": "Undead",
+    "subType": null,
+    "alignment": "Lawful Evil",
+    "armor": {
+      "ac": 14,
+      "type": null,
+      "notes": null
+    },
+    "initiative": 3,
+    "hitPoints": {
+      "hp": 13,
+      "formula": "2d8 + 4"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Darkvision 60 ft.; Passive Perception 9"
+    ],
+    "languages": [
+      "Understands Common plus one other language but can\u2019t speak"
+    ],
+    "challengeRating": {
+      "rating": 0.25,
+      "xp": 50
+    },
+    "proficiencyBonus": 2
+  }
+}

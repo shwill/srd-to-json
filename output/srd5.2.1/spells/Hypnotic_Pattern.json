@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Hypnotic Pattern",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "120 feet",
+    "components": {
+      "verbal": false,
+      "somatic": true,
+      "material": "a pinch of confetti"
+    },
+    "duration": "Concentration, up to 1 minuteYou create a twisting pattern of colors in a 30-foot Cube within range. The pattern appears for a mo-ment and vanishes. Each creature in the area who can see the pattern must succeed on a Wisdom saving throw or have the Charmed condition for the duration. While Charmed, the creature has the Inca-pacitated condition and a Speed of 0.The spell ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor. < Previous | Contents | Next >",
+    "concentration": true,
+    "description": "e\n\nYou create a twisting pattern of colors in a 30-foot Cube within range. The pattern appears for a mo-ment and vanishes. Each creature in the area who can see the pattern must succeed on a Wisdom saving throw or have the Charmed condition for the duration. While Charmed, the creature has the Inca-pacitated condition and a Speed of 0.\n\nThe spell ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

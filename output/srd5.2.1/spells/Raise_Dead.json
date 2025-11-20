@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Raise Dead",
+    "castingTime": {
+      "value": "1 hour"
+    },
+    "range": "Touch",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a diamond worth 500+ GP, whichthe spell consumes"
+    },
+    "duration": "InstantaneousWith a touch, you revive a dead creature if it has been dead no longer than 10 days and it wasn\u2019t Un-dead when it died.The creature returns to life with 1 Hit Point. This spell also neutralizes any poisons that affected the creature at the time of death.This spell closes all mortal wounds, but it doesn\u2019t restore missing body parts. If the creature is lack-ing body parts or organs integral for its survival-its head, for instance-the spell automatically fails.Coming back from the dead is an ordeal. The tar-get takes a -4 penalty to D20 Tests. Every time the target finishes a Long Rest, the penalty is reduced by 1 until it becomes 0. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nWith a touch, you revive a dead creature if it has been dead no longer than 10 days and it wasn\u2019t Un-dead when it died.\n\nThe creature returns to life with 1 Hit Point. This spell also neutralizes any poisons that affected the creature at the time of death.\n\nThis spell closes all mortal wounds, but it doesn\u2019t restore missing body parts. If the creature is lack-ing body parts or organs integral for its survival-its head, for instance-the spell automatically fails.\n\nComing back from the dead is an ordeal. The tar-get takes a -4 penalty to D20 Tests. Every time the target finishes a Long Rest, the penalty is reduced by 1 until it becomes 0.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}

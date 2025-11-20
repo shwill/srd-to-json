@@ -1,0 +1,26 @@
+{
+  "spell": {
+    "meta": {
+      "url": "",
+      "timestamp": "2025-11-20T11:27:25.421960Z",
+      "sourceVersion": "1.0.0",
+      "edition": "2024",
+      "source": "SRD 5.2.1",
+      "tags": [],
+      "classes": []
+    },
+    "name": "Harm",
+    "castingTime": {
+      "value": "Action"
+    },
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": null
+    },
+    "duration": "InstantaneousYou unleash virulent magic on a creature you can see within range. The target makes a Constitu-tion saving throw. On a failed save, it takes 14d6Necrotic damage, and its Hit Point maximum is re-duced by an amount equal to the Necrotic damage it took. On a successful save, it takes half as much damage only. This spell can\u2019t reduce a target\u2019s Hit Point maximum below 1. < Previous | Contents | Next >",
+    "concentration": false,
+    "description": "s\n\nYou unleash virulent magic on a creature you can see within range. The target makes a Constitu-tion saving throw. On a failed save, it takes 14d6\n\nNecrotic damage, and its Hit Point maximum is re-duced by an amount equal to the Necrotic damage it took. On a successful save, it takes half as much damage only. This spell can\u2019t reduce a target\u2019s Hit Point maximum below 1.\n\n\n\n\n\n< Previous | Contents | Next >\n\n"
+  }
+}
